@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-30",
+ "updated": "2026-11-30",
  "pokemon": {
   "sets": {
    "sv1": {
@@ -1364,6 +1364,45 @@
       "pctPerPack": 0.83,
       "oneInX": 120.48,
       "perBox": 0.3
+     }
+    ]
+   },
+   "me06": {
+    "name": "Mega Evolution — Delta Reign",
+    "packsPerBox": 36,
+    "source": "poke-life verified openings tally (2,152 packs, 3 verified openings)",
+    "sourceUrl": "https://www.poke-life.com/sets/delta-reign/",
+    "confidence": "community",
+    "tiers": [
+     {
+      "rarity": "Double Rare",
+      "pctPerPack": 20.82,
+      "oneInX": 4.8,
+      "perBox": 7.49
+     },
+     {
+      "rarity": "Illustration Rare",
+      "pctPerPack": 11.34,
+      "oneInX": 8.82,
+      "perBox": 4.08
+     },
+     {
+      "rarity": "Ultra Rare",
+      "pctPerPack": 7.95,
+      "oneInX": 12.58,
+      "perBox": 2.86
+     },
+     {
+      "rarity": "Special Illustration Rare",
+      "pctPerPack": 1.21,
+      "oneInX": 82.77,
+      "perBox": 0.43
+     },
+     {
+      "rarity": "Mega Hyper Rare",
+      "pctPerPack": 0.14,
+      "oneInX": 717.33,
+      "perBox": 0.05
      }
     ]
    }

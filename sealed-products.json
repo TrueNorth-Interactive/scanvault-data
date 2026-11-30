@@ -3019,7 +3019,7 @@
     "name": "Disney Lorcana: Hyperia City Illumineer's Trove",
     "releaseDate": "2026-10-23",
     "set": "Hyperia City",
-    "setId": "",
+    "setId": "HYP",
     "type": "trove",
     "upc": "4050368901132",
     "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/lor-hyperia-city-illumineers-trove.png"
@@ -3031,7 +3031,7 @@
     "name": "Disney Lorcana: Hyperia City Booster Display",
     "releaseDate": "2026-10-23",
     "set": "Hyperia City",
-    "setId": "",
+    "setId": "HYP",
     "type": "booster-box",
     "upc": "4050368900982",
     "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/lor-hyperia-city-booster-display.png"
@@ -3182,6 +3182,83 @@
     "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-pb12-anniv.webp"
   },
   {
+    "genre": "digimon",
+    "id": "digi-bt24-box",
+    "name": "BT-24: Booster Time Stranger — Booster Box",
+    "set": "BT-24: Booster Time Stranger",
+    "setId": "BT-24",
+    "type": "box",
+    "msrpUSD": 119.76,
+    "releaseDate": "2026-01-23",
+    "upc": "810158835429"
+  },
+  {
+    "genre": "digimon",
+    "id": "digi-ex11-box",
+    "name": "EX-11: Extra Booster Dawn Of Liberator — Booster Box",
+    "set": "EX-11: Extra Booster Dawn Of Liberator",
+    "setId": "EX-11",
+    "type": "box",
+    "msrpUSD": 119.76,
+    "releaseDate": "2026-02-13",
+    "upc": "810158836198"
+  },
+  {
+    "genre": "digimon",
+    "id": "digi-ad01-box",
+    "name": "AD-01: Advanced Booster Digimon Generation — Booster Box",
+    "set": "AD-01: Advanced Booster Digimon Generation",
+    "setId": "AD-01",
+    "type": "box",
+    "msrpUSD": 75.6,
+    "releaseDate": "2026-04-03",
+    "upc": "810199500270"
+  },
+  {
+    "genre": "digimon",
+    "id": "digi-bt25-box",
+    "name": "BT-25: Booster Dual Revolution — Booster Box",
+    "set": "BT-25: Booster Dual Revolution",
+    "setId": "BT-25",
+    "type": "box",
+    "msrpUSD": 119.76,
+    "releaseDate": "2026-05-22",
+    "upc": "810158839687"
+  },
+  {
+    "genre": "digimon",
+    "id": "digi-ex12-box",
+    "name": "EX-12: Extra Booster Digital World Shambala — Booster Box",
+    "set": "EX-12: Extra Booster Digital World Shambala",
+    "setId": "EX-12",
+    "type": "box",
+    "msrpUSD": 119.76,
+    "releaseDate": "2026-07-03",
+    "upc": "810158839717"
+  },
+  {
+    "genre": "digimon",
+    "id": "digi-bt26-box",
+    "name": "BT-26: Booster Timeless Bonds — Booster Box",
+    "set": "BT-26: Booster Timeless Bonds",
+    "setId": "BT-26",
+    "type": "box",
+    "msrpUSD": 119.76,
+    "releaseDate": "2026-09-04",
+    "upc": "810199500386"
+  },
+  {
+    "genre": "digimon",
+    "id": "digi-ex13-box",
+    "name": "EX-13: Extra Booster Chivalrous XIII — Booster Box",
+    "set": "EX-13: Extra Booster Chivalrous XIII",
+    "setId": "EX-13",
+    "type": "box",
+    "msrpUSD": 119.76,
+    "releaseDate": "2026-10-02",
+    "upc": "810199500898"
+  },
+  {
     "genre": "onepiece",
     "id": "op-ts03-mini-case",
     "msrpUSD": 11.99,
@@ -3213,11 +3290,44 @@
     "name": "Disney Lorcana: Hyperia City 2-Player Starter Set",
     "releaseDate": "2026-10-23",
     "set": "Hyperia City",
-    "setId": "",
+    "setId": "HYP",
     "type": "collection",
     "upc": "",
     "upcNote": "UPC not yet sourced; barcode scan falls back to browse/manual.",
     "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/lor-hyperia-city-starter.jpg"
+  },
+  {
+    "genre": "yugioh",
+    "id": "ygo-burst-protocol-box",
+    "msrpUSD": 107.76,
+    "name": "Yu-Gi-Oh! TCG: Burst Protocol Booster Box",
+    "releaseDate": "2026-02-06",
+    "set": "Burst Protocol",
+    "setId": "bpro",
+    "type": "booster-box",
+    "upc": "083717870524"
+  },
+  {
+    "genre": "yugioh",
+    "id": "ygo-blazing-dominion-box",
+    "msrpUSD": 107.76,
+    "name": "Yu-Gi-Oh! TCG: Blazing Dominion Booster Box",
+    "releaseDate": "2026-05-08",
+    "set": "Blazing Dominion",
+    "setId": "blzd",
+    "type": "booster-box",
+    "upc": "083717871569"
+  },
+  {
+    "genre": "yugioh",
+    "id": "ygo-chaos-origins-box",
+    "msrpUSD": 107.76,
+    "name": "Yu-Gi-Oh! TCG: Chaos Origins Booster Box",
+    "releaseDate": "2026-07-03",
+    "set": "Chaos Origins",
+    "setId": "cori",
+    "type": "booster-box",
+    "upc": "083717872184"
   },
   {
     "genre": "yugioh",
@@ -3226,7 +3336,7 @@
     "name": "Yu-Gi-Oh! TCG: Beyond the Brave Booster Box",
     "releaseDate": "2026-10-09",
     "set": "Beyond the Brave",
-    "setId": "",
+    "setId": "betb",
     "type": "booster-box",
     "upc": "083717872719",
     "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ygo-beyond-the-brave-box.jpg"
