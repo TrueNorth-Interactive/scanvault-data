@@ -3467,5 +3467,16 @@
     "type": "box",
     "upc": "083717873037",
     "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-mamo-box.png"
+  },
+  {
+    "genre": "yugioh",
+    "id": "yg-glvi-booster-box",
+    "msrpUSD": null,
+    "name": "Glorious Victors Booster Box",
+    "releaseDate": "2026-12-03",
+    "set": "Glorious Victors",
+    "setId": "glvi",
+    "type": "booster-box",
+    "upc": ""
   }
 ]
