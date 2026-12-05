@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastReviewed": "2026-12-04"
+    "lastReviewed": "2026-12-05"
   },
   "pokemon": [
     {
@@ -74,6 +74,49 @@
       "name": "OP-19",
       "releaseDate": "2027-03-05",
       "note": "First numbered One Piece set of 2027; name/theme not yet announced by Bandai. Five new Leaders reported. Text-only until official art is public."
+    }
+  ],
+  "yugioh": [
+    {
+      "name": "Immortal Phoenix",
+      "note": "First core booster of 2027 — 100 cards. Booster packs $4.49.",
+      "releaseDate": "2027-01-29"
+    },
+    {
+      "name": "Structure Deck: HERO Force (All-Foil Edition)",
+      "note": "All-foil 55-card HERO Structure Deck tied to the TAG FORCE GX game. $19.99 per box.",
+      "releaseDate": "2027-02-26"
+    },
+    {
+      "name": "Maze of Machines",
+      "note": "New 153-card core booster set. DARK Machines theme.",
+      "releaseDate": "2027-03-19"
+    }
+  ],
+  "mtg": [
+    {
+      "name": "Nauctis: The Sunken Realm",
+      "note": "First set of 2027 — a brand-new underwater plane. Booster packs $5.49, four Commander decks too.",
+      "releaseDate": "2027-02-05"
+    }
+  ],
+  "lorcana": [
+    {
+      "name": "Into the Inkdark",
+      "note": "First set of 2027 — villains return around Hades. First Collector Boosters and new Illustrious rarity.",
+      "releaseDate": "2027-02-12"
+    }
+  ],
+  "digimon": [
+    {
+      "name": "BT-27 Ignition of X",
+      "note": "X Antibody booster — Royal Knights get X Antibody forms. 108 cards, $4.99 a pack.",
+      "releaseDate": "2026-12-11"
+    },
+    {
+      "name": "EX-14 Malevolent VII",
+      "note": "Extra Booster focused on the Seven Great Demon Lords. 81 cards, $4.99 a pack.",
+      "releaseDate": "2027-01-22"
     }
   ]
 }
