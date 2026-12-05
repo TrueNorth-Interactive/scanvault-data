@@ -3477,6 +3477,7 @@
     "set": "Glorious Victors",
     "setId": "glvi",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-glvi-booster-box.png"
   }
 ]
