@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastReviewed": "2026-11-02"
+    "lastReviewed": "2026-12-04"
   },
   "pokemon": [
     {
@@ -32,9 +32,19 @@
       "iconKind": "logo"
     },
     {
+      "name": "Valentine's Box",
+      "releaseDate": "2027-01-15",
+      "note": "Valentine's Day box — 20 Collect & Share Booster Packs, To/From label stickers, a mailbox and sticker sheets. $14.99."
+    },
+    {
       "name": "Mega Evolution — Flowing Fists",
       "releaseDate": "2027-02-05",
       "note": "First English Mega Evolution set of 2027, led by Mega Lucario Z ex. Date reported, not yet officially confirmed by TPCI — text-only until official art is public."
+    },
+    {
+      "name": "Mega Rayquaza ex Premium Tournament Collection",
+      "releaseDate": "2027-02-12",
+      "note": "Four foil promos led by Mega Rayquaza ex, two Stadium cards, eight booster packs, Dragon Shield sleeves and deck box. $49.99."
     }
   ],
   "onepiece": [
