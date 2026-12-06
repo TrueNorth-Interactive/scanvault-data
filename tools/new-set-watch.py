@@ -20,6 +20,37 @@ TIER-1 (auto-publish, strict): a candidate publishes ONLY when ALL hold:
     and >= 200 px on each side (PIL).
 Anything failing a check goes to TIER-2 (report only, never published).
 
+DROPS FEED (backup path, Dec 5 2026 -- the parent still does the curated
+drops updates with full notes and prices; this step is the safety net
+that catches anything missed):
+  * a dated release is auto-added ONLY if it is missing from the drops
+    feed AND was first seen by this watch at least 7 days ago (grace
+    period, so the curated path gets first shot and the watch never
+    races a same-week manual add). First-seen state lives in
+    tools/drops-seen.json (untracked local state, never committed --
+    if it is ever lost, the grace clock simply restarts, which is the
+    safe direction).
+  * strict gates: exact YYYY-MM-DD date from one of this script's own
+    detection feeds (no quarter/month windows, no invented dates),
+    date in the future, genre one of the six feed keys, not already in
+    the feed (dedupe by normalized name within genre). Curated entries
+    are NEVER overwritten, reworded, or duplicated.
+  * auto entries get a PLAIN note only ("New set." / "New expansion
+    set.") and a source citation naming the feed -- never a price
+    (the feeds state none). They are flagged as backup-added in the
+    daily report so the parent can upgrade the note later.
+  * updates BOTH feed files identically (hosted drops-feed.json +
+    source tools/drops-feed.json in the app repo -- the source file is
+    updated on disk only, NEVER auto-committed: the app repo is the
+    live build tree and an automated commit there could ship
+    half-finished work) and bumps both review stamps; commits +
+    pushes ONLY drops-feed.json in this repo. The bundled
+    js/drops-feed.js regeneration stays a build-time step.
+  * a drops failure never aborts the run: the step reports its error
+    in the notes and the run continues; if a publish fails after the
+    feed files were written, both files are restored from their
+    pre-edit text before reporting.
+
 Gates inherited from the box-art sweep (Nov 4, 2026):
   * NEVER touch any catalog field except `image`; never reorder records.
   * Targeted `git add` of sealed-products.json + the new image files
@@ -47,6 +78,7 @@ Dry-run performs detection + candidate checks (downloading candidates to
 /tmp for verification) but writes nothing to the repo and pushes nothing.
 """
 import argparse
+import datetime
 import json
 import os
 import re
@@ -63,6 +95,18 @@ CATALOG = os.path.join(REPO, "sealed-products.json")
 IMG_DIR = os.path.join(REPO, "sealed-images")
 RAW_BASE = ("https://raw.githubusercontent.com/TrueNorth-Interactive/"
             "scanvault-data/main/sealed-images/")
+# Drops feed (backup path): hosted file in this repo + source file in the
+# app repo. The app repo path is derived, never auto-committed (see the
+# docstring -- the app tree is the live build tree).
+APP_ROOT = os.path.join(os.path.dirname(REPO), "card-scanner-app")
+DROPS_HOSTED = os.path.join(REPO, "drops-feed.json")
+DROPS_SOURCE = os.path.join(APP_ROOT, "tools", "drops-feed.json")
+DROPS_SEEN = os.path.join(REPO, "tools", "drops-seen.json")
+RAW_DROPS_URL = ("https://raw.githubusercontent.com/TrueNorth-Interactive/"
+                 "scanvault-data/main/drops-feed.json")
+DROPS_GENRES = {"pokemon", "onepiece", "yugioh", "mtg", "lorcana",
+                "digimon"}
+GRACE_DAYS = 7
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) ScanVaultWatch/1.0",
       "Accept": "application/json, image/*, */*"}
 TODAY = time.strftime("%Y-%m-%d")
@@ -213,6 +257,12 @@ def detect_pokemon(catalog_sets):
     for s in feed:
         if norm_name(s.get("name")) in catalog_sets or \
                 (s.get("id") or "") in catalog_sets:
+            # In the catalog: excluded from the new-sets report, but
+            # still returned (with no date -- detail fetches are capped)
+            # so the drops step can see catalogued sets too.
+            out.append({"genre": "pokemon", "feed_id": s.get("id"),
+                        "name": s.get("name"), "releaseDate": "",
+                        "in_catalog": True})
             continue
         unmatched.append(s)
     for s in unmatched[:30]:
@@ -222,7 +272,8 @@ def detect_pokemon(catalog_sets):
         except Exception:
             rd = ""
         out.append({"genre": "pokemon", "feed_id": s.get("id"),
-                    "name": s.get("name"), "releaseDate": rd})
+                    "name": s.get("name"), "releaseDate": rd,
+                    "in_catalog": False})
     if len(unmatched) > 30:
         notes.append(f"pokemon: {len(unmatched) - 30} unmatched sets "
                      "left date-unverified (detail cap)")
@@ -245,12 +296,13 @@ def detect_mtg(catalog_sets):
     for s in sets:
         if s.get("set_type") not in ("expansion", "core"):
             continue
-        if norm_name(s.get("name")) in catalog_sets or \
-                (s.get("code") or "") in catalog_sets:
-            continue
+        in_cat = (norm_name(s.get("name")) in catalog_sets or
+                  (s.get("code") or "") in catalog_sets)
         out.append({"genre": "mtg", "feed_id": s.get("code"),
                     "name": s.get("name"),
-                    "releaseDate": s.get("released_at") or ""})
+                    "releaseDate": s.get("released_at") or "",
+                    "set_type": s.get("set_type"),
+                    "in_catalog": in_cat})
     return out, notes
 
 
@@ -261,12 +313,12 @@ def detect_yugioh(catalog_sets):
     except Exception as e:
         return out, [f"yugioh feed failed: {e}"]
     for s in feed:
-        if norm_name(s.get("set_name")) in catalog_sets or \
-                (s.get("set_code") or "") in catalog_sets:
-            continue
+        in_cat = (norm_name(s.get("set_name")) in catalog_sets or
+                  (s.get("set_code") or "") in catalog_sets)
         out.append({"genre": "yugioh", "feed_id": s.get("set_code"),
                     "name": s.get("set_name"),
-                    "releaseDate": s.get("tcg_date") or ""})
+                    "releaseDate": s.get("tcg_date") or "",
+                    "in_catalog": in_cat})
     return out, notes
 
 
@@ -277,12 +329,12 @@ def detect_lorcana(catalog_sets):
     except Exception as e:
         return out, [f"lorcana feed failed: {e}"]
     for s in feed:
-        if norm_name(s.get("Name")) in catalog_sets or \
-                (s.get("Set_ID") or "") in catalog_sets:
-            continue
+        in_cat = (norm_name(s.get("Name")) in catalog_sets or
+                  (s.get("Set_ID") or "") in catalog_sets)
         out.append({"genre": "lorcana", "feed_id": s.get("Set_ID"),
                     "name": s.get("Name"),
-                    "releaseDate": s.get("Release_Date") or ""})
+                    "releaseDate": s.get("Release_Date") or "",
+                    "in_catalog": in_cat})
     return out, notes
 
 
@@ -292,11 +344,11 @@ def detect_onepiece(catalog_sets):
         out = []
         for s in feed if isinstance(feed, list) else []:
             nm = s.get("Name") or s.get("name") or ""
-            if norm_name(nm) in catalog_sets:
-                continue
+            in_cat = norm_name(nm) in catalog_sets
             out.append({"genre": "onepiece", "feed_id": s.get("Set_ID"),
                         "name": nm,
-                        "releaseDate": s.get("Release_Date") or ""})
+                        "releaseDate": s.get("Release_Date") or "",
+                        "in_catalog": in_cat})
         return out, []
     except Exception as e:
         return [], [f"onepiece detection DEGRADED: optcgapi unreachable "
@@ -392,6 +444,304 @@ def candidate_for(product):
     return False, {"reason": "no candidate passed: " + " | ".join(tried[:3])}
 
 
+# ---------------- drops feed (backup path) ----------------
+
+def _load_json(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _atomic_write_json(path, data):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+def _valid_iso_date(s):
+    """Return a datetime.date for an exact YYYY-MM-DD string, else None.
+    Rejects quarter/month windows and impossible dates alike."""
+    if not isinstance(s, str) or \
+            not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s or ""):
+        return None
+    try:
+        return datetime.date.fromisoformat(s)
+    except ValueError:
+        return None
+
+
+def _drops_note(genre, s):
+    """Plain note only -- never a price (the feeds state none)."""
+    if genre == "mtg":
+        return {"expansion": "New expansion set.",
+                "core": "New core set."}.get(s.get("set_type"), "New set.")
+    return "New set."
+
+
+def _drops_source(genre, s, rd):
+    """Source citation for the source feed file (the build script
+    requires a non-empty citation on every entry). Names the feed, the
+    set id, and the date -- all from the feed record itself."""
+    fid = s.get("feed_id") or "?"
+    labels = {
+        "pokemon": ("TCGdex sets API", f"id {fid}", f"releaseDate {rd}"),
+        "mtg": ("Scryfall sets API", f"code {fid}", f"released {rd}"),
+        "yugioh": ("YGOPRODeck cardsets API", f"set_code {fid}",
+                   f"tcg_date {rd}"),
+        "lorcana": ("lorcana-api sets API", f"Set_ID {fid}",
+                    f"Release_Date {rd}"),
+        "onepiece": ("optcgapi allSets", f"Set_ID {fid}",
+                     f"Release_Date {rd}"),
+    }
+    api, idpart, datepart = labels.get(
+        genre, ("sets feed", f"id {fid}", rd))
+    return (f"{api} ({idpart}, {datepart}) — auto-added by new-set watch "
+            f"{TODAY} (backup entry; parent can upgrade the note)")
+
+
+def _validate_drops_feed(data, need_source):
+    """Mirror of tools/build-drops-feed.py's entry rules, so a bad auto
+    entry can never reach either file (the build dies on a missing
+    source citation or a bad date). Returns an error string or None."""
+    if not isinstance(data, dict):
+        return "feed is not a JSON object"
+    for genre, entries in data.items():
+        if genre.startswith("_"):
+            continue
+        if genre not in DROPS_GENRES:
+            return f"unknown genre key: {genre!r}"
+        if not isinstance(entries, list):
+            return f"{genre}: entries not a list"
+        seen = set()
+        for e in entries:
+            name = (e.get("name") or "").strip()
+            date = (e.get("releaseDate") or "").strip()
+            if not name:
+                return f"{genre}: entry with empty name"
+            if _valid_iso_date(date) is None:
+                return f"{genre}/{name}: bad releaseDate {date!r}"
+            if need_source and not (e.get("source") or "").strip():
+                return f"{genre}/{name}: missing source citation"
+            key = (name.lower(), date)
+            if key in seen:
+                return f"{genre}/{name}: duplicate entry"
+            seen.add(key)
+            note = (e.get("note") or "").strip()
+            if note and len(note) > 180:
+                return f"{genre}/{name}: note over 180 chars"
+    return None
+
+
+def run_drops_step(all_detected, dry_run):
+    """Backup drops-feed maintenance. Returns a dict with added /
+    skipped / seen_new lists, an optional commit hash, an optional
+    error, and optional notes. In dry-run mode nothing is written or
+    pushed; 'added' then lists what WOULD be added. Raises on publish
+    failure AFTER restoring both feed files from their pre-edit text
+    (callers treat a raise as non-fatal and report it)."""
+    result = {"added": [], "skipped": [], "seen_new": [], "commit": None,
+              "error": None, "notes": []}
+    try:
+        hosted_text = open(DROPS_HOSTED, encoding="utf-8").read()
+        hosted = json.loads(hosted_text)
+    except Exception as e:
+        result["error"] = f"cannot load hosted drops feed: {e}"
+        return result
+    try:
+        source_text = open(DROPS_SOURCE, encoding="utf-8").read()
+        source = json.loads(source_text)
+    except Exception as e:
+        result["error"] = f"cannot load source drops feed: {e}"
+        return result
+    try:
+        seen = _load_json(DROPS_SEEN)
+        if not isinstance(seen, dict):
+            seen = {}
+    except Exception:
+        seen = {}
+    today = datetime.date.fromisoformat(TODAY)
+
+    # Dedupe base: union of both files (they should match; if they
+    # diverge, note it and use the union so no duplicate is ever made).
+    feed_names = {}
+    feed_dates = {}
+    for genre in DROPS_GENRES:
+        names = set()
+        for data in (hosted, source):
+            for e in (data.get(genre) or []):
+                nm = norm_name(e.get("name"))
+                names.add(nm)
+                feed_dates.setdefault((genre, nm), e.get("releaseDate"))
+        feed_names[genre] = names
+    hosted_keys = {(g, norm_name(e.get("name")))
+                   for g in DROPS_GENRES for e in (hosted.get(g) or [])}
+    source_keys = {(g, norm_name(e.get("name")))
+                   for g in DROPS_GENRES for e in (source.get(g) or [])}
+    if hosted_keys != source_keys:
+        only_hosted = sorted(n for _, n in hosted_keys - source_keys)[:5]
+        only_source = sorted(n for _, n in source_keys - hosted_keys)[:5]
+        result["notes"].append(
+            "drops feeds diverge (hosted vs source) -- needs a manual "
+            f"sync: only hosted {only_hosted}, only source {only_source}")
+
+    candidates = []
+    for s in all_detected:
+        genre = s.get("genre")
+        name = (s.get("name") or "").strip()
+        rd = (s.get("releaseDate") or "")[:10]
+        if genre not in DROPS_GENRES:
+            continue
+        if not name:
+            # Silent skip: a nameless feed record carries nothing the
+            # drops decision can use (the optcgapi feed intermittently
+            # returns empty objects; those already land in the report's
+            # gaps as date-unknown). Recording them here would bury the
+            # dated near-misses this list exists to show.
+            continue
+        d = _valid_iso_date(rd)
+        if d is None:
+            # Silent skip: dateless sets are already listed under the
+            # report's gaps as date-unknown. Recording all 70+ of them
+            # here would bury the dated near-misses (grace / already
+            # in feed) that this list exists to show.
+            continue
+        if d <= today:
+            # Released (or today): not upcoming. The strip hides past
+            # dates anyway, and released sets belong to catalog
+            # curation, not the drops backup. Never added.
+            continue
+        key = f"{genre}|{norm_name(name)}"
+        if norm_name(name) in feed_names.get(genre, set()):
+            existing = feed_dates.get((genre, norm_name(name)))
+            if existing == rd:
+                reason = "already in drops feed"
+            else:
+                reason = ("already in drops feed with a different date "
+                          f"({existing}) — left for the parent")
+            result["skipped"].append({"genre": genre, "name": name,
+                                      "releaseDate": rd, "reason": reason})
+            seen.pop(key, None)  # curated path got it; stop tracking
+            continue
+        rec = seen.get(key)
+        if rec is None:
+            seen[key] = {"genre": genre, "name": name,
+                         "feed_id": s.get("feed_id"),
+                         "releaseDate": rd, "firstSeen": TODAY}
+            result["seen_new"].append({"genre": genre, "name": name,
+                                       "releaseDate": rd,
+                                       "firstSeen": TODAY})
+            result["skipped"].append({
+                "genre": genre, "name": name, "releaseDate": rd,
+                "reason": "first seen today — grace period until "
+                f"{(today + datetime.timedelta(days=GRACE_DAYS)).isoformat()}"})
+            continue
+        first = _valid_iso_date(rec.get("firstSeen") or "")
+        if first is None:
+            first = today
+            rec["firstSeen"] = TODAY
+        if rec.get("releaseDate") != rd:
+            rec["releaseDate"] = rd  # feed moved the date; keep latest
+        if (today - first).days < GRACE_DAYS:
+            result["skipped"].append({
+                "genre": genre, "name": name, "releaseDate": rd,
+                "reason": "in grace period (first seen "
+                f"{first.isoformat()}, eligible "
+                f"{(first + datetime.timedelta(days=GRACE_DAYS)).isoformat()})"})
+            continue
+        if key in [c["key"] for c in candidates]:
+            result["skipped"].append({"genre": genre, "name": name,
+                                      "releaseDate": rd,
+                                      "reason": "duplicate in run"})
+            continue
+        candidates.append({"key": key, "genre": genre, "name": name,
+                           "releaseDate": rd,
+                           "note": _drops_note(genre, s),
+                           "source": _drops_source(genre, s, rd)})
+    # Prune seen state: released before the grace completed (never
+    # addable now), or a genre outside the feed.
+    for key in list(seen):
+        rec = seen[key]
+        rd = _valid_iso_date(rec.get("releaseDate") or "")
+        if (rd is not None and rd <= today) or \
+                rec.get("genre") not in DROPS_GENRES:
+            del seen[key]
+
+    if dry_run:
+        result["added"] = candidates  # would-be adds; nothing written
+        return result
+    if not candidates:
+        # No publish: still persist first-seen recordings + prunes so
+        # the grace clocks start.
+        _atomic_write_json(DROPS_SEEN, seen)
+        result["added"] = []
+        return result
+
+    wrote = False
+    try:
+        for c in candidates:
+            hosted.setdefault(c["genre"], []).append(
+                {"name": c["name"], "releaseDate": c["releaseDate"],
+                 "note": c["note"]})
+            source.setdefault(c["genre"], []).append(
+                {"name": c["name"], "releaseDate": c["releaseDate"],
+                 "note": c["note"], "source": c["source"]})
+        hosted.setdefault("_meta", {})["lastReviewed"] = TODAY
+        source["_last_reviewed"] = TODAY
+        err = _validate_drops_feed(hosted, need_source=False)
+        if err:
+            raise RuntimeError(f"hosted drops validation failed: {err}")
+        err = _validate_drops_feed(source, need_source=True)
+        if err:
+            raise RuntimeError(f"source drops validation failed: {err}")
+        _atomic_write_json(DROPS_HOSTED, hosted)
+        _atomic_write_json(DROPS_SOURCE, source)
+        wrote = True
+        git("add", "drops-feed.json")
+        staged = git("diff", "--cached", "--name-only").split()
+        assert staged == ["drops-feed.json"], \
+            f"unexpected staged files: {staged}"
+        names = " + ".join(c["name"] for c in candidates)
+        git("commit", "-m",
+            f"Drops feed (watch): add {names}; lastReviewed {TODAY}")
+        git("push", "origin", "main")
+        head = git("rev-parse", "HEAD").strip()
+        remote = subprocess.check_output(
+            ["git", "ls-remote", "origin", "main"], cwd=REPO,
+            text=True).split()[0]
+        assert remote == head, f"remote {remote} != local {head}"
+        result["commit"] = head
+        # Best-effort live verify via raw (the CDN may lag a push;
+        # never fatal -- ls-remote above is the hard gate).
+        try:
+            _, _, data = fetch_bytes(RAW_DROPS_URL)
+            live = json.loads(data.decode("utf-8", "replace"))
+            live_names = {norm_name(e.get("name"))
+                          for g in DROPS_GENRES
+                          for e in (live.get(g) or [])}
+            missing_live = [c["name"] for c in candidates
+                            if norm_name(c["name"]) not in live_names]
+            if missing_live:
+                result["notes"].append(
+                    "LIVE-VERIFY pending (raw CDN may lag): not yet "
+                    f"visible: {', '.join(missing_live)}")
+        except Exception as e:
+            result["notes"].append(f"LIVE-VERIFY failed: {e}")
+        for c in candidates:
+            seen.pop(c["key"], None)  # now in the feed; stop tracking
+        _atomic_write_json(DROPS_SEEN, seen)
+        result["added"] = candidates
+        return result
+    except Exception:
+        if wrote:
+            # Restore both feed files exactly as they were.
+            with open(DROPS_HOSTED, "w", encoding="utf-8") as f:
+                f.write(hosted_text)
+            with open(DROPS_SOURCE, "w", encoding="utf-8") as f:
+                f.write(source_text)
+        raise
+
+
 # ---------------- repo ops ----------------
 
 def git(*args):
@@ -436,10 +786,13 @@ def main():
 
     report = {"date": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
               "dry_run": args.dry_run, "new_sets": [], "gaps": [],
-              "notes": [], "tier1": [], "tier2": [], "degraded": []}
+              "notes": [], "tier1": [], "tier2": [], "degraded": [],
+              "drops_added": [], "drops_skipped": [], "drops_seen_new": [],
+              "drops_notes": []}
     detectors = [("pokemon", detect_pokemon), ("mtg", detect_mtg),
                  ("yugioh", detect_yugioh), ("lorcana", detect_lorcana),
                  ("onepiece", detect_onepiece)]
+    all_detected = []
     for genre, fn in detectors:
         try:
             found, notes = fn(by_genre_sets.get(genre, set()))
@@ -447,7 +800,13 @@ def main():
             report["notes"].append(f"{genre} detector crashed: {e}")
             continue
         report["notes"].extend(notes)
+        all_detected.extend(found)
         for s in found:
+            if s.get("in_catalog"):
+                # Already has catalog products: not new for the
+                # new-sets report. The drops step still sees it
+                # (all_detected holds every set).
+                continue
             rd = (s.get("releaseDate") or "")[:10]
             if rd and rd <= TODAY:
                 # "New" = released in the last 180 days; unmatched sets
@@ -576,6 +935,35 @@ def main():
             print(f"PUBLISH FAILED: {e}")
             sys.exit(3)
 
+    # Drops feed (backup path): dated releases the curated feed missed,
+    # after the 7-day grace period. Runs after the Tier-1 fills so a
+    # fills failure (which exits above) cannot leave a half-reported
+    # drops publish; a drops failure never aborts the run.
+    try:
+        drops = run_drops_step(all_detected, args.dry_run)
+    except Exception as e:
+        drops = {"added": [], "skipped": [], "seen_new": [],
+                 "commit": None,
+                 "error": f"drops step failed: {e}"}
+    report["drops_added"] = drops.get("added", [])
+    report["drops_skipped"] = drops.get("skipped", [])
+    report["drops_seen_new"] = drops.get("seen_new", [])
+    report["drops_notes"] = drops.get("notes", [])
+    if drops.get("commit"):
+        report["drops_commit"] = drops["commit"]
+    if drops.get("error"):
+        report["notes"].append(drops["error"])
+    report["notes"].extend(drops.get("notes", []))
+    if drops.get("seen_new"):
+        report["notes"].append(
+            f"drops: {len(drops['seen_new'])} newly tracked for the "
+            "7-day grace period (first seen today)")
+    report["notes"].append(
+        "drops backup rule: an upcoming dated release is auto-added "
+        "only after a 7-day grace period from first sighting "
+        "(state: tools/drops-seen.json, untracked); curated entries "
+        "are never touched")
+
     md = [f"# New-set watch report ({report['date']})",
           f"Dry run: {args.dry_run}",
           "", "## New released sets with no catalog products (<=180 days)",
@@ -606,6 +994,21 @@ def main():
     for t in report["tier2"]:
         md.append(f"- {t['genre']}: {t['id']} -- {t['name']} "
                   f"({t['reason'][:160]})")
+    md += ["", f"## Drops feed added ({len(report['drops_added'])})"
+           " — backup entries (plain notes; parent can upgrade)"]
+    for d in report["drops_added"]:
+        md.append(f"- {d['genre']}: {d['name']} "
+                  f"(released {d['releaseDate']})"
+                  + (" — would-be (dry run)" if report["dry_run"] else ""))
+    if report.get("drops_commit"):
+        md.append(f"- commit: {report['drops_commit']}")
+    md += ["", f"## Drops feed skipped ({len(report['drops_skipped'])})"]
+    for d in report["drops_skipped"][:20]:
+        md.append(f"- {d['genre']}: {d['name']} "
+                  f"({d.get('releaseDate') or '?'}) — {d['reason']}")
+    if len(report["drops_skipped"]) > 20:
+        md.append(f"- ... and {len(report['drops_skipped']) - 20} more "
+                  "(full list in new-set-watch-report.json)")
     md += ["", "## Notes / degraded"]
     for n in report["notes"] + report["degraded"]:
         md.append(f"- {n}")
