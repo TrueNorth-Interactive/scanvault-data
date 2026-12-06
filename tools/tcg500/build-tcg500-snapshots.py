@@ -114,7 +114,7 @@ TCGDEX_TPKEYS = ["normal", "holofoil", "reverse-holofoil", "1stEditionHolofoil"]
 # converter cannot derive (30th Celebration, Black Bolt suffix, etc.).
 # The committed tools/tcg500-tcgdex-ids.json cache covers every current
 # constituent; this is only for future reconstitutions.
-TDX_SET_SPECIALS = {"me55": "30th", "me55c": "ex10", "zsv10pt5": "sv10.5b"}
+TDX_SET_SPECIALS = {"me55": "30th", "me55c": "30th-c", "zsv10pt5": "sv10.5b"}
 
 
 def et_yesterday():
