@@ -3479,5 +3479,82 @@
     "type": "booster-box",
     "upc": "",
     "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-glvi-booster-box.png"
+  },
+  {
+    "genre": "mtg",
+    "id": "mtg-trk-booster-box",
+    "msrpUSD": null,
+    "name": "MTG — Universes Beyond: Star Trek — Collector Booster Box",
+    "releaseDate": "2026-11-13",
+    "set": "Star Trek",
+    "setId": "trk",
+    "type": "booster-box",
+    "upc": ""
+  },
+  {
+    "genre": "mtg",
+    "id": "mtg-fra-booster-box",
+    "msrpUSD": null,
+    "name": "MTG — Reality Fracture — Play Booster Box",
+    "releaseDate": "2026-10-02",
+    "set": "Reality Fracture",
+    "setId": "fra",
+    "type": "booster-box",
+    "upc": ""
+  },
+  {
+    "genre": "mtg",
+    "id": "mtg-fra-box",
+    "msrpUSD": null,
+    "name": "MTG — Reality Fracture — Draft Night Box",
+    "releaseDate": "2026-10-02",
+    "set": "Reality Fracture",
+    "setId": "fra",
+    "type": "box",
+    "upc": ""
+  },
+  {
+    "genre": "mtg",
+    "id": "mtg-hob-booster-box",
+    "msrpUSD": null,
+    "name": "MTG — Universes Beyond: The Hobbit — Play Booster Box",
+    "releaseDate": "2026-08-14",
+    "set": "The Hobbit",
+    "setId": "hob",
+    "type": "booster-box",
+    "upc": ""
+  },
+  {
+    "genre": "mtg",
+    "id": "mtg-msh-booster-box",
+    "msrpUSD": null,
+    "name": "MTG — Universes Beyond: Marvel Super Heroes — Play Booster Box",
+    "releaseDate": "2026-06-26",
+    "set": "Marvel Super Heroes",
+    "setId": "msh",
+    "type": "booster-box",
+    "upc": ""
+  },
+  {
+    "genre": "yugioh",
+    "id": "yg-betb-booster-box",
+    "msrpUSD": null,
+    "name": "Beyond the Brave Booster Box",
+    "releaseDate": "2026-10-08",
+    "set": "Beyond the Brave",
+    "setId": "betb",
+    "type": "booster-box",
+    "upc": ""
+  },
+  {
+    "genre": "yugioh",
+    "id": "yg-mams-box",
+    "msrpUSD": null,
+    "name": "Magnificent Maestros Box",
+    "releaseDate": "2026-11-12",
+    "set": "Magnificent Maestros",
+    "setId": "mams",
+    "type": "box",
+    "upc": ""
   }
 ]
