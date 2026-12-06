@@ -3489,7 +3489,8 @@
     "set": "Star Trek",
     "setId": "trk",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-trk-booster-box.png"
   },
   {
     "genre": "mtg",
@@ -3500,7 +3501,8 @@
     "set": "Reality Fracture",
     "setId": "fra",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-fra-booster-box.png"
   },
   {
     "genre": "mtg",
@@ -3511,7 +3513,8 @@
     "set": "Reality Fracture",
     "setId": "fra",
     "type": "box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-fra-box.png"
   },
   {
     "genre": "mtg",
@@ -3522,7 +3525,8 @@
     "set": "The Hobbit",
     "setId": "hob",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-hob-booster-box.png"
   },
   {
     "genre": "mtg",
@@ -3533,7 +3537,8 @@
     "set": "Marvel Super Heroes",
     "setId": "msh",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-msh-booster-box.png"
   },
   {
     "genre": "yugioh",
@@ -3555,6 +3560,7 @@
     "set": "Magnificent Maestros",
     "setId": "mams",
     "type": "box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-mams-box.jpg"
   }
 ]
