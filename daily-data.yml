@@ -1,0 +1,101 @@
+# Daily ScanVault data refresh — runs on GitHub, zero Muse tokens.
+# Replaced four Muse agent crons on 2026-12-05 (scanvault-tcg500-snapshot,
+# scanvault-hot-products-watch, scanvault-new-set-watch, scanvault-sealed-drafts
+# — all disabled, not deleted). The app reads these files from
+# raw.githubusercontent.com, so a push here reaches phones on their next
+# daily refresh with no app update.
+# The monthly top-100 reconstitution (first Monday) is still a person: the
+# constituents file is only refreshed by hand.
+# If a step fails, its own publish stops, the other steps still run, and this
+# workflow opens one issue labelled data-refresh-failure (no duplicates while
+# one is open). A failed run never publishes half-finished data.
+
+name: Daily data refresh
+
+on:
+  schedule:
+    - cron: '15 10 * * *'  # 05:15 EST / 06:15 EDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Pokemon 100 snapshot
+        id: tcg500
+        continue-on-error: true
+        run: |
+          set -e
+          python3 tools/tcg500/build-tcg500-snapshots.py \
+            --constituents tools/tcg500/tcg500-constituents.json \
+            --prev-dir . --out-dir /tmp/tcg500-out
+          python3 -c "import json,sys; s=json.load(open('/tmp/tcg500-out/tcg500-snapshots.json')); i=json.load(open('/tmp/tcg500-out/tcg500-index.json')); e=[c['id'] for c in s['cards'] if not c.get('closes')]; print('published cards:', len(s['cards']), 'empty closes:', len(e), 'waiting:', i.get('waitingCount'), 'of', i.get('constituentsTotal')); sys.exit(1 if e else 0)"
+          python3 -m json.tool /tmp/tcg500-out/tcg500-index.json > /dev/null
+          python3 -m json.tool /tmp/tcg500-out/tcg500-snapshots.json > /dev/null
+          cp /tmp/tcg500-out/tcg500-index.json /tmp/tcg500-out/tcg500-snapshots.json .
+          git add tcg500-index.json tcg500-snapshots.json
+          if git diff --cached --quiet; then
+            echo "No snapshot changes to publish."
+          else
+            ASOF=$(python3 -c "import json; print(json.load(open('/tmp/tcg500-out/tcg500-index.json'))['asOf'])")
+            VALUE=$(python3 -c "import json; print(json.load(open('/tmp/tcg500-out/tcg500-index.json'))['value'])")
+            git commit -m "Pokemon 100 snapshot ${ASOF} (index ${VALUE})"
+            git push origin main
+          fi
+
+      - name: Sealed draft entries
+        id: drafts
+        continue-on-error: true
+        run: python3 tools/sealed-draft-entries.py --live
+
+      - name: New-set watch
+        id: sets
+        continue-on-error: true
+        run: python3 tools/new-set-watch.py --max-fill 25
+
+      - name: Hot-products watch
+        id: hot
+        continue-on-error: true
+        run: python3 tools/hot-products-watch.py --live
+
+      - name: Open an issue if anything failed
+        if: ${{ always() && (steps.tcg500.outcome == 'failure' || steps.drafts.outcome == 'failure' || steps.sets.outcome == 'failure' || steps.hot.outcome == 'failure') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create data-refresh-failure --color B60205 --description "Daily data refresh failure" 2>/dev/null || true
+          if [ -z "$(gh issue list --label data-refresh-failure --state open --limit 1 --json number --jq '.[0].number')" ]; then
+            FAILED=""
+            [ "${{ steps.tcg500.outcome }}" = "failure" ] && FAILED="$FAILED tcg500"
+            [ "${{ steps.drafts.outcome }}" = "failure" ] && FAILED="$FAILED sealed-drafts"
+            [ "${{ steps.sets.outcome }}" = "failure" ] && FAILED="$FAILED new-set-watch"
+            [ "${{ steps.hot.outcome }}" = "failure" ] && FAILED="$FAILED hot-products"
+            gh issue create --label data-refresh-failure \
+              --title "Daily data refresh failed $(date -u +%F)" \
+              --body "Failed steps:${FAILED}
+
+          Run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
+
+          Nothing was half-published by the failing step; steps that passed published normally. Check the log, fix, and re-run from the Actions tab."
+          fi
