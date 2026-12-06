@@ -39,15 +39,15 @@
       "tag": "Hot"
     },
     {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-fra-secretlair.jpg",
-      "name": "Reality Fracture Secret Lair Bundle",
-      "q": "magic the gathering reality fracture secret lair bundle",
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-trk-booster-box.png",
+      "name": "MTG — Universes Beyond: Star Trek — Collector Booster Box",
+      "q": "magic the gathering mtg universes beyond star trek collector booster box",
       "tag": "Hot"
     },
     {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-festival-in-a-box-atlanta-2026.jpg",
-      "name": "Festival in a Box: Atlanta 2026",
-      "q": "magic the gathering festival in a box atlanta 2026",
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-fra-secretlair.jpg",
+      "name": "Reality Fracture Secret Lair Bundle",
+      "q": "magic the gathering reality fracture secret lair bundle",
       "tag": "Hot"
     }
   ],
@@ -105,7 +105,19 @@
   ],
   "yugioh": [
     {
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-glvi-booster-box.png",
+      "name": "Glorious Victors Booster Box",
+      "q": "yugioh glorious victors booster box",
+      "tag": "Hot"
+    },
+    {
       "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ygo-magnificent-maestros-box.jpg",
+      "name": "Magnificent Maestros Box",
+      "q": "yugioh magnificent maestros box",
+      "tag": "Hot"
+    },
+    {
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-mams-box.jpg",
       "name": "Magnificent Maestros Box",
       "q": "yugioh magnificent maestros box",
       "tag": "Hot"
@@ -114,18 +126,6 @@
       "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ygo-beyond-the-brave-box.jpg",
       "name": "Beyond the Brave Booster Box",
       "q": "yugioh beyond the brave booster box",
-      "tag": "Hot"
-    },
-    {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-mamo-box.png",
-      "name": "Magnificent Monsters Box",
-      "q": "yugioh magnificent monsters box",
-      "tag": "Hot"
-    },
-    {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-blgg-booster-box.png",
-      "name": "Battles of Legend: Glorious Gallery Booster Box",
-      "q": "yugioh battles of legend glorious gallery booster box",
       "tag": "Hot"
     }
   ],
@@ -156,5 +156,5 @@
     }
   ],
   "note": "Home Hot Products, per genre. Refreshed daily by the hot-products watcher: newest released sealed products with verified art, per genre. Not a sales ranking -- no free source publishes one this machine can read.",
-  "updated": "2026-12-02"
+  "updated": "2026-12-05"
 }
