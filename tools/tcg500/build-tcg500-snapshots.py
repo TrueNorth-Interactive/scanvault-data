@@ -537,8 +537,13 @@ def main():
     # rejects empty closes) and counted as waiting; it joins the day it
     # first prices. A card WITH previous closes but no refresh today stays
     # published (the 7-day stale rule below holds it at its last close).
-    published_cards = [c for c in out_cards if c.get("closes")]
-    waiting_cards = [c for c in out_cards if not c.get("closes")]
+    # Dan's floor (Dec 7, 2026): no sub-$5 cards on the list. They wait
+    # outside the published snapshot/index/movers until priced at $5+.
+    def latest_price(c):
+        closes = sorted(c.get("closes") or [], key=lambda cl: cl.get("d", ""))
+        return closes[-1].get("p", 0) if closes else 0
+    published_cards = [c for c in out_cards if c.get("closes") and latest_price(c) >= 5]
+    waiting_cards = [c for c in out_cards if not c.get("closes") or latest_price(c) < 5]
     waiting_count = len(waiting_cards)
     if waiting_cards:
         # "waiting" means no market price was available for this card on
