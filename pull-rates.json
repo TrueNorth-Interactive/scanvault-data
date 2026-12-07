@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "pokemon": {
   "sets": {
    "sv1": {
@@ -470,12 +470,12 @@
    "sv8pt5": {
     "name": "Prismatic Evolutions",
     "packsPerBox": 36,
-    "source": "TCGplayer Authentication Center via PullRates (1,200+ packs); Poké Ball/Master Ball foil tiers via ScreenRant",
+    "source": "TCGplayer Authentication Center via PullRates (1,200+ packs); Pok\u00e9 Ball/Master Ball foil tiers via ScreenRant",
     "sourceUrl": "https://pullrates.com/set/prismatic-evolutions",
     "confidence": "case-data",
     "tiers": [
      {
-      "rarity": "Poké Ball Foil",
+      "rarity": "Pok\u00e9 Ball Foil",
       "pctPerPack": 33.33,
       "oneInX": 3,
       "perBox": 12
@@ -733,7 +733,7 @@
     "confidence": "case-data",
     "tiers": [
      {
-      "rarity": "Normal Pokémon V",
+      "rarity": "Normal Pok\u00e9mon V",
       "pctPerPack": 10.56,
       "oneInX": 9.47,
       "perBox": 3.8,
@@ -742,7 +742,7 @@
       ]
      },
      {
-      "rarity": "Normal Pokémon VMAX",
+      "rarity": "Normal Pok\u00e9mon VMAX",
       "pctPerPack": 5.6,
       "oneInX": 17.86,
       "perBox": 2.02,
@@ -760,7 +760,7 @@
       ]
      },
      {
-      "rarity": "Alt-Art Pokémon V",
+      "rarity": "Alt-Art Pok\u00e9mon V",
       "pctPerPack": 1.1,
       "oneInX": 90.91,
       "perBox": 0.4,
@@ -784,7 +784,7 @@
       "perBox": 0.3
      },
      {
-      "rarity": "Alt-Art Pokémon VMAX",
+      "rarity": "Alt-Art Pok\u00e9mon VMAX",
       "pctPerPack": 0.3,
       "oneInX": 333.33,
       "perBox": 0.11,
@@ -891,7 +891,7 @@
     ]
    },
    "swsh10pt5": {
-    "name": "Pokémon GO",
+    "name": "Pok\u00e9mon GO",
     "packsPerBox": 36,
     "source": "DigitalTQ community pack-opening tally (371 packs)",
     "sourceUrl": "https://www.digitaltq.com/pokemon-go-pull-rates-pokemon-tcg",
@@ -1368,7 +1368,7 @@
     ]
    },
    "me06": {
-    "name": "Mega Evolution — Delta Reign",
+    "name": "Mega Evolution \u2014 Delta Reign",
     "packsPerBox": 36,
     "source": "poke-life verified openings tally (2,152 packs, 3 verified openings)",
     "sourceUrl": "https://www.poke-life.com/sets/delta-reign/",
@@ -2062,7 +2062,7 @@
    "BETB": {
     "name": "Beyond the Brave",
     "packsPerBox": 24,
-    "source": "tcgtalk Beyond the Brave community opening tally — 350 packs (13 booster boxes + 8 mini boxes + loose packs) from the first 2.5 weeks after release; denominators differ by tier and are stated per tier",
+    "source": "tcgtalk Beyond the Brave community opening tally \u2014 350 packs (13 booster boxes + 8 mini boxes + loose packs) from the first 2.5 weeks after release; denominators differ by tier and are stated per tier",
     "sourceUrl": "https://tcgtalk.com/guides/beyond-the-brave-yugioh-pull-rates",
     "confidence": "community",
     "tiers": [
@@ -2099,7 +2099,29 @@
       "pctPerPack": 1.28,
       "oneInX": 78,
       "perBox": 0.31,
-      "note": "Any frame: 4 pulls in 312 booster-box packs (about 1 in 3.3 boxes); split was 3 standard-frame + 1 Over-frame Starlight — the Over-frame split rests on a single observation and is not recorded as its own tier"
+      "note": "Any frame: 4 pulls in 312 booster-box packs (about 1 in 3.3 boxes); split was 3 standard-frame + 1 Over-frame Starlight \u2014 the Over-frame split rests on a single observation and is not recorded as its own tier"
+     }
+    ]
+   },
+   "MAMS": {
+    "name": "Magnificent Maestros",
+    "packsPerBox": 3,
+    "source": "Konami box configuration via retailer listings of Konami copy (3 packs x 5 Ultra Rares + 3 bonus Secret Rares per box, Secret Rares with a chance to upgrade to Starlight Rare)",
+    "sourceUrl": "https://www.dollys.ca/catalog/yugioh_products-yugioh_box_sets/magnificent_maestros_box/893948",
+    "confidence": "community",
+    "tiers": [
+     {
+      "rarity": "Ultra Rare",
+      "pctPerPack": 500,
+      "oneInX": 0.2,
+      "perBox": 15
+     },
+     {
+      "rarity": "Secret Rare (box bonus)",
+      "pctPerPack": 100,
+      "oneInX": 1,
+      "perBox": 3,
+      "note": "Guaranteed 3 bonus cards per box; each can upgrade to Starlight Rare and the 18 reimagined cards can be serial-numbered Grand Master Rares - Konami publishes no odds for either upgrade, so no Starlight/Grand Master tier is recorded"
      }
     ]
    }
@@ -2220,7 +2242,7 @@
    {
     "key": "CORI",
     "name": "Chaos Origins",
-    "reason": "2026 core set (TCG July 3, 2026). Konami composition only (10 Secret / 14 Ultra / 26 Super / 50 Common, 25 Starlight incl. 5 extended-art); no set-specific opening aggregation or 2026 foil-split statement found in Oct 26, 2026 re-check (one source states Konami has not revealed exact pull ratios for this set). Generic 2016-era ratios not carried over."
+    "reason": "2026 core set (TCG July 3, 2026). Konami composition only (10 Secret / 14 Ultra / 26 Super / 50 Common, 25 Starlight incl. 5 extended-art); no set-specific opening aggregation or 2026 foil-split statement found in Oct 26, 2026 re-check (one source states Konami has not revealed exact pull ratios for this set). Generic 2016-era ratios not carried over. Dec 7, 2026 re-check: still no EN-only TCG tally - the only stated-sample figure is labelled 'Demo data' (TCG Comp), the tcgtalk/Samurai guides are Japanese OCG, and EV-model sites' estimates conflict wildly (Starlight ~1/box vs ~1 in 480 packs). Not added."
    },
    {
     "key": "MP23/MP24/MP25",
@@ -3137,13 +3159,13 @@
       "perBox": 0.55
      },
      {
-      "rarity": "Rare or higher – exactly 2 in pack",
+      "rarity": "Rare or higher \u2013 exactly 2 in pack",
       "pctPerPack": 27,
       "oneInX": 3.7,
       "perBox": 8.1
      },
      {
-      "rarity": "Rare or higher – exactly 3 in pack",
+      "rarity": "Rare or higher \u2013 exactly 3 in pack",
       "pctPerPack": 2,
       "oneInX": 50.0,
       "perBox": 0.6
@@ -3200,13 +3222,13 @@
       "perBox": 1.07
      },
      {
-      "rarity": "Rare or higher – exactly 2 in pack",
+      "rarity": "Rare or higher \u2013 exactly 2 in pack",
       "pctPerPack": 25,
       "oneInX": 4.0,
       "perBox": 7.5
      },
      {
-      "rarity": "Rare or higher – exactly 3 in pack",
+      "rarity": "Rare or higher \u2013 exactly 3 in pack",
       "pctPerPack": 3,
       "oneInX": 33.33,
       "perBox": 0.9
@@ -3282,13 +3304,13 @@
       "perBox": 0.55
      },
      {
-      "rarity": "Rare or higher – exactly 2 in pack",
+      "rarity": "Rare or higher \u2013 exactly 2 in pack",
       "pctPerPack": 33,
       "oneInX": 3.03,
       "perBox": 9.9
      },
      {
-      "rarity": "Rare or higher – exactly 3 in pack",
+      "rarity": "Rare or higher \u2013 exactly 3 in pack",
       "pctPerPack": 6,
       "oneInX": 16.67,
       "perBox": 1.8
@@ -3319,14 +3341,14 @@
       "pctPerPack": 6.7,
       "oneInX": 14.93,
       "perBox": 2.01,
-      "note": "Article groups 3 echoed-pairs cards in one bullet (88.9/6.7/1.4); not stated whether per-card or group-level — recorded literally, NOT multiplied by 3"
+      "note": "Article groups 3 echoed-pairs cards in one bullet (88.9/6.7/1.4); not stated whether per-card or group-level \u2014 recorded literally, NOT multiplied by 3"
      },
      {
       "rarity": "Mythic Rare (echoed pairs slot)",
       "pctPerPack": 1.4,
       "oneInX": 71.43,
       "perBox": 0.42,
-      "note": "Same grouping ambiguity as the echoed Rare tier — recorded literally"
+      "note": "Same grouping ambiguity as the echoed Rare tier \u2014 recorded literally"
      },
      {
       "rarity": "Foil Rare (foil slot)",
@@ -3347,6 +3369,83 @@
       "perBox": 0.55
      }
     ]
+   },
+   "trk": {
+    "name": "Star Trek",
+    "packsPerBox": 30,
+    "source": "Collecting Magic: The Gathering | Star Trek (Wizards of the Coast, published Oct 20, 2026)",
+    "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-star-trek",
+    "confidence": "publisher",
+    "tiers": [
+     {
+      "rarity": "Rare (dedicated slot, main set)",
+      "pctPerPack": 80.1,
+      "oneInX": 1.25,
+      "perBox": 24.03,
+      "note": "Per-slot, main-set figure only; Booster Fun versions (scene 1.0% rare, LCARS frame 1.8% rare, classic Enterprise 1.5% rare, borderless land 1.0% rare, LCARS shock land 1.4%, Klingon frame rare <1%) fill the rest of the slot",
+      "evKeys": [
+       "Rare"
+      ]
+     },
+     {
+      "rarity": "Mythic Rare (dedicated slot, main set)",
+      "pctPerPack": 12.4,
+      "oneInX": 8.06,
+      "perBox": 3.72,
+      "note": "Per-slot, main-set figure only; Booster Fun mythic versions in the same slot are each <1% and not recorded",
+      "evKeys": [
+       "Mythic Rare"
+      ]
+     },
+     {
+      "rarity": "Rare (wildcard slot, main set)",
+      "pctPerPack": 16.7,
+      "oneInX": 5.99,
+      "perBox": 5.01,
+      "note": "Per-slot as stated; Booster Fun rare versions in the wildcard slot are each <1% and not recorded",
+      "evKeys": [
+       "Rare"
+      ]
+     },
+     {
+      "rarity": "Mythic Rare (wildcard slot, main set)",
+      "pctPerPack": 2.6,
+      "oneInX": 38.46,
+      "perBox": 0.78,
+      "note": "Per-slot as stated",
+      "evKeys": [
+       "Mythic Rare"
+      ]
+     },
+     {
+      "rarity": "Foil Rare (foil slot, main set)",
+      "pctPerPack": 6.3,
+      "oneInX": 15.87,
+      "perBox": 1.89,
+      "note": "Per-slot as stated",
+      "evKeys": [
+       "Rare"
+      ]
+     },
+     {
+      "rarity": "Foil Mythic Rare (foil slot, main set)",
+      "pctPerPack": 1.0,
+      "oneInX": 100.0,
+      "perBox": 0.3,
+      "note": "Per-slot as stated",
+      "evKeys": [
+       "Mythic Rare"
+      ]
+     },
+     {
+      "rarity": "Stardates card (non-foil, replaces a common)",
+      "pctPerPack": 4.0,
+      "oneInX": 25,
+      "perBox": 1.2,
+      "note": "Article states 1 in 25 Play Boosters; 30 mythic rare Stardates reprints (SDS), non-foil only in Play Boosters",
+      "ev": false
+     }
+    ]
    }
   },
   "eraAverages": {},
@@ -3361,7 +3460,7 @@
    "Pre-Play-Booster sets in the app's live Scryfall list (2022-2023: DMU, BRO, ONE, MOM, WOE, LCI and earlier) not included: they used Draft/Set Boosters with different structures and no single comparable Play Booster collation was used here",
    "2024 non-Standard Play Booster sets (e.g. MH3 Modern Horizons 3) and post-EOE 2025 sets (Spider-Man, Avatar: The Last Airbender etc., as listed live by Scryfall) are out of the researched scope and listed as gaps, not filled with era averages",
    "Collector Boosters excluded throughout - different pack structure and odds",
-   "tmt: wildcard-slot and foil-slot mythic rates are '<1%' in the WotC article — no numeric tier recorded"
+   "tmt: wildcard-slot and foil-slot mythic rates are '<1%' in the WotC article \u2014 no numeric tier recorded"
   ],
   "eraNotes": [
    {
@@ -4160,7 +4259,7 @@
    "OP-17": {
     "name": "The World's Strongest Warriors",
     "packsPerBox": 24,
-    "source": "tcgtalk OP17 Pull Rates & Case Opening — 1,000+ Packs (three full 12-box cases plus additional boxes, 1,000+ packs, English)",
+    "source": "tcgtalk OP17 Pull Rates & Case Opening \u2014 1,000+ Packs (three full 12-box cases plus additional boxes, 1,000+ packs, English)",
     "sourceUrl": "https://tcgtalk.com/guides/op17-pull-rates-case-opening",
     "confidence": "community",
     "tiers": [
@@ -4232,6 +4331,117 @@
       "note": "Order-of-magnitude only: ~1 or fewer observed grails in three cases; Samurai Sword Tokyo cites ~1 in 338 JP boxes."
      }
     ]
+   },
+   "OP-18": {
+    "name": "The Dominance of God",
+    "packsPerBox": 24,
+    "source": "tcgtalk OP18 Pull Rates & Case Opening - two independently tallied 12-box English cases (24 boxes, 576 packs) opened on/just after the Nov 20, 2026 release; SR count from the fully tallied first case (288 packs)",
+    "sourceUrl": "https://tcgtalk.com/guides/op18-pull-rates-box-opening",
+    "confidence": "community",
+    "tiers": [
+     {
+      "rarity": "SR",
+      "pctPerPack": 30.2083,
+      "oneInX": 3.31,
+      "perBox": 7.25,
+      "note": "87 regular Super Rares in the first tallied 12-box case (7.25/box); second case landed in the same range but was not independently re-tallied by card"
+     },
+     {
+      "rarity": "SEC",
+      "pctPerPack": 2.7778,
+      "oneInX": 36.0,
+      "perBox": 0.6667,
+      "note": "9 Secret-Rare-tier cards in case 1 (4 Luffy, 4 Saint Shamrock, 1 alt-art Loki parallel) + 7 in case 2 (3 Luffy, 4 Saint Shamrock)"
+     },
+     {
+      "rarity": "Alt Art / Parallel",
+      "pctPerPack": 5.0347,
+      "oneInX": 19.86,
+      "perBox": 1.2083,
+      "note": "Derived from the source's per-case notable alt-art totals minus alt-art leaders: case 1 ~18 total (4 leaders + 6 alt-rares + 8 alt-SRs), case 2 17 total incl. 2 leaders"
+     },
+     {
+      "rarity": "Alt Art Leader",
+      "pctPerPack": 1.0417,
+      "oneInX": 96.0,
+      "perBox": 0.25,
+      "note": "4 in case 1, 2 (a duplicate) in case 2"
+     },
+     {
+      "rarity": "SP",
+      "pctPerPack": 0.6944,
+      "oneInX": 144.0,
+      "perBox": 0.1667,
+      "note": "1 SP in case 1, 3 in case 2 - the source flags this 1-to-3 swing as genuine randomization, no fixed case map"
+     },
+     {
+      "rarity": "Gold DON!!",
+      "pctPerPack": 1.0417,
+      "oneInX": 96.0,
+      "perBox": 0.25,
+      "note": "4 in case 1, 2 in case 2"
+     }
+    ],
+    "notes": "Manga Rare: 0 in both tallied cases - no rate recorded. Treasure Rare: 1 in case 1, not reported in case 2 (incomplete reporting) - not recorded as a rate."
+   },
+   "EB-05": {
+    "name": "Extra Booster: One Piece Heroines Edition Vol.2",
+    "packsPerBox": 24,
+    "source": "tcgtalk EB05 Pull Rates - 370 English packs aggregated from community openings (one full 12-box case / 288 packs, three single boxes, 10 loose packs); per-case counts below are from the full case",
+    "sourceUrl": "https://tcgtalk.com/guides/eb05-pull-rates-box-opening",
+    "confidence": "community",
+    "tiers": [
+     {
+      "rarity": "SR",
+      "pctPerPack": 24.6528,
+      "oneInX": 4.06,
+      "perBox": 5.9167,
+      "note": "71 base Super Rares per 12-box case (5.9/box, per-box range 3-9)"
+     },
+     {
+      "rarity": "Alt Art SR",
+      "pctPerPack": 4.3403,
+      "oneInX": 23.04,
+      "perBox": 1.0417,
+      "note": "12-13 alternate-art SRs per case; midpoint used"
+     },
+     {
+      "rarity": "SEC",
+      "pctPerPack": 3.125,
+      "oneInX": 32.0,
+      "perBox": 0.75,
+      "note": "9 Nami Secret Rares per case (8 base + 1 alternate art)"
+     },
+     {
+      "rarity": "Alt Art Rare",
+      "pctPerPack": 2.4306,
+      "oneInX": 41.14,
+      "perBox": 0.5833,
+      "note": "7 per case, but 2 Perona copies may belong to the SP tier instead, which would make this 5"
+     },
+     {
+      "rarity": "Alt Art Leader",
+      "pctPerPack": 1.7361,
+      "oneInX": 57.6,
+      "perBox": 0.4167,
+      "note": "5 per case"
+     },
+     {
+      "rarity": "SP",
+      "pctPerPack": 1.3889,
+      "oneInX": 72.0,
+      "perBox": 0.3333,
+      "note": "3-5 SPs per case (3 confirmed; 2 Perona copies labelled SP in pre-release catalogues would make 5); midpoint used"
+     },
+     {
+      "rarity": "Gold DON!!",
+      "pctPerPack": 0.6944,
+      "oneInX": 144.0,
+      "perBox": 0.1667,
+      "note": "2 per case, two different designs, not guaranteed"
+     }
+    ],
+    "notes": "Manga Rare (Shirahoshi) and Super Leader alt-art Robin: 0 in 370 English packs - no rate recorded. SP god pack confirmed only in Japanese packs (0 in 370 English) - not recorded."
    }
   },
   "eraAverages": {
@@ -4342,10 +4552,10 @@
    "PRB-01: only the Manga God Pack rate is sourced; normal SR/SEC/alt-art per-box rates for PRB-01 not found",
    "OP-09: 'error case / god case' openings with multiple Mangas/SPs are anecdotal single-case reports - excluded from rates",
    "Treasure Rare (OP-09 onward except OP-17, 1 card type per set): no sourced pull rate found - not included as a tier (OP-17: ~1/case per tcgtalk 1,000+ pack sample)",
-   "OP-14: no tracker article or stated-sample aggregation found in Oct 26, 2026 re-check (retailer marketing + conflicting single-case anecdotes only; JP/EN products differ) - not added",
-   "OP-15: only per-set tracker table (tcgtalk) is internally inconsistent on SR (3-4/box vs 7-9/box EN consensus) and mixes JP/EN figures - table not adopted",
-   "EB-03: no per-box/per-case rate table exists (Samurai Sword Tokyo states no per-box table; god-pack estimate ~1 in 15 cases is small-sample self-reported) - not added",
-   "EB-04: single-carton anecdotes only; JP-only standalone product (EN content split into OP14-EB04/OP15-EB04) - not added",
+   "OP-14: Dec 7, 2026 re-check - still no EN set-specific stated-sample tally; available tables are EV models that borrow generic main-set rates (marked 'estimated') or cross-set modelling, plus retailer marketing. Not added.",
+   "OP-15: Dec 7, 2026 re-check - the only tracker table (tcgtalk) still mixes a full English case with Japanese box data and its SR tier (3-4/box) contradicts the ~7/box English direction; figures not averaged. Not added.",
+   "EB-03: Dec 7, 2026 re-check - no per-box/per-case stated-sample tally exists; published tables are EV models with no stated sample or generic rates borrowed across sets. Not added.",
+   "EB-04: Dec 7, 2026 re-check - JP-only standalone product (EN content split into OP14-EB04/OP15-EB04); no JP stated-sample tally and no EN breakout by card number found. Not added.",
    "OP-16: Manga Rare and Treasure Rare tiers not sourced (Manga: 0 in documented EN case; TR: single Vista in one case, source calls it windfall not a rate) - excluded"
   ],
   "eraNotes": [
@@ -4360,7 +4570,7 @@
    "TFC": {
     "name": "The First Chapter",
     "packsPerBox": 24,
-    "source": "Card Gamer — Disney Lorcana: Booster Pack Pull Rates (250-pack opening study, The First Chapter)",
+    "source": "Card Gamer \u2014 Disney Lorcana: Booster Pack Pull Rates (250-pack opening study, The First Chapter)",
     "sourceUrl": "https://cardgamer.com/games/tcgs/lorcana/disney-lorcana-first-chapter-pull-rates/",
     "confidence": "community",
     "tiers": [
@@ -4444,7 +4654,7 @@
    "FAB": {
     "name": "Fabled",
     "packsPerBox": 24,
-    "source": "Cardmarket — Fabled expansion article (Legendary 1 in 6 packs; Enchanted 1 in 100 packs, stated for Fabled)",
+    "source": "Cardmarket \u2014 Fabled expansion article (Legendary 1 in 6 packs; Enchanted 1 in 100 packs, stated for Fabled)",
     "sourceUrl": "https://www.cardmarket.com/en/Lorcana/Expansions/Fabled",
     "confidence": "community",
     "tiers": [
@@ -4465,7 +4675,7 @@
    "WHI": {
     "name": "Whispers in the Well",
     "packsPerBox": 24,
-    "source": "SSR TCG — Whispers in the Well Is the Best Booster Box to Buy Right Now (~4 Legendaries per standard box; ~20% of boxes contain an Enchanted)",
+    "source": "SSR TCG \u2014 Whispers in the Well Is the Best Booster Box to Buy Right Now (~4 Legendaries per standard box; ~20% of boxes contain an Enchanted)",
     "sourceUrl": "https://ssrtcg.com/whispers-in-the-well-is-the-best-booster-box-to-buy-right-now",
     "confidence": "community",
     "tiers": [
@@ -4494,7 +4704,7 @@
    "WUN": {
     "name": "Wilds Unknown",
     "packsPerBox": 24,
-    "source": "SSR TCG — Whispers in the Well box-EV comparison (Wilds Unknown: ~6 Legendaries per box, improved pull rates)",
+    "source": "SSR TCG \u2014 Whispers in the Well box-EV comparison (Wilds Unknown: ~6 Legendaries per box, improved pull rates)",
     "sourceUrl": "https://ssrtcg.com/whispers-in-the-well-is-the-best-booster-box-to-buy-right-now",
     "confidence": "community",
     "tiers": [
@@ -4509,7 +4719,7 @@
    "AOV": {
     "name": "Attack of the Vine!",
     "packsPerBox": 24,
-    "source": "TCG Talk — Attack of the Vine Pull Rates & Box Odds (216-pack primary sample, 9 booster boxes)",
+    "source": "TCG Talk \u2014 Attack of the Vine Pull Rates & Box Odds (216-pack primary sample, 9 booster boxes)",
     "sourceUrl": "https://tcgtalk.com/guides/attack-of-the-vine-pull-rates",
     "confidence": "case-data",
     "tiers": [
@@ -4545,7 +4755,7 @@
    "gameWideCommunityConsensus": {
     "scope": "Game-wide community consensus. Legendary/Foil Legendary: classic-era average across sets 1-5+ openings (Lorcana Player). Enchanted: catalog-wide consensus (Tome Collective, corroborated by Dexerto and CGMag community polling at 1 in 96). Iconic: Fabled-onward sets only. Foil (any): guaranteed pack structure.",
     "packsPerBox": 24,
-    "source": "Tome Collective — Lorcana Rarity Tiers, Explained; Lorcana Player — Lorcana Card Rarities, Pull Rates + Foils Explained; Dexerto — Disney Lorcana rarities explained",
+    "source": "Tome Collective \u2014 Lorcana Rarity Tiers, Explained; Lorcana Player \u2014 Lorcana Card Rarities, Pull Rates + Foils Explained; Dexerto \u2014 Disney Lorcana rarities explained",
     "sourceUrl": "https://read.tomecollective.com/p/lorcana-rarity-tiers-explained",
     "confidence": "community",
     "tiers": [
@@ -4581,20 +4791,66 @@
       "perBox": 24
      }
     ],
-    "notes": "Iconic oneInX 1500 is the low end of Tome Collective's sourced 1-in-1,500-to-2,000 range (CGMag community polling also cites 1 in 1500). Legendary 1-in-6 is the non-foil rare-slot rate; a foil Legendary adds ~1 in 50 on top. Conflicting Enchanted estimates exist: 1 in 72 (Card Gamer 250-pack TFC study) and ~1 in 100 (Lorcana Player / Cardmarket) — see gaps."
+    "notes": "Iconic oneInX 1500 is the low end of Tome Collective's sourced 1-in-1,500-to-2,000 range (CGMag community polling also cites 1 in 1500). Legendary 1-in-6 is the non-foil rare-slot rate; a foil Legendary adds ~1 in 50 on top. Conflicting Enchanted estimates exist: 1 in 72 (Card Gamer 250-pack TFC study) and ~1 in 100 (Lorcana Player / Cardmarket) \u2014 see gaps."
    }
   },
   "gaps": [
-   "ROF, INK, URS, SSK, AZS, ARI, ROJ (sets 2-8): no set-specific quantified pull-rate sample found. Card Gamer states rates were unchanged from set 1 through set 8 (Reign of Jafar), so eraAverages are the sourced fallback — not recorded per-set to avoid presenting an era figure as set-specific data.",
+   "ROF, INK, URS, SSK, AZS, ARI, ROJ (sets 2-8): no set-specific quantified pull-rate sample found. Card Gamer states rates were unchanged from set 1 through set 8 (Reign of Jafar), so eraAverages are the sourced fallback \u2014 not recorded per-set to avoid presenting an era figure as set-specific data.",
    "WIN (Winterspell): no quantified set-specific pull-rate sample found (only unquantified opening videos/anecdotes). Era averages + Fabled-onward Epic/Iconic existence apply, but no per-set numbers are recorded.",
-   "Epic: quantified per-pack rate exists only for AOV (TCG Talk 216-pack sample, 25 Epics). For FAB, WHI, WIN, WUN, sources quantify Epic only relatively ('rarer than Legendary, more common than Enchanted'; 18 Epic cards per set; ~1 in a single review box for Fabled per TheGamer) — no sourced per-pack rate, so no Epic numbers are recorded for those sets.",
+   "Epic: quantified per-pack rate exists only for AOV (TCG Talk 216-pack sample, 25 Epics). For FAB, WHI, WIN, WUN, sources quantify Epic only relatively ('rarer than Legendary, more common than Enchanted'; 18 Epic cards per set; ~1 in a single review box for Fabled per TheGamer) \u2014 no sourced per-pack rate, so no Epic numbers are recorded for those sets.",
    "Iconic: no set has a confirmed set-specific rate. Zero Iconics were observed in the 216-pack AOV sample and in the 192-230-pack samples Tome Collective cross-referenced. Only the era range (1 in 1,500-2,000 packs) is sourced; TCG Talk's AOV-page aside of '~1 per case (96 packs) or rarer' conflicts with that range and is treated as speculation (flagged on that page itself), so it is not recorded as a rate.",
    "Enchanted rate disagreement across sources: 1 in 72 (Card Gamer, 250 TFC packs, 2023) vs ~1 in 96 (Dexerto / Tome Collective catalog-wide consensus / CGMag polling) vs ~1 in 100 (Lorcana Player multi-set average / Cardmarket). Dataset uses 1 in 96 as era average, 1 in 72 for TFC (its own study), 1 in 100 for FAB (Cardmarket's Fabled-specific statement). No source reconciles the three; treat all as estimates.",
    "Legendary rate disagreement: 1 in 5 (Card Gamer 250-pack TFC study) vs 1 in 6 non-foil slots (Lorcana Player multi-set average, corroborated by Cardmarket and SSR TCG's ~4/box) vs ~6 per box in Wilds Unknown / AOV under reportedly improved 2026 pull rates. Recorded as found per source; not harmonized.",
-   "AOV Enchanted (6 in 216 packs, 1 in 36) sits far above the catalog consensus (1 in 96) — small, creator-skewed sample flagged by the source itself; recorded as observed, not as a true rate.",
-   "No publisher rates exist: Ravensburger has never officially published pull rates for any rarity (Tome Collective; Lorcana Player: 'exact pull rates have not been revealed'). Card Gamer attributes its table to an 'official rarity guide from Ravensburger', which no other source corroborates — its numbers are therefore classed 'community', not 'publisher'.",
+   "AOV Enchanted (6 in 216 packs, 1 in 36) sits far above the catalog consensus (1 in 96) \u2014 small, creator-skewed sample flagged by the source itself; recorded as observed, not as a true rate.",
+   "No publisher rates exist: Ravensburger has never officially published pull rates for any rarity (Tome Collective; Lorcana Player: 'exact pull rates have not been revealed'). Card Gamer attributes its table to an 'official rarity guide from Ravensburger', which no other source corroborates \u2014 its numbers are therefore classed 'community', not 'publisher'.",
    "Foil (any rarity other than Foil Legendary): foil-slot rarity splits (foil Rare ~1 in 7-8, foil Super Rare ~1 in 20-22) appear in Card Gamer / Lorcana Player but with looser, partly inconsistent figures; only the guaranteed 1 foil per pack and Foil Legendary 1 in 50 (agreed by both) are recorded.",
-   "Hyperia City (set 14) and Into the Inkdark (set 15, with Collector Boosters and a Collector-Booster-only 'Illustrious' rarity) were announced in coverage but are NOT in the app's lorcana-api set list as fetched 2026-10-11, so they are out of scope for this fragment."
+   "Hyperia City (set 14): verified EN tally exists (The Deck Box via NerdSnack, 44 boxes / 1,056 packs) and the entry is ready, but lorcana-api.com/sets/all still lists only through set 13 (AOV) as fetched 2026-12-07, so the app's set list cannot attach rates to it and its Set_ID is unconfirmed - entry held until the API lists set 14. Into the Inkdark (set 15) likewise not in the API."
   ]
+ },
+ "digimon": {
+  "sets": {},
+  "eraAverages": {
+   "gameWideCommunityConsensus": {
+    "scope": "Game-wide community estimate. Not measured for any single set \u2014 averages across all Digimon sets from community box/case aggregates (EN).",
+    "packsPerBox": 24,
+    "source": "InkSight \u2014 Digimon Card Game Pull Rates (Oct 9, 2026 snapshot)",
+    "sourceUrl": "https://inksighttcg.com/digimon/guides/digimon-pull-rates.html",
+    "confidence": "community",
+    "tiers": [
+     {
+      "rarity": "Rare",
+      "pctPerPack": 162,
+      "oneInX": 0.62,
+      "perBox": 38.9
+     },
+     {
+      "rarity": "Super Rare",
+      "pctPerPack": 27,
+      "oneInX": 3.7,
+      "perBox": 6.48
+     },
+     {
+      "rarity": "Alternative Art",
+      "pctPerPack": 8.3,
+      "oneInX": 12.05,
+      "perBox": 1.99
+     },
+     {
+      "rarity": "Secret Rare",
+      "pctPerPack": 2.1,
+      "oneInX": 47.6,
+      "perBox": 0.504
+     },
+     {
+      "rarity": "Special Rare (SP)",
+      "pctPerPack": 0.35,
+      "oneInX": 286,
+      "perBox": 0.084,
+      "approx": true
+     }
+    ],
+    "notes": "Cross-check: Cambridge TCG snapshot (2026-07-23) agrees within ~15% on SR (~7-8/box vs 6.48) and SEC+AltArt (~2/box vs 2.49); SP disagrees ~2x (Cambridge ~1 per 24 boxes vs InkSight ~1 per 12-box case) \u2014 both flag SP as low confidence. Cambridge EN figures are inference from JP data, not a direct EN sample. Ultimate Rare (debuted May 2026) has no aggregate dataset and is not included."
+   }
+  }
  }
 }
