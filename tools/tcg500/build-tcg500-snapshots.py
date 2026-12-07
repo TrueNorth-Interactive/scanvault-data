@@ -450,7 +450,7 @@ def main():
         # index constituents. They stay waiting until real traded-value
         # evidence replaces the placeholder note; pricing them anyway let
         # thin/no-sales cards skew the index and movers (Dec 6, 2026).
-        if str(con.get("why") or "").startswith("GAP POOL ONLY"):
+        if str(con.get("why") or "").strip().upper().startswith("GAP POOL ONLY"):
             out_cards.append({"id": cid, "name": con.get("name", ""), "closes": []})
             continue
         card = {
@@ -465,7 +465,7 @@ def main():
             # are the OLD rail's values and must never feed move math.
             # Identity correction (image/mapping changed): old closes belong
             # to the wrong card and must not carry into move math.
-            "closes": ([] if args.rebase or ((prev_cards.get(cid) or {}).get("image") and con.get("image") and (prev_cards.get(cid) or {}).get("image") != con.get("image")) else
+            "closes": ([] if args.rebase or any((prev_cards.get(cid) or {}).get(k) and con.get(k) and (prev_cards.get(cid) or {}).get(k) != con.get(k) for k in ("image", "setId", "number", "tcgdexId")) else
                        list((prev_cards.get(cid) or {}).get("closes") or [])),
         }
         # Drop a duplicate close for as_of (idempotent re-run), then append.
@@ -499,7 +499,7 @@ def main():
             market = None
         if market is not None and card["closes"]:
             prior = sorted(card["closes"], key=lambda cl: cl.get("d", ""))[-1]
-            if prior.get("p", 0) > 0.05:
+            if prior.get("d") == day_offset(as_of, -1) and prior.get("p", 0) > 0.05:
                 pct = (market - prior["p"]) / prior["p"] * 100
                 if pct > 200 or pct < -80:
                     print("quarantine absurd move: %s %s -> %s (%s%%)" % (cid, prior["p"], market, round(pct, 1)))
@@ -552,9 +552,12 @@ def main():
         # two are not distinguished here: a failed fetch is never
         # published as a price, and the card joins the index the day a
         # price is actually observed.
-        print("waiting (no market price this run): %s" %
+        print("waiting/excluded (no sales evidence, under $5, or no usable price): %s" %
               ", ".join(c["id"] for c in waiting_cards))
     out_cards = published_cards
+    if not out_cards:
+        print("ERROR: no eligible published cards — refusing to publish", file=sys.stderr)
+        return 3
 
     # Index step: mean daily % move across cards with closes on both as_of
     # and the prior day, excluding 7-day-stale cards (latest close older
@@ -572,8 +575,10 @@ def main():
             continue
         today = next((cl for cl in closes if cl["d"] == as_of), None)
         prior = next((cl for cl in closes if cl["d"] == prev_day), None)
-        if today and prior and prior["p"] > 0:
-            moves.append((today["p"] - prior["p"]) / prior["p"])
+        if today and prior and today["p"] >= 5 and prior["p"] >= 5:
+            pct = (today["p"] - prior["p"]) / prior["p"]
+            if -0.8 <= pct <= 2:
+                moves.append(pct)
     if args.rebase:
         # Methodology v2, one-shot: restart at 1000.0 with fresh history.
         # Closes were already reset to today only above, so no rail-gap
@@ -588,6 +593,9 @@ def main():
         history = [p for p in history if p.get("d") != as_of]
         history.append({"d": as_of, "v": value})
         history = history[-120:]
+    elif prev_index and isinstance(prev_index.get("value"), (int, float)):
+        print("ERROR: no eligible index moves — refusing to reset index", file=sys.stderr)
+        return 3
     else:
         value = 1000.0
         day_pct = 0.0
