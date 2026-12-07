@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:51:31Z",
+ "generated": "2026-12-07T05:09:32Z",
  "tcg": "pokemon",
  "asOf": "2026-12-05",
  "cards": [
@@ -189,7 +189,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Q3 2026 GMV #2 overall (all games). Market price Oct 9, 2026 $147.98 in that report. GAP-CLOSING step 2 (PriceCharting, search-indexed page): 54 clean single-price ungraded sold rows in\u2026"
+    "reason": ""
    }
   },
   {
@@ -378,7 +378,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Q3 2026 GMV #5; also Q2 2026 GMV #4 (Pokemon). GAP-CLOSING step 2 (PriceCharting, search-indexed page): 49 clean single-price ungraded sold rows in window 2026-08-03 to 2026-11-02,\u2026"
+    "reason": ""
    }
   },
   {
@@ -567,7 +567,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Q3 2026 GMV #6; also Q2 2026 GMV #2 (Pokemon). Dec 2026 pass: TCGplayer Nov 2026 copies-sold #78 ($50+ band), avg $503.34."
+    "reason": ""
    }
   },
   {
@@ -756,7 +756,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Q3 2026 GMV #7; also Q2 2026 GMV #1 (Pokemon). Midpoint volume 3,863 also supports it. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #54 ($50+ band), avg $519.58."
+    "reason": ""
    }
   },
   {
@@ -945,7 +945,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Q3 2026 GMV #8; also Q2 2026 GMV #7 (Pokemon). PriceCharting ungraded sold rows Oct 22-Nov 1, 2026 cluster ~$270-$350 (sampled, see methodology). GAP-CLOSING step 2 (PriceCharting,\u2026"
+    "reason": ""
    }
   },
   {
@@ -1134,7 +1134,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Q2 2026 GMV #3 (Pokemon). Not in Q3 top 10 \u2014 rank here is Q2-based, hence after the Q3 five. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #68 ($50+ band), avg $531.65."
+    "reason": ""
    }
   },
   {
@@ -1155,7 +1155,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Nov 2026 copies-sold #1 ($50+ band), avg $72.07 \u2014 the most-sold $50+ Pokemon single on TCGplayer, Nov 1-29, 2026. 30th Celebration Ultra-Premium Collection (Night) exclusive promo;\u2026"
+    "reason": ""
    }
   },
   {
@@ -1176,7 +1176,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Nov 2026 copies-sold #3 ($50+ band), avg $127.35 \u2014 most valuable Classic Collection card; TCGplayer: 'the hardest to trade for'. Sets report Oct 21-Nov 19: Classic Collection #7 set by\u2026"
+    "reason": ""
    }
   },
   {
@@ -1197,7 +1197,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Nov 2026 copies-sold #4 ($50+ band), avg $117.27. Copies-sold rank, not GMV. pokemontcg number 4 verified via pokemontcg.io."
+    "reason": ""
    }
   },
   {
@@ -1218,7 +1218,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Nov 2026 copies-sold #6 ($50+ band), avg $194.31. Hoshino Nov 2026: dearest Delta Reign Raw NM card, median $276.81 (44 sales); PSA 10 median $1,425 (27 sales). Delta Reign released Nov\u2026"
+    "reason": ""
    }
   },
   {
@@ -1239,7 +1239,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Nov 2026 copies-sold #7 ($50+ band), avg $97.08. Hoshino Nov 2026: Raw NM median $95.00 (35 sales). Copies-sold rank, not GMV."
+    "reason": ""
    }
   },
   {
@@ -1260,7 +1260,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Nov 2026 copies-sold #5 ($50+ band), avg $64.05. Copies-sold rank, not GMV. pokemontcg number 203 verified via pokemontcg.io."
+    "reason": ""
    }
   },
   {
@@ -1281,7 +1281,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Nov 2026 copies-sold #22 ($50+ band), avg $219.89. Hoshino Nov 2026: Raw NM median $210.00 (29 sales); PSA 10 median $14,050 (28 sales) \u2014 early-release hype pricing, treat the PSA 10\u2026"
+    "reason": ""
    }
   },
   {
@@ -1470,7 +1470,7 @@
    ],
    "why": {
     "label": "Confirmed",
-    "reason": "TCGplayer Q2 2026 GMV #10 (Pokemon). GAP-CLOSING step 2 (PriceCharting, search-indexed page): 53 clean single-price ungraded sold rows in window 2026-08-19 to 2026-11-02, median $1157.3, floor.\u2026"
+    "reason": ""
    }
   },
   {
@@ -1659,7 +1659,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1571 x raw price $904.97 = ~$1,421,708 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar\u2026"
+    "reason": ""
    }
   },
   {
@@ -1848,7 +1848,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1214 x raw price $595.18 = ~$722,549 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56)\u2026"
+    "reason": ""
    }
   },
   {
@@ -2037,7 +2037,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1074 x raw price $252.44 = ~$271,121 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56)\u2026"
+    "reason": ""
    }
   },
   {
@@ -2226,7 +2226,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1958 x raw price $124.63 = ~$244,026 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56)\u2026"
+    "reason": ""
    }
   },
   {
@@ -2415,7 +2415,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1375 x raw price $175.0 = ~$240,625 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56)\u2026"
+    "reason": ""
    }
   },
   {
@@ -2604,7 +2604,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1267 x raw price $150.0 = ~$190,050 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56)\u2026"
+    "reason": ""
    }
   },
   {
@@ -2793,7 +2793,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 999 x raw price $163.0 = ~$162,837 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -2982,7 +2982,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1628 x raw price $85.0 = ~$138,380 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -3171,7 +3171,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1186 x raw price $92.5 = ~$109,705 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -3360,7 +3360,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1180 x raw price $87.57 = ~$103,333 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56)\u2026"
+    "reason": ""
    }
   },
   {
@@ -3549,7 +3549,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1105 x raw price $84.65 = ~$93,538 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -3738,7 +3738,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1994 x raw price $19.85 = ~$39,581 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -3751,174 +3751,6 @@
    "image": "https://assets.tcgdex.net/en/me/30th-c/025",
    "closes": [
     {
-     "d": "2026-11-07",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 190.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 182.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 182.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 182.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 182.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 182.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 176.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 176.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 176.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 176.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 299.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 299.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 299.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 299.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 299.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 0.01,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
      "d": "2026-12-05",
      "p": 8.36,
      "s": null,
@@ -3927,7 +3759,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1756 x raw price $14.44 = ~$25,357 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -4116,7 +3948,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1071 x raw price $19.87 = ~$21,281 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -4305,7 +4137,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 999 x raw price $15.56 = ~$15,544 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -4494,7 +4326,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1231 x raw price $12.13 = ~$14,932 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -4683,7 +4515,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1288 x raw price $8.0 = ~$10,304 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -4872,7 +4704,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 3003 x raw price $3.38 = ~$10,150 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -5061,7 +4893,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Midpoint Sep 28, 2026: sales volume 1318 x raw price $5.11 = ~$6,735 proxy traded value. Volume window NOT stated in source \u2014 proxy only, not a 90-day census. High volume at $3.38 (Gengar 56) vs\u2026"
+    "reason": ""
    }
   },
   {
@@ -5244,7 +5076,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Aug 2026 copies-sold #1 ($50+ band), avg $57.15; also Jul #1 ($59.66) and Jun #1 ($76.62). Copies-sold rank, not GMV."
+    "reason": ""
    }
   },
   {
@@ -5433,7 +5265,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Aug 2026 copies-sold #4 ($50+ band), avg $62.97. GAP-CLOSING step 2 (PriceCharting, search-indexed page): 45 clean single-price ungraded sold rows in window 2026-08-03 to 2026-11-02,\u2026"
+    "reason": ""
    }
   },
   {
@@ -5622,7 +5454,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Aug 2026 copies-sold #2 ($50+ band), avg $57.67; also Jul #2 ($61.34), Jun #4 ($64.43). DISTINCT from MEP Charmander 038 (direct tier). GAP-CLOSING step 2 (PriceCharting, search-indexed\u2026"
+    "reason": ""
    }
   },
   {
@@ -5811,7 +5643,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Aug 2026 copies-sold #5 ($50+ band), avg $73.14. GAP-CLOSING step 2 (PriceCharting, search-indexed page): 48 clean single-price ungraded sold rows in window 2026-08-03 to 2026-11-01,\u2026"
+    "reason": ""
    }
   },
   {
@@ -6000,7 +5832,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Jun 2026 copies-sold #2 ($50+ band), avg $56.45."
+    "reason": ""
    }
   },
   {
@@ -6189,7 +6021,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Jul 2026 copies-sold #4 ($50+ band), avg $68.15. GAP-CLOSING step 2 (PriceCharting, search-indexed page): 50 clean single-price ungraded sold rows in window 2026-08-03 to 2026-11-02,\u2026"
+    "reason": ""
    }
   },
   {
@@ -6378,7 +6210,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Jul 2026 copies-sold #5 ($50+ band), avg $76.37; Midpoint Sep 28 price $48.88 \u2014 price fell. GAP-CLOSING step 2 (PriceCharting, search-indexed page): 42 clean single-price ungraded sold\u2026"
+    "reason": ""
    }
   },
   {
@@ -6567,7 +6399,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Jun 2026 copies-sold #5 ($50+ band), avg $81.46 (151 Ultra-Premium Collection promo). GAP-CLOSING step 2 (PriceCharting, search-indexed page): 52 clean single-price ungraded sold rows in\u2026"
+    "reason": ""
    }
   },
   {
@@ -6756,7 +6588,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Aug 2026 copies-sold #1 ($1-49.99 band), avg $1.82; TCGplayer itself flags demand as largely non-organic (copies/buyer never below 5.8 in Aug). High copies, tiny traded value \u2014 included\u2026"
+    "reason": ""
    }
   },
   {
@@ -6945,7 +6777,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Q3 + Q2 unique-buyer #1/#2; monthly copies-sold #1-$1-49.99 band Jun ($3.49), Jul ($2.52), Aug ($2.34). Playable staple: copies high, price low, traded value modest. Dec 2026 pass:\u2026"
+    "reason": ""
    }
   },
   {
@@ -7134,7 +6966,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Aug 2026 copies-sold #4 ($1-49.99 band), avg $1.00."
+    "reason": ""
    }
   },
   {
@@ -7323,7 +7155,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Jun 2026 copies-sold #5 ($1-49.99 band), avg $1.31."
+    "reason": ""
    }
   },
   {
@@ -7512,7 +7344,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Q3 2026 unique-buyer #1 ($0.28) and Q2 #2. Unique buyers, NOT copies \u2014 cannot compute traded value; $0.28 price caps it regardless of buyer count. GAP-CLOSING step 2 (PriceCharting,\u2026"
+    "reason": ""
    }
   },
   {
@@ -7701,7 +7533,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Q3 2026 unique-buyer #4 ($0.35) and Q2 #3. Unique buyers only."
+    "reason": ""
    }
   },
   {
@@ -7890,7 +7722,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Q3 2026 unique-buyer #6 ($0.16). Unique buyers only."
+    "reason": ""
    }
   },
   {
@@ -7911,7 +7743,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #15 ($50+ band), avg $79.59. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -7932,7 +7764,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #25 ($50+ band), avg $72.44. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -7953,7 +7785,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #26 ($50+ band), avg $81.40. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -7974,7 +7806,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #30 ($50+ band), avg $55.89. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -7995,7 +7827,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #40 ($50+ band), avg $158.65. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -8016,7 +7848,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #45 ($50+ band), avg $285.20. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -8037,7 +7869,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #48 ($50+ band), avg $143.98. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -8058,7 +7890,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #49 ($50+ band), avg $205.21. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -8079,7 +7911,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #51 ($50+ band), avg $91.05. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -8100,7 +7932,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #76 ($50+ band), avg $358.28. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -8121,7 +7953,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #80 ($50+ band), avg $142.29. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -8142,7 +7974,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #82 ($50+ band), avg $194.07. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
+    "reason": ""
    }
   },
   {
@@ -8163,2275 +7995,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #85 ($50+ band), avg $153.51. Copies-sold rank, not GMV; no 90-day census for this card in this pass."
-   }
-  },
-  {
-   "id": "me55-R",
-   "name": "Mew",
-   "number": "R",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "RGB Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/R",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 4492.45,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 4492.45,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 4492.45,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 4492.45,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 4129.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 4129.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 4129.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 4129.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 4129.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 4110.37,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 4316.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 4229.67,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 4229.67,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 3379.77,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 3165.23,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 4188.15,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 unnumbered RGB Mew (Red). Provisional synthetic id cel30-R; no confirmed pokemontcg.io id found in this pass. Price ~$4,679 (Oct 30) is NOT traded value: TCG Pulse reports sales\u2026"
-   }
-  },
-  {
-   "id": "me55-B",
-   "name": "Mew",
-   "number": "B",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "RGB Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/B",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 4263.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 4276.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 4218.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 3984.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 3944.23,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 4121.87,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 3503.42,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 3086.87,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 4121.87,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 unnumbered RGB Mew (Blue). Provisional synthetic id cel30-B. Price ~$4,153 (Oct 30) is NOT traded value; thin sales. Image null. Dec 2026 pass: No fresh TCGplayer Nov copies\u2026"
-   }
-  },
-  {
-   "id": "me55-G",
-   "name": "Mew",
-   "number": "G",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "RGB Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/G",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 3164.4,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 3164.4,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 3161.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 3456.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 3456.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 3456.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 3456.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 3456.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 3456.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 3456.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 3127.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 3127.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 3391.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 3342.04,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 3103.53,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 3074.4,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 3290.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 2803.48,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 2676.08,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 3252.09,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 unnumbered RGB Mew (Green). Provisional synthetic id cel30-G. Price ~$3,551 (Oct 30) is NOT traded value; thin sales. Image null. Dec 2026 pass: No fresh TCGplayer Nov copies\u2026"
-   }
-  },
-  {
-   "id": "sv4pt5-234",
-   "name": "Charizard ex",
-   "number": "234",
-   "set": "Paldean Fates",
-   "setId": "sv4pt5",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/sv/sv04.5/234",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 260.36,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 260.36,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 260.04,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 260.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 260.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 260.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 260.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 259.21,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 256.22,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 250.82,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 248.75,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 248.75,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 242.29,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 240.17,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 240.09,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 240.09,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 235.82,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 232.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 230.18,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 230.18,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 223.91,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 223.91,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 220.98,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 219.81,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 222.59,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 222.26,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 222.67,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 223.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 223.33,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. SV-era chase pool. Secret-rare numbers provisional unless source-anchored elsewhere in this file."
-   }
-  },
-  {
-   "id": "sv6-214",
-   "name": "Greninja ex",
-   "number": "214",
-   "set": "Twilight Masquerade",
-   "setId": "sv6",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/sv/sv06/214",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 232.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 232.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 233.36,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 232.01,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 232.76,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 231.41,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 230.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 227.2,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 224.14,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 223.02,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 223.02,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 225.5,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 222.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 220.94,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 219.61,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 218.5,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 217.46,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 220.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 220.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 220.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 216.55,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 216.55,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 220.99,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 221.55,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 227.55,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 232.42,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 233.32,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 236.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 236.49,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. SV-era chase pool. Secret-rare numbers provisional unless source-anchored elsewhere in this file. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #100\u2026"
-   }
-  },
-  {
-   "id": "me2-130",
-   "name": "Mega Charizard X ex",
-   "number": "130",
-   "set": "Phantasmal Flames",
-   "setId": "me2",
-   "rarity": "Mega Hyper Rare",
-   "image": "https://assets.tcgdex.net/en/me/me02/130",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 185.38,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 185.38,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 185.07,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 184.63,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 183.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 183.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 183.03,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 181.63,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 181.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 181.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 181.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 181.47,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 181.63,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 181.83,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 180.84,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 180.42,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 179.94,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 180.36,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 178.86,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 170.79,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 165.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 165.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 166.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 168.0,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 171.7,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 174.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 175.11,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 175.76,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 177.41,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. Gold print; high price, thin sales expected. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #43 ($50+ band), avg $176.68."
-   }
-  },
-  {
-   "id": "sv3pt5-200",
-   "name": "Blastoise ex",
-   "number": "200",
-   "set": "Scarlet & Violet\u2014151",
-   "setId": "sv3pt5",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/sv/sv03.5/200",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 105.41,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 105.41,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 105.28,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 105.32,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 105.08,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 104.34,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 104.14,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 103.18,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 103.26,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 103.3,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 104.18,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 104.22,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 104.48,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 106.38,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 106.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 105.94,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 106.44,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 106.41,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 105.79,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 105.23,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 103.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 103.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 104.27,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 105.0,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 104.71,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 104.59,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 104.2,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 103.84,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 105.42,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. SV-era chase pool. Secret-rare numbers provisional unless source-anchored elsewhere in this file. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #28\u2026"
-   }
-  },
-  {
-   "id": "me5-120",
-   "name": "Mega Darkrai ex",
-   "number": "120",
-   "set": "Pitch Black",
-   "setId": "me5",
-   "rarity": "Mega Hyper Rare",
-   "image": "https://assets.tcgdex.net/en/me/me05/120",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 114.07,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 114.07,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 114.37,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 113.23,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 117.1,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 118.3,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 118.2,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 116.54,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 116.43,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 116.78,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 114.65,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 98.0,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 93.55,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 101.17,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 98.29,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 105.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 110.82,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 114.63,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 115.73,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 117.94,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 118.92,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 118.92,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 119.4,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 119.71,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 124.81,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 127.89,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 129.3,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 126.26,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 125.66,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. Gold print; high price, thin sales expected \u2014 price is not traded value. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #17 ($50+ band), avg $113.96."
-   }
-  },
-  {
-   "id": "sv3pt5-198",
-   "name": "Venusaur ex",
-   "number": "198",
-   "set": "Scarlet & Violet\u2014151",
-   "setId": "sv3pt5",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/sv/sv03.5/198",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 87.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 87.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 86.64,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 86.09,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 86.9,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 87.09,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 88.41,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 87.34,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 89.25,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 88.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 86.34,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 86.28,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 83.84,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 84.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 85.69,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 86.03,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 85.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 86.15,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 84.79,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 85.43,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 84.27,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 84.27,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 80.23,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 76.61,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 76.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 78.38,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 81.52,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 82.04,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 83.32,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. SV-era chase pool. Secret-rare numbers provisional unless source-anchored elsewhere in this file. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #20\u2026"
-   }
-  },
-  {
-   "id": "sv3pt5-202",
-   "name": "Zapdos ex",
-   "number": "202",
-   "set": "Scarlet & Violet\u2014151",
-   "setId": "sv3pt5",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/sv/sv03.5/202",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 68.09,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 68.09,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 66.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 64.77,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 64.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 63.42,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 63.75,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 63.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 64.48,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 64.29,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 63.18,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 63.34,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 62.83,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 62.81,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 63.55,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 62.71,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 63.99,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 63.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 62.87,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 63.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 64.31,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 64.31,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 64.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 65.64,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 67.47,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 68.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 68.29,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 68.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 70.06,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. SV-era chase pool. Secret-rare numbers provisional unless source-anchored elsewhere in this file. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #18\u2026"
-   }
-  },
-  {
-   "id": "sv3pt5-201",
-   "name": "Alakazam ex",
-   "number": "201",
-   "set": "Scarlet & Violet\u2014151",
-   "setId": "sv3pt5",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/sv/sv03.5/201",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 54.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 54.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 54.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 54.04,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 54.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 54.55,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 54.73,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 54.42,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 52.8,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 52.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 51.35,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 50.25,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 50.27,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 50.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 49.44,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 48.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 47.53,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 47.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 47.77,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 47.76,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 47.64,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 47.64,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 47.94,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 49.29,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 49.7,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 52.02,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 55.18,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 56.1,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 55.45,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. SV-era chase pool. Secret-rare numbers provisional unless source-anchored elsewhere in this file."
-   }
-  },
-  {
-   "id": "me5-117",
-   "name": "Morpeko ex",
-   "number": "117",
-   "set": "Pitch Black",
-   "setId": "me5",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/me/me05/117",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 56.02,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 56.02,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 55.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 55.78,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 58.37,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 58.37,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 57.91,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 56.43,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 56.71,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 57.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 56.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 57.44,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 56.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 56.47,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 57.86,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 58.02,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 57.89,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 56.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 56.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 57.43,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 58.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 58.12,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 57.39,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 57.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 58.54,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 58.9,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 59.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 61.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 62.4,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. Pitch Black SIR. Dec 2026 pass: TCGplayer Nov 2026 copies-sold #14 ($50+ band), avg $56.85."
+    "reason": ""
    }
   },
   {
@@ -10620,1708 +8184,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "PriceCharting 90-day observed (Aug 3-Nov 2, 2026): 51 clean sold rows, median $53.30, observed $2,718.30 (floor). Replacement for vacant rank 93; identity verified via pokemontcg.io.\u2026"
-   }
-  },
-  {
-   "id": "sv5-206",
-   "name": "Iron Crown ex",
-   "number": "206",
-   "set": "Temporal Forces",
-   "setId": "sv5",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/sv/sv05/206",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 43.47,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 43.47,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 43.47,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 43.1,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 42.81,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 42.39,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 41.59,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 41.59,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 41.07,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 40.47,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 40.21,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 40.21,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 39.94,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 39.94,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 39.27,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 39.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 39.34,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 39.54,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 39.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 39.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 39.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 39.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 39.81,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 39.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 40.8,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 40.79,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 40.76,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 40.84,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 40.84,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. SV-era chase pool. Secret-rare numbers provisional unless source-anchored elsewhere in this file."
-   }
-  },
-  {
-   "id": "me55-158",
-   "name": "Mew ex",
-   "number": "158",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "Futuristic Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/158",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 33.42,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 33.42,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 33.63,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 30.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 30.24,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 29.28,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 26.83,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 28.32,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 29.1,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 28.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 28.23,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 28.76,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 29.34,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 29.3,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 29.87,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 29.7,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 29.84,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 30.43,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 30.22,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 30.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 31.35,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 31.35,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 31.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 32.13,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 32.32,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 34.61,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 34.65,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 39.52,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 38.57,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. 30th Celebration was TCGplayer Q3 #1 new set by GMV (sealed+singles). SIR/Futuristic numbers 147-158 per Bill's Archive/Cardrake. Dec 2026 pass:\u2026"
-   }
-  },
-  {
-   "id": "me55-155",
-   "name": "Jirachi ex",
-   "number": "155",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/155",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 28.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 28.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 28.91,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 27.91,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 28.21,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 28.31,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 28.26,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 26.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 26.72,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 27.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 27.62,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 27.64,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 27.61,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 28.28,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 27.86,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 26.91,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 27.79,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 28.06,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 27.97,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 27.28,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 29.2,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 29.2,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 30.21,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 31.16,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 31.7,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 32.64,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 31.17,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 30.97,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 29.93,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. 30th Celebration was TCGplayer Q3 #1 new set by GMV (sealed+singles). SIR/Futuristic numbers 147-158 per Bill's Archive/Cardrake. Dec 2026 pass:\u2026"
-   }
-  },
-  {
-   "id": "me55-153",
-   "name": "Sylveon ex",
-   "number": "153",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/153",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 33.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 33.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 33.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 32.39,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 31.69,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 33.04,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 31.01,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 28.45,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 30.23,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 30.35,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 30.36,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 29.19,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 30.46,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 31.05,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 31.21,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 30.69,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 30.65,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 30.63,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 30.92,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 31.65,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 32.75,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 32.75,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 32.9,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 32.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 35.0,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 35.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 35.03,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 35.55,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 35.89,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. 30th Celebration was TCGplayer Q3 #1 new set by GMV (sealed+singles). SIR/Futuristic numbers 147-158 per Bill's Archive/Cardrake. Dec 2026 pass:\u2026"
-   }
-  },
-  {
-   "id": "me55-157",
-   "name": "Mewtwo ex",
-   "number": "157",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "Futuristic Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/157",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 26.13,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 26.13,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 26.14,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 26.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 26.5,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 26.72,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 25.52,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 25.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 25.47,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 25.69,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 24.75,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 24.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 24.34,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 24.08,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 24.31,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 23.22,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 23.98,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 22.25,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 20.41,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 20.97,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 22.76,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 22.76,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 22.05,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 22.39,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 23.52,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 25.07,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 24.03,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 26.82,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 25.93,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. 30th Celebration was TCGplayer Q3 #1 new set by GMV (sealed+singles). SIR/Futuristic numbers 147-158 per Bill's Archive/Cardrake. Dec 2026 pass:\u2026"
-   }
-  },
-  {
-   "id": "me55-149",
-   "name": "Pikachu ex",
-   "number": "149",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/149",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 33.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 33.49,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 34.16,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 34.43,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 34.11,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 32.62,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 32.05,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 32.3,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 32.72,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 32.71,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 32.84,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 33.11,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 33.35,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 33.79,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 34.17,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 33.87,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 33.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 33.77,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 34.0,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 33.13,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 36.41,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 36.41,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 36.77,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 39.94,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 39.31,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 41.38,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 37.06,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 36.44,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 37.62,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. 30th Celebration was TCGplayer Q3 #1 new set by GMV (sealed+singles). SIR/Futuristic numbers 147-158 per Bill's Archive/Cardrake. Dec 2026 pass:\u2026"
-   }
-  },
-  {
-   "id": "me55-156",
-   "name": "Salamence ex",
-   "number": "156",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/156",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 10.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 10.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 10.39,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 10.39,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 10.27,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 9.62,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 9.65,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 10.29,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 10.82,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 10.0,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 9.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 9.07,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 9.01,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 9.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 9.28,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 9.18,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 8.86,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 8.89,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 9.11,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 9.46,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 9.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 9.58,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 9.98,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 10.04,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 10.38,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 10.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 10.81,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 11.44,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 11.15,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. 30th Celebration was TCGplayer Q3 #1 new set by GMV (sealed+singles). SIR/Futuristic numbers 147-158 per Bill's Archive/Cardrake. Dec 2026 pass:\u2026"
-   }
-  },
-  {
-   "id": "me55-148",
-   "name": "Greninja ex",
-   "number": "148",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/148",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 13.86,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 13.86,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 14.19,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 14.74,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 14.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 13.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 13.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 13.66,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 12.95,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 13.17,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 13.37,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 12.89,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 13.45,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 13.62,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 12.67,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 12.62,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 12.22,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 12.5,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 12.79,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 12.42,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 13.4,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 13.4,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 13.63,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 13.72,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 14.37,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 14.38,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 13.67,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 14.84,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 14.92,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. 30th Celebration was TCGplayer Q3 #1 new set by GMV (sealed+singles). SIR/Futuristic numbers 147-158 per Bill's Archive/Cardrake. Dec 2026 pass:\u2026"
-   }
-  },
-  {
-   "id": "me55-147",
-   "name": "Fuecoco ex",
-   "number": "147",
-   "set": "30th Celebration",
-   "setId": "me55",
-   "rarity": "Special Illustration Rare",
-   "image": "https://assets.tcgdex.net/en/me/30th/147",
-   "closes": [
-    {
-     "d": "2026-11-07",
-     "p": 9.22,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-08",
-     "p": 9.22,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-09",
-     "p": 9.48,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-10",
-     "p": 10.03,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-11",
-     "p": 9.28,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-12",
-     "p": 9.91,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-13",
-     "p": 9.54,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-14",
-     "p": 9.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-15",
-     "p": 9.65,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-16",
-     "p": 9.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-17",
-     "p": 8.73,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-18",
-     "p": 8.72,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-19",
-     "p": 9.17,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-20",
-     "p": 8.86,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-21",
-     "p": 8.83,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-22",
-     "p": 9.19,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-23",
-     "p": 9.15,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-24",
-     "p": 9.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-25",
-     "p": 9.99,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-26",
-     "p": 9.46,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-27",
-     "p": 9.71,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-28",
-     "p": 9.71,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-29",
-     "p": 9.57,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-11-30",
-     "p": 10.39,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-01",
-     "p": 10.64,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-02",
-     "p": 10.81,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-03",
-     "p": 10.36,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-04",
-     "p": 10.18,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
-     "d": "2026-12-05",
-     "p": 10.05,
-     "s": null,
-     "src": "tcgplayer"
-    }
-   ],
-   "why": {
-    "label": "Unknown",
-    "reason": "GAP POOL ONLY \u2014 no sales evidence in this pass. 30th Celebration was TCGplayer Q3 #1 new set by GMV (sealed+singles). SIR/Futuristic numbers 147-158 per Bill's Archive/Cardrake. Dec 2026 pass:\u2026"
+    "reason": ""
    }
   },
   {
@@ -12510,7 +8373,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Q3 2026 unique-buyer #10 ($2.05). Dec 2026 pass: TCGplayer Nov 2026 copies-sold #76 ($1-49.99 band), avg $1.61."
+    "reason": ""
    }
   },
   {
@@ -12531,7 +8394,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #1 ($1-49.99 band), avg $2.43 \u2014 highest-velocity low-price single; 30 Pikachu Rares, ~400 packs to complete the set, so most buy as singles. High copies, tiny traded\u2026"
+    "reason": ""
    }
   },
   {
@@ -12552,7 +8415,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #2 ($1-49.99 band), avg $1.41 \u2014 most playable card in 30th Celebration. High copies, tiny traded value \u2014 volume signal only."
+    "reason": ""
    }
   },
   {
@@ -12573,7 +8436,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #3 ($1-49.99 band), avg $1.02. High copies, tiny traded value \u2014 volume signal only."
+    "reason": ""
    }
   },
   {
@@ -12594,7 +8457,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #4 ($1-49.99 band), avg $5.59 \u2014 most playable card in Delta Reign. Copies-sold rank, not GMV."
+    "reason": ""
    }
   },
   {
@@ -12615,7 +8478,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #5 ($1-49.99 band), avg $5.98 \u2014 base-rarity Mega Rayquaza ex, distinct from the SIR #138 and Hyper Rare #141. Copies-sold rank, not GMV."
+    "reason": ""
    }
   },
   {
@@ -12636,7 +8499,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #41 ($1-49.99 band), avg $28.06 \u2014 30th Celebration UPC (Night) Pikachu ex promo. Copies-sold rank, not GMV. pokemontcg.io carries no mep set \u2014 TCGdex id used; add\u2026"
+    "reason": ""
    }
   },
   {
@@ -12657,7 +8520,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "TCGplayer Nov 2026 copies-sold #61 ($1-49.99 band), avg $44.26 \u2014 30th Celebration UPC Espeon ex promo. Copies-sold rank, not GMV. pokemontcg.io carries no mep set \u2014 TCGdex id used; add mep-108 to\u2026"
+    "reason": ""
    }
   },
   {
@@ -12678,7 +8541,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Hoshino Nov 2026: Raw NM median $29.98 (39 sales), 4th-dearest Delta Reign raw card; recorded-sales traded value ~$1,169 for November only (39 x $29.98), NOT a 90-day figure. No TCGplayer Nov\u2026"
+    "reason": ""
    }
   },
   {
@@ -12699,7 +8562,7 @@
    ],
    "why": {
     "label": "Unknown",
-    "reason": "Hoshino Nov 2026: Raw NM median $28.63 (44 sales), 5th-dearest Delta Reign raw card; recorded-sales traded value ~$1,260 for November only (44 x $28.63), NOT a 90-day figure. No TCGplayer Nov\u2026"
+    "reason": ""
    }
   }
  ]

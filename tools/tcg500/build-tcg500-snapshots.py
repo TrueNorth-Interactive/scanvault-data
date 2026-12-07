@@ -446,6 +446,13 @@ def main():
         cid = con.get("id")
         if not cid:
             continue
+        # No-sales-evidence gap-pool rows are research placeholders, not
+        # index constituents. They stay waiting until real traded-value
+        # evidence replaces the placeholder note; pricing them anyway let
+        # thin/no-sales cards skew the index and movers (Dec 6, 2026).
+        if str(con.get("why") or "").startswith("GAP POOL ONLY"):
+            out_cards.append({"id": cid, "name": con.get("name", ""), "closes": []})
+            continue
         card = {
             "id": cid,
             "name": con.get("name", ""),
@@ -456,7 +463,9 @@ def main():
             "image": con.get("image"),
             # Rebase: closes restart from today only — yesterday's closes
             # are the OLD rail's values and must never feed move math.
-            "closes": ([] if args.rebase else
+            # Identity correction (image/mapping changed): old closes belong
+            # to the wrong card and must not carry into move math.
+            "closes": ([] if args.rebase or ((prev_cards.get(cid) or {}).get("image") and con.get("image") and (prev_cards.get(cid) or {}).get("image") != con.get("image")) else
                        list((prev_cards.get(cid) or {}).get("closes") or [])),
         }
         # Drop a duplicate close for as_of (idempotent re-run), then append.
@@ -482,6 +491,19 @@ def main():
                     time.sleep(delay)
         if updated:
             updated_seen.add(updated)
+        # Placeholder prices (e.g. $0.01) and absurd one-day jumps are data
+        # errors, not market moves. Quarantine them instead of publishing
+        # a fake mover/index step.
+        if market is not None and market <= 0.05:
+            print("quarantine placeholder price: %s %s" % (cid, market))
+            market = None
+        if market is not None and card["closes"]:
+            prior = sorted(card["closes"], key=lambda cl: cl.get("d", ""))[-1]
+            if prior.get("p", 0) > 0.05:
+                pct = (market - prior["p"]) / prior["p"] * 100
+                if pct > 200 or pct < -80:
+                    print("quarantine absurd move: %s %s -> %s (%s%%)" % (cid, prior["p"], market, round(pct, 1)))
+                    market = None
         if market is not None:
             card["closes"].append({"d": as_of, "p": round(market, 2), "s": None, "src": "tcgplayer"})
             card["closes"] = card["closes"][-MAX_CLOSES:]
@@ -499,10 +521,10 @@ def main():
             # one). Reason is the research note truncated at a word
             # boundary to 200 chars; the full note stays in
             # tcg500-constituents.json.
-            note = str(con["why"])
             label = "Confirmed" if con.get("evidenceTier") == "direct" else "Unknown"
-            reason = note if len(note) <= 200 else note[:197].rsplit(" ", 1)[0] + "…"
-            card["why"] = {"label": label, "reason": reason}
+            # Research notes stay in constituents; never publish internal
+            # evidence text into the app.
+            card["why"] = {"label": label, "reason": ""}
         out_cards.append(card)
 
     if refreshed == 0:
