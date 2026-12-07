@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T11:21:31Z",
-  "count": 5278,
-  "bytes": 1308001,
-  "source": "DigimonCard.io getAllCards + search (card= batched, 100/batch); tcgcsv TCGplayer market (category 63) \u2014 Normal market as p; foil-only base printings filed at Foil market (no Normal price exists for the card; see build-digimon.py resolve)"
+  "generatedAt": "2026-12-07T12:19:24Z",
+  "count": 5293,
+  "bytes": 1311842,
+  "source": "DigimonCard.io getAllCards + search (card= batched, 100/batch); p carried from previous published DB (no live price source in builder)"
 }

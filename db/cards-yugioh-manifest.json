@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T11:16:56Z",
-  "count": 39232,
-  "bytes": 8816921,
-  "source": "YGOPRODeck cardinfo.php + PriceCharting search fill (10558 rows)"
+  "generatedAt": "2026-12-07T12:20:56Z",
+  "count": 39313,
+  "bytes": 8735739,
+  "source": "YGOPRODeck cardinfo.php (set_price as p; previous published p carried where set_price absent)"
 }
