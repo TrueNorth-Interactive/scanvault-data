@@ -8,5 +8,11 @@
  "wholeFile": "vision-pokemon-whole.f16",
  "artFile": "vision-pokemon-art.f16",
  "modelFile": "dinov2-small-quantized.onnx",
- "bytes": 35003246
+ "bytes": 35003246,
+ "hashes": {
+  "index": "7bab4990c97b8b3040792bc6d10d4bf64177ff236feaef45da4fd1c024ea6566",
+  "whole": "35b04b5a603328ebd520748dd2179851914193b03cef69935d91871a35effbdc",
+  "art": "f90868cdded4338400685e6a82ca0981c8cd6c9c93f261bc5f927aa83105c2ab",
+  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+ }
 }
