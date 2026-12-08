@@ -8,5 +8,11 @@
  "wholeFile": "vision-mtg-whole.f16",
  "artFile": "vision-mtg-art.f16",
  "modelFile": "dinov2-small-quantized.onnx",
- "bytes": 166691163
+ "bytes": 166691163,
+ "hashes": {
+  "index": "160fe17f547fbfb5f45ded5e791fab3d219a1e23a9ac8e3b142a1031f6dd52d9",
+  "whole": "535d38c7cb9a3117ae9635b9d542f1dec17ae31ab460778fa46f3ae14b4a84c0",
+  "art": "ad3301ddc9beae9f4c5b824b4b4641e93aaade8b9adc77a2c528b6202eecbe36",
+  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+ }
 }
