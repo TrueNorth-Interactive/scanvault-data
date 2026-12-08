@@ -8,5 +8,11 @@
  "indexFile": "vision-lorcana-index.json",
  "wholeFile": "vision-lorcana-whole.f16",
  "artFile": "vision-lorcana-art.f16",
- "modelFile": "dinov2-small-quantized.onnx"
+ "modelFile": "dinov2-small-quantized.onnx",
+ "hashes": {
+  "index": "cebb81a597fe3820335f0d724168fbd9a89de66abdd1d73400fac817f1c61b3c",
+  "whole": "c7634de7fef23a6f21129456b7562f19ada15d7dec5331d658e8b15b794d8969",
+  "art": "089573c99710ccfb00ccd3e6495734d7ad2ac8c1dfb956972d9a2317f5088f10",
+  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+ }
 }
