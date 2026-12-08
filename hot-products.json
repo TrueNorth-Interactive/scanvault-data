@@ -39,15 +39,15 @@
       "tag": "Hot"
     },
     {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-fra-secretlair.jpg",
-      "name": "Reality Fracture Secret Lair Bundle",
-      "q": "magic the gathering reality fracture secret lair bundle",
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-trk-booster-box.png",
+      "name": "MTG — Universes Beyond: Star Trek — Play Booster Box",
+      "q": "magic the gathering mtg universes beyond star trek play booster box",
       "tag": "Hot"
     },
     {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-festival-in-a-box-atlanta-2026.jpg",
-      "name": "Festival in a Box: Atlanta 2026",
-      "q": "magic the gathering festival in a box atlanta 2026",
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-fra-secretlair.jpg",
+      "name": "Reality Fracture Secret Lair Bundle",
+      "q": "magic the gathering reality fracture secret lair bundle",
       "tag": "Hot"
     }
   ],
@@ -131,6 +131,18 @@
   ],
   "digimon": [
     {
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt26-box.jpg",
+      "name": "BT-26: Booster Timeless Bonds — Booster Box",
+      "q": "digimon card game bt 26 booster timeless bonds booster box",
+      "tag": "Hot"
+    },
+    {
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt24-box.jpg",
+      "name": "BT-24: Booster Time Stranger — Booster Box",
+      "q": "digimon card game bt 24 booster time stranger booster box",
+      "tag": "Hot"
+    },
+    {
       "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt15-box.jpg",
       "name": "BT-15: Booster Exceed Apocalypse — Booster Box",
       "q": "digimon card game bt 15 booster exceed apocalypse booster box",
@@ -141,20 +153,8 @@
       "name": "BT-14: Booster Blast Ace — Booster Box",
       "q": "digimon card game bt 14 booster blast ace booster box",
       "tag": "Hot"
-    },
-    {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt13-box.jpg",
-      "name": "BT-13: Booster Versus Royal Knights — Booster Box",
-      "q": "digimon card game bt 13 booster versus royal knights booster box",
-      "tag": "Hot"
-    },
-    {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-ex04-box.jpg",
-      "name": "EX-04: Theme Booster Alternative Being — Booster Box",
-      "q": "digimon card game ex 04 theme booster alternative being booster box",
-      "tag": "Hot"
     }
   ],
   "note": "Home Hot Products, per genre. Refreshed daily by the hot-products watcher: newest released sealed products with verified art, per genre. Not a sales ranking -- no free source publishes one this machine can read.",
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
