@@ -8,5 +8,11 @@
  "indexFile": "vision-yugioh-index.json",
  "wholeFile": "vision-yugioh-whole.f16",
  "artFile": "vision-yugioh-art.f16",
- "modelFile": "dinov2-small-quantized.onnx"
+ "modelFile": "dinov2-small-quantized.onnx",
+ "hashes": {
+  "index": "0e46af26233651a9b35d7baf6f7232a22e5b6bf53b7893405a0037ae7eabba25",
+  "whole": "8ab36fe4c64e74a1137d3144a5a56ed6ed3c36f595e0844e1aad531ae2740b61",
+  "art": "0b3f925fd357cd925b434a1c770a047dc274441fa77988da3f6b83d25b5cad65",
+  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+ }
 }
