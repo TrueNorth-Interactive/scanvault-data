@@ -8,5 +8,11 @@
  "indexFile": "vision-onepiece-index.json",
  "wholeFile": "vision-onepiece-whole.f16",
  "artFile": "vision-onepiece-art.f16",
- "modelFile": "dinov2-small-quantized.onnx"
+ "modelFile": "dinov2-small-quantized.onnx",
+ "hashes": {
+  "index": "8146cb1031b7c442d7e0dc330f8e1e1ab0ebb2d6e7f6bd54ef9c4cd6f6a10ffe",
+  "whole": "a7ff32d3210e7617cb444813aa67b728f2060ceb3a0ac3e9716274bd798bb682",
+  "art": "c33585d4911b7394ec8057d8af210f4d004671ff0b97cbc50b9c4d9e96a74db2",
+  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+ }
 }
