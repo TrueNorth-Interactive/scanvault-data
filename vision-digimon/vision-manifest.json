@@ -8,5 +8,11 @@
  "indexFile": "vision-digimon-index.json",
  "wholeFile": "vision-digimon-whole.f16",
  "artFile": "vision-digimon-art.f16",
- "modelFile": "dinov2-small-quantized.onnx"
+ "modelFile": "dinov2-small-quantized.onnx",
+ "hashes": {
+  "index": "3750f5b34f87ff7a7fa7bf1d0006256742be28d6c8e678d32be2dcb672feb344",
+  "whole": "21062df46381b39e0cd93b687b5dd8f47d9f63009d2149a26e1b6412ca1eaea5",
+  "art": "7a8ac1ca1b718b373854dda12840ced80fb487a7cc8de46cbe382da0cc1111e1",
+  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+ }
 }
