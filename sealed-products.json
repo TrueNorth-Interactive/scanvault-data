@@ -3190,7 +3190,8 @@
   "type": "box",
   "msrpUSD": 119.76,
   "releaseDate": "2026-01-23",
-  "upc": "810158835429"
+  "upc": "810158835429",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt24-box.jpg"
  },
  {
   "genre": "digimon",
@@ -3245,7 +3246,8 @@
   "type": "box",
   "msrpUSD": 119.76,
   "releaseDate": "2026-09-04",
-  "upc": "810199500386"
+  "upc": "810199500386",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt26-box.jpg"
  },
  {
   "genre": "digimon",
@@ -3305,7 +3307,8 @@
   "set": "Burst Protocol",
   "setId": "bpro",
   "type": "booster-box",
-  "upc": "083717870524"
+  "upc": "083717870524",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ygo-burst-protocol-box.jpg"
  },
  {
   "genre": "yugioh",
@@ -3316,7 +3319,8 @@
   "set": "Blazing Dominion",
   "setId": "blzd",
   "type": "booster-box",
-  "upc": "083717871569"
+  "upc": "083717871569",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ygo-blazing-dominion-box.jpg"
  },
  {
   "genre": "yugioh",
@@ -3532,7 +3536,8 @@
     "set": "Star Trek",
     "setId": "trk",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-trk-booster-box.png"
   },
   {
     "genre": "mtg",
@@ -3543,7 +3548,8 @@
     "set": "Reality Fracture",
     "setId": "fra",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-fra-booster-box.png"
   },
   {
     "genre": "mtg",
@@ -3554,7 +3560,8 @@
     "set": "Reality Fracture",
     "setId": "fra",
     "type": "box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-fra-box.png"
   },
   {
     "genre": "mtg",
@@ -3565,7 +3572,8 @@
     "set": "The Hobbit",
     "setId": "hob",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-hob-booster-box.png"
   },
   {
     "genre": "mtg",
@@ -3576,7 +3584,8 @@
     "set": "Marvel Super Heroes",
     "setId": "msh",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-msh-booster-box.png"
   },
   {
     "genre": "yugioh",
