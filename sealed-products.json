@@ -3619,5 +3619,16 @@
     "setId": "mams",
     "type": "box",
     "upc": ""
+  },
+  {
+    "genre": "mtg",
+    "id": "mtg-msh-box",
+    "msrpUSD": null,
+    "name": "MTG — Universes Beyond: Marvel Super Heroes — Beginner Box",
+    "releaseDate": "2026-06-26",
+    "set": "Marvel Super Heroes",
+    "setId": "msh",
+    "type": "box",
+    "upc": ""
   }
 ]
