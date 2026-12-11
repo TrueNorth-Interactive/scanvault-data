@@ -1,0 +1,23 @@
+{
+ "schemaVersion": 1,
+ "generated": "2026-12-11T12:46:33.300047+00:00",
+ "cards": [
+  {
+   "id": "otd-ep082",
+   "episode": 82,
+   "episodeDate": "2026-12-11",
+   "title": "Hitler Handed Roosevelt His War",
+   "number": "EP 082",
+   "flavor": "Germany declares war on America \u2014 the decision Hitler never had to make.",
+   "earn": "Save this code for ScanVault",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep082.webp",
+   "focalX": 0.5,
+   "focalY": 0.4,
+   "youtubeVideoId": "_q30vKrGRzo",
+   "youtubeUrl": "https://www.youtube.com/watch?v=_q30vKrGRzo",
+   "codeHashes": [
+    "4c1d81647e19833ade137217f37cd6f2cb506f4f644d8dcd3bc8808355b3a960"
+   ]
+  }
+ ]
+}
