@@ -3607,7 +3607,8 @@
     "set": "Glorious Victors",
     "setId": "glvi",
     "type": "booster-box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-glvi-booster-box.jpg"
   },
   {
     "genre": "yugioh",
@@ -3618,7 +3619,8 @@
     "set": "Magnificent Maestros",
     "setId": "mams",
     "type": "box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/yg-mams-box.jpg"
   },
   {
     "genre": "mtg",
@@ -3629,6 +3631,7 @@
     "set": "Marvel Super Heroes",
     "setId": "msh",
     "type": "box",
-    "upc": ""
+    "upc": "",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-msh-box.png"
   }
 ]
