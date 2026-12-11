@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0e1a">
+<meta name="description" content="A trading-card collection snapshot shared from ScanVault by True North Interactive.">
+<!-- Link-preview card (WhatsApp, iMessage, Telegram, Discord, X, …): these
+     tags are what a preview crawler reads. The page itself is static, so the
+     title/description/icon are the same for every share — a per-collection
+     best-card thumbnail is NOT possible here, because the collection data
+     lives after the # in the link, which crawlers never receive (see the
+     share.js short-link note for the version that can do it). -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ScanVault">
+<meta property="og:title" content="Collection Showcase — ScanVault">
+<meta property="og:description" content="A trading-card collection snapshot shared from ScanVault by True North Interactive.">
+<meta property="og:url" content="https://truenorth-interactive.ca/scanvault-data/showcase.html">
+<meta property="og:image" content="https://truenorth-interactive.ca/scanvault-data/scanvault-logo.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1600">
+<meta property="og:image:alt" content="ScanVault logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Collection Showcase — ScanVault">
+<meta name="twitter:description" content="A trading-card collection snapshot shared from ScanVault by True North Interactive.">
+<meta name="twitter:image" content="https://truenorth-interactive.ca/scanvault-data/scanvault-logo.png">
+<title>Collection Showcase — ScanVault</title>
+<style>
+:root{
+  --bg:#0b0e1a; --bg2:#10162e; --card:#151b36; --line:#26305a;
+  --txt:#eef1ff; --mut:#9aa3c7; --gold:#f2b73c; --cyan:#53dbff;
+  --good:#3ddc84; --bad:#ff5d5d;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; color:var(--txt);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:
+    radial-gradient(900px 480px at 50% -120px, rgba(83,219,255,.10), transparent 60%),
+    radial-gradient(700px 420px at 85% 10%, rgba(242,183,60,.07), transparent 60%),
+    var(--bg);
+}
+.wrap{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+.hero{text-align:center;padding:34px 18px 26px}
+.kicker{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);
+  border:1px solid rgba(83,219,255,.35);border-radius:999px;padding:6px 14px;margin-bottom:14px}
+.hero h1{margin:0 0 6px;font-size:clamp(22px,4.5vw,32px);letter-spacing:.01em}
+.hero h1 .gold{color:var(--gold)}
+.total{font-size:clamp(44px,10vw,76px);font-weight:800;color:var(--gold);margin:10px 0 2px;
+  text-shadow:0 0 34px rgba(242,183,60,.25)}
+.sub{color:var(--mut);font-size:14px;margin:0}
+.sub b{color:var(--txt)}
+.sec{margin-top:30px}
+.sec h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);
+  border-bottom:1px solid var(--line);padding-bottom:8px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card .art{position:relative;aspect-ratio:5/7;background:linear-gradient(150deg,#1c2450,#10142b);display:flex;align-items:center;justify-content:center}
+.card .art img{width:100%;height:100%;object-fit:cover;display:block}
+.card .art .ph{font-size:34px;color:var(--mut);opacity:.5}
+/* (2026-11-24 showcase-grade, Dan) Gold grade chip on graded cards —
+   absolute on the art corner for top cards, inline for mover rows. */
+.gd{position:absolute;left:8px;bottom:8px;background:var(--gold);color:#1a1405;font-size:11px;font-weight:800;
+  padding:3px 9px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.45);white-space:nowrap}
+.mrow .gd{position:static;flex:none}
+.card .ci{padding:9px 10px}
+.card .nm{font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .st{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.card .vl{font-size:14px;font-weight:800;color:var(--cyan);margin-top:5px}
+.movers{display:flex;flex-direction:column;gap:8px}
+.mrow{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.mrow .mn{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.delta{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;flex:none}
+.delta.up{color:#06281a;background:var(--good)}
+.delta.down{color:#3d0a0a;background:var(--bad)}
+.delta.flat{color:var(--mut);background:transparent;border:1px solid var(--line)} /* (2026-10-28 loop-r8) neutral pill for flat movers */
+.cta-wrap{text-align:center;margin-top:38px;padding:26px 18px;border:1px solid var(--line);
+  border-radius:18px;background:linear-gradient(150deg,#141b3a,#0d1226)}
+.cta-wrap p{color:var(--mut);font-size:14px;margin:0 0 16px}
+.btn-gold{display:inline-block;background:var(--gold);color:#1a1405;font-weight:800;font-size:16px;
+  padding:14px 28px;border-radius:14px;text-decoration:none;box-shadow:0 8px 28px rgba(242,183,60,.28)}
+.btn-gold:active{transform:scale(.98)}
+/* (2026-11-24 showcase-cta, Dan) Short mid-page CTA after the top
+   cards, for visitors who never reach the bottom. Stacks on narrow. */
+.cta-mid{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;
+  padding:16px 18px;border:1px solid rgba(242,183,60,.45);border-radius:16px;
+  background:linear-gradient(150deg,rgba(242,183,60,.14),rgba(242,183,60,.04))}
+.cta-mid b{display:block;font-size:15px}
+.cta-mid span{color:var(--mut);font-size:13px}
+.cta-mid .btn-gold{padding:12px 20px;font-size:15px;flex:none;white-space:nowrap}
+.cta-bullets{list-style:none;margin:0 0 18px;padding:0;text-align:left;display:inline-block}
+.cta-bullets li{color:var(--txt);font-size:14px;margin:5px 0}
+.cta-bullets li::before{content:"◆ ";color:var(--gold);font-size:11px}
+@media (max-width:480px){.cta-mid{flex-direction:column;align-items:stretch;text-align:center}.cta-mid .btn-gold{width:100%}}
+.fine{margin-top:22px;text-align:center;color:var(--mut);font-size:12px;line-height:1.6}
+.fine b{color:var(--txt)}
+.empty{text-align:center;padding:70px 20px}
+.empty h1{font-size:24px;margin:0 0 10px}
+.empty p{color:var(--mut);font-size:15px;line-height:1.6;max-width:440px;margin:0 auto 24px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="showcase" class="hidden">
+    <div class="hero">
+      <span class="kicker">ScanVault collection showcase</span>
+      <h1 id="scTitle"><span class="gold">Collection</span></h1>
+      <div class="total" id="scTotal">$0</div>
+      <p class="sub" id="scSub"></p>
+    </div>
+    <div class="sec" id="scTopSec">
+      <h2>Top cards</h2>
+      <div class="grid" id="scTop"></div>
+    </div>
+    <div class="cta-mid" id="scMidCta">
+      <div><b>Your cards could look like this.</b><span>Scan your first card in seconds — free to start.</span></div>
+      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault">Get ScanVault free</a>
+    </div>
+    <div class="sec" id="scMoversSec">
+      <h2>Biggest movers</h2>
+      <div class="movers" id="scMovers"></div>
+    </div>
+    <div class="cta-wrap">
+      <p>This is a snapshot shared by its owner — no account needed to view it.</p>
+      <p style="color:var(--txt);font-size:17px;font-weight:700">Your cards could look like this.</p>
+      <ul class="cta-bullets">
+        <li>Scan a card and see what it's worth</li>
+        <li>Track your whole collection in one place</li>
+        <li>Get price alerts when a card moves</li>
+      </ul>
+      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault">Get ScanVault free — scan your first card in seconds</a>
+      <p style="margin:12px 0 0;font-size:12px">Free to start — 7-day free trial, then $24.99 one-time.</p>
+      <p style="margin:14px 0 0;font-size:13px"><a href="https://truenorth-interactive.ca/" style="color:var(--mut)">Visit the True North Interactive website</a></p>
+      <p style="margin:16px 0 0">Flexing yours? Post it with <b>#ScanVault</b>.</p>
+    </div>
+    <p class="fine">Made with <b>ScanVault</b> by <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.<br>
+    This page is fully static: your visit is not tracked, and nothing is stored or sent anywhere.</p>
+  </div>
+  <div id="broken" class="hidden">
+    <div class="empty">
+      <h1>This showcase link looks broken or empty.</h1>
+      <p>The link may have been copied incompletely, or it was made by an older version of ScanVault. Ask the owner to generate a fresh share link.</p>
+      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault">Get ScanVault free — scan your first card in seconds</a>
+      <p class="fine">Made with <b>ScanVault</b> by <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.</p>
+    </div>
+  </div>
+</div>
+<script>
+'use strict';
+// Pure logic first (no DOM at import time) so this script can be validated
+// with a real module import in node: the extraction appends an export list.
+function decodePayload(hash) {
+  try {
+    if (!hash) return null;
+    var h = hash.charAt(0) === '#' ? hash.slice(1) : hash;
+    if (!h) return null;
+    return JSON.parse(decodeURIComponent(atob(h)));
+  } catch (e) { return null; }
+}
+function isValidPayload(p) {
+  return !!(p && typeof p === 'object' && !Array.isArray(p) &&
+    Number.isFinite(p.totalValue) && Number.isFinite(p.cardCount) &&
+    Array.isArray(p.top10));
+}
+function escHtml(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (m) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m];
+  });
+}
+function fmtUSD(v) {
+  var n = Number(v);
+  if (!Number.isFinite(n)) n = 0;
+  return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+// (2026-11-24 share-currency, Dan) Display-currency rendering: a payload
+// minted after the app change carries currency + fxRate +
+// totalValueDisplay (the sharer's display currency, the rate used, and
+// the converted total). Render those when all three are valid; old
+// payloads (no new fields) and any invalid new field render USD exactly
+// as before, so already-shared links are byte-identical.
+function hasDisplayFields(p) {
+  return !!(p && typeof p === 'object' &&
+    typeof p.currency === 'string' && /^[A-Z]{3}$/.test(p.currency) &&
+    Number.isFinite(p.fxRate) && p.fxRate > 0 &&
+    Number.isFinite(p.totalValueDisplay));
+}
+function fmtDisplay(v, fxRate) {
+  var n = Number(v) * fxRate;
+  if (!Number.isFinite(n)) n = 0;
+  return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+function heroTotal(m) {
+  if (m.display) return fmtUSD(m.display.totalValueDisplay) + ' ' + m.display.currency;
+  return fmtUSD(m.totalValue) + ' USD';
+}
+function cardValueText(v, m) {
+  if (m.display) return fmtDisplay(v, m.display.fxRate);
+  return fmtUSD(v);
+}
+function fmtDelta(d) {
+  var n = Number(d);
+  if (!Number.isFinite(n)) n = 0;
+  return (n > 0 ? '+' : '') + n.toFixed(1) + '%';
+}
+// (lane7) Same public-host rule as the share Worker's safeTopImg.
+function safeCardImg(v) {
+  if (typeof v !== 'string' || !v || v.length > 500 || /[\u0000-\u0020\\]/.test(v)) return '';
+  try {
+    var x = new URL(v); var h = x.hostname.toLowerCase().replace(/\.+$/, '');
+    if (x.protocol !== 'https:' || x.username || x.password || (x.port && x.port !== '443')) return '';
+    if (!h || h.indexOf('.') === -1 || h.indexOf('..') !== -1 || h.startsWith('.')
+      || h === 'localhost' || /\.(localhost|local|internal|home\.arpa|lan|home|corp|intranet)$/.test(h)) return '';
+    var m = h.match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/);
+    if (m) { var a = +m[1], b = +m[2], c2 = +m[3];
+      if (a === 0 || a === 10 || a === 127 || a >= 224 || (a === 169 && b === 254) || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) || (a === 100 && b >= 64 && b <= 127) || (a === 198 && (b === 18 || b === 19)) || (a === 192 && b === 0 && (c2 === 0 || c2 === 2)) || (a === 198 && b === 51 && c2 === 100) || (a === 203 && b === 0 && c2 === 113)) return ''; }
+    if (h.indexOf(':') !== -1) {
+      if (!/^[23][0-9a-f]{3}:/.test(h) || h.startsWith('2001:db8:') || h.startsWith('2001:0:') || h.startsWith('2002:')) return ''; }
+    return v;
+  } catch (e) { return ''; }
+}
+// Render-model: plain data the DOM writer consumes (kept separate so the
+// pure layer stays testable without a browser).
+function showcaseModel(p) {
+  var top = p.top10.slice(0, 10).map(function (c) {
+    /* (2026-10-28 loop-r9) A null entry used to throw on c.name and abort the render mid-way, leaving the hero at its $0 default with no cards and no broken state. Coerce it to an empty card instead. */
+    c = c || {};
+    return {
+      name: String(c.name || 'Unknown card'),
+      set: String(c.set || ''),
+      value: Number.isFinite(c.value) ? c.value : 0,
+      // (lane7) Public https only, mirroring the Worker's safeTopImg:
+      // http/private/credentialed/non-443 imageUrls made every visitor's
+      // browser probe that origin (crafted long-link payloads included).
+      imageUrl: safeCardImg(c.imageUrl),
+      // (2026-11-24 showcase-grade, Dan) Graded cards carry grade
+      // ("PSA 9"); raw cards carry none and old payloads carry no
+      // field at all — both render with no chip, no crash. Capped so
+      // a crafted payload can't stretch the chip.
+      grade: (typeof c.grade === 'string' && c.grade.trim()) ? c.grade.trim().slice(0, 12) : ''
+    };
+  });
+  var movers = Array.isArray(p.biggestMovers) ? p.biggestMovers.slice(0, 5).map(function (m) {
+    /* (2026-10-28 loop-r9) Same null-entry guard as the top cards above: a null mover aborted the whole render. */
+    m = m || {};
+    return {
+      name: String(m.name || 'Unknown card'),
+      delta: Number.isFinite(m.delta) ? m.delta : 0,
+      grade: (typeof m.grade === 'string' && m.grade.trim()) ? m.grade.trim().slice(0, 12) : ''
+    };
+  }) : [];
+  return {
+    genre: String(p.genre || 'Collection'),
+    totalValue: p.totalValue,
+    display: hasDisplayFields(p) ? { currency: p.currency, fxRate: p.fxRate, totalValueDisplay: p.totalValueDisplay } : null,
+    cardCount: p.cardCount,
+    sealedProducts: (p.sealedProducts != null ? (p.sealedProducts | 0) : (p.sealedCount | 0)), // (2026-10-28 loop-r4) staged for the next push: old payloads carry sealedCount but no sealedProducts — mirror the caption/dialog fallback so the sealed split does not vanish for already-shared links
+    asOf: String(p.asOf || ''),
+    top: top,
+    movers: movers
+  };
+}
+function cardArtHTML(c) {
+  // (2026-11-24 showcase-grade, Dan) Graded cards get a gold chip on
+  // the art corner; raw cards get none. The error handler swaps only
+  // the image (outerHTML), so a failed thumbnail keeps the chip.
+  var chip = c.grade ? '<span class="gd">' + escHtml(c.grade) + '</span>' : '';
+  if (c.imageUrl) {
+    return '<div class="art"><img loading="lazy" src="' + escHtml(c.imageUrl) + '" alt="' + escHtml(c.name) + '"' +
+      ' onerror="this.outerHTML=\'<span class=&quot;ph&quot;>&#10022;</span>\'">' + chip + '</div>';
+  }
+  return '<div class="art"><span class="ph">✦</span>' + chip + '</div>';
+}
+// DOM writer — runs only in a browser.
+function renderShowcase() {
+  // Short links served by the share Worker carry the payload as an
+  // injected global (never in the URL: setting location.hash put the
+  // whole payload in the address bar, so copying the link after opening
+  // pasted a long URL again and defeated the short link). Long fragment
+  // links still decode from the hash as before.
+  // (2026-10-28 loop-r6) A hash present in the URL is the newest instruction: a short-link tab (injected __SV_PAYLOAD__) that later receives a long-link hash used to keep rendering the old short payload, so same-tab hashchange only worked long->long.
+  var payload = window.location.hash ? decodePayload(window.location.hash) : null;
+  /* (2026-10-28 loop-r7) A present-but-unusable hash no longer discards the short link's own payload */
+  if (!isValidPayload(payload) && typeof window.__SV_PAYLOAD__ !== 'undefined' && window.__SV_PAYLOAD__) payload = window.__SV_PAYLOAD__;
+  var ok = isValidPayload(payload);
+  document.getElementById('showcase').classList.toggle('hidden', !ok);
+  document.getElementById('broken').classList.toggle('hidden', ok);
+  document.title = 'Collection Showcase — ScanVault'; // (2026-10-28 loop-r6) a valid->broken hashchange otherwise leaves the previous collection's title in place
+  if (!ok) return;
+  var m = showcaseModel(payload);
+  document.title = m.genre + ' collection — ScanVault showcase'; // (2026-10-28 rerun) staged for the next push: document.title is plain text, not markup — escHtml would show a literal &amp; for a genre containing &
+  document.getElementById('scTitle').innerHTML = escHtml(m.genre) + ' <span class="gold">collection</span>';
+  document.getElementById('scTotal').textContent = heroTotal(m); /* (2026-10-28 loop-r7) hero total carries the same explicit USD label as dialog/caption — (2026-11-24 share-currency) or the sharer's display currency when the payload carries it */
+  // (2026-10-28 loop-r5) Sealed-only sublines used to read "0 cards + N sealed products" — drop the cards clause when cardCount is 0. LOCAL-ONLY (staged, unpushed).
+  // (2026-10-28 loop-r6) Singular card count: a 1-card share read '1 cards' here while dialog, caption, and Worker OG all already singularize.
+  document.getElementById('scSub').innerHTML =
+    (m.cardCount > 0 ? '<b>' + m.cardCount.toLocaleString('en-US') + '</b> card' + (m.cardCount === 1 ? '' : 's') + (m.sealedProducts > 0 ? ' + <b>' + m.sealedProducts + '</b> sealed product' + (m.sealedProducts === 1 ? '' : 's') : '') : (m.sealedProducts > 0 ? '<b>' + m.sealedProducts + '</b> sealed product' + (m.sealedProducts === 1 ? '' : 's') : '<b>0</b> cards')) +
+    (m.asOf ? ' · snapshot ' + escHtml(m.asOf) : '');
+  document.getElementById('scTop').innerHTML = m.top.map(function (c) {
+    return '<div class="card">' + cardArtHTML(c) +
+      '<div class="ci"><div class="nm">' + escHtml(c.name) + '</div>' +
+      (c.set ? '<div class="st">' + escHtml(c.set) + '</div>' : '') +
+      '<div class="vl">' + escHtml(cardValueText(c.value, m)) + '</div></div></div>';
+  }).join('');
+  // (2026-10-28 loop-r4) Sealed-only shares have an empty top list: hide
+  // the section instead of rendering a bare "Top cards" header grid
+  // (mirrors the movers section's hidden toggle below).
+  document.getElementById('scTopSec').classList.toggle('hidden', !m.top.length);
+  document.getElementById('scMidCta').classList.toggle('hidden', !m.top.length);
+  var mvSec = document.getElementById('scMoversSec');
+  if (m.movers.length) {
+    mvSec.classList.remove('hidden');
+    document.getElementById('scMovers').innerHTML = m.movers.map(function (r) {
+      /* (2026-10-28 loop-r8) A flat mover (0.0%) used to render with the green "up" pill. Flat gets its own neutral style. */
+      var cls = r.delta > 0 ? 'up' : (r.delta < 0 ? 'down' : 'flat');
+      return '<div class="mrow"><span class="mn">' + escHtml(r.name) + '</span>' +
+        (r.grade ? '<span class="gd">' + escHtml(r.grade) + '</span>' : '') +
+        '<span class="delta ' + cls + '">' + escHtml(fmtDelta(r.delta)) + '</span></div>';
+    }).join('');
+  } else {
+    mvSec.classList.add('hidden');
+  }
+}
+if (typeof document !== 'undefined' && typeof window !== 'undefined') {
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', renderShowcase);
+  } else {
+    renderShowcase();
+  }
+  // (2026-10-28 loop-r5) Same-tab fragment switches never re-ran the render: opening link B in the tab showing link A kept showing A. LOCAL-ONLY (staged, unpushed).
+  window.addEventListener('hashchange', renderShowcase);
+}
+</script>
+</body>
+</html>
