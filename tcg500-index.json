@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-11T03:30:22Z",
+ "generated": "2026-12-12T03:26:32Z",
  "methodologyVersion": "2",
  "tcg": "pokemon",
- "asOf": "2026-12-09",
- "value": 1014.7,
- "dayChangePct": -0.4,
+ "asOf": "2026-12-10",
+ "value": 1008.4,
+ "dayChangePct": -0.62,
  "constituents": 57,
  "constituentsTotal": 100,
  "waitingCount": 43,
@@ -143,6 +143,10 @@
   {
    "d": "2026-12-09",
    "v": 1014.7
+  },
+  {
+   "d": "2026-12-10",
+   "v": 1008.4
   }
  ]
 }
