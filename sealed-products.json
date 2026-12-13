@@ -3633,5 +3633,107 @@
     "type": "box",
     "upc": "",
     "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mtg-msh-box.png"
-  }
+  },
+ {
+  "genre": "pokemon",
+  "id": "mega-forces-tin",
+  "msrpUSD": 21.99,
+  "name": "Mega Forces Tin (styles vary)",
+  "releaseDate": "2026-08-28",
+  "set": "Mega Forces",
+  "setId": "mega-forces",
+  "type": "tin",
+  "upc": "196214157910",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin.jpg"
+ },
+ {
+  "genre": "pokemon",
+  "id": "mega-forces-tin-mega-dragonite-ex",
+  "msrpUSD": 21.99,
+  "name": "Mega Forces Tin (Mega Dragonite ex)",
+  "releaseDate": "2026-08-28",
+  "set": "Mega Forces",
+  "setId": "mega-forces",
+  "type": "tin",
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin-mega-dragonite-ex.jpg",
+  "upcNote": "Shares barcode 196214157910 with the other Mega Forces Tin variants (styles vary); UPC blanked so a scan never files the wrong variant — the generic Mega Forces Tin entry carries the barcode."
+ },
+ {
+  "genre": "pokemon",
+  "id": "mega-forces-tin-mega-darkrai-ex",
+  "msrpUSD": 21.99,
+  "name": "Mega Forces Tin (Mega Darkrai ex)",
+  "releaseDate": "2026-08-28",
+  "set": "Mega Forces",
+  "setId": "mega-forces",
+  "type": "tin",
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin-mega-darkrai-ex.jpg",
+  "upcNote": "Shares barcode 196214157910 with the other Mega Forces Tin variants (styles vary); UPC blanked so a scan never files the wrong variant — the generic Mega Forces Tin entry carries the barcode."
+ },
+ {
+  "genre": "pokemon",
+  "id": "mega-forces-tin-mega-zeraora-ex",
+  "msrpUSD": 21.99,
+  "name": "Mega Forces Tin (Mega Zeraora ex)",
+  "releaseDate": "2026-08-28",
+  "set": "Mega Forces",
+  "setId": "mega-forces",
+  "type": "tin",
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin-mega-zeraora-ex.jpg",
+  "upcNote": "Shares barcode 196214157910 with the other Mega Forces Tin variants (styles vary); UPC blanked so a scan never files the wrong variant — the generic Mega Forces Tin entry carries the barcode."
+ },
+ {
+  "genre": "pokemon",
+  "id": "ascended-heroes-tin",
+  "msrpUSD": 21.99,
+  "name": "Ascended Heroes Tin (styles vary)",
+  "releaseDate": "2026-08-28",
+  "set": "Ascended Heroes",
+  "setId": "me02.5",
+  "type": "tin",
+  "upc": "196214150430",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin.jpg"
+ },
+ {
+  "genre": "pokemon",
+  "id": "ascended-heroes-tin-mega-meganium-ex",
+  "msrpUSD": 21.99,
+  "name": "Ascended Heroes Tin (Mega Meganium ex)",
+  "releaseDate": "2026-08-28",
+  "set": "Ascended Heroes",
+  "setId": "me02.5",
+  "type": "tin",
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin-mega-meganium-ex.jpg",
+  "upcNote": "Shares barcode 196214150430 with the other Ascended Heroes Tin variants (styles vary); UPC blanked so a scan never files the wrong variant — the generic Ascended Heroes Tin entry carries the barcode."
+ },
+ {
+  "genre": "pokemon",
+  "id": "ascended-heroes-tin-mega-emboar-ex",
+  "msrpUSD": 21.99,
+  "name": "Ascended Heroes Tin (Mega Emboar ex)",
+  "releaseDate": "2026-08-28",
+  "set": "Ascended Heroes",
+  "setId": "me02.5",
+  "type": "tin",
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin-mega-emboar-ex.jpg",
+  "upcNote": "Shares barcode 196214150430 with the other Ascended Heroes Tin variants (styles vary); UPC blanked so a scan never files the wrong variant — the generic Ascended Heroes Tin entry carries the barcode."
+ },
+ {
+  "genre": "pokemon",
+  "id": "ascended-heroes-tin-mega-feraligatr-ex",
+  "msrpUSD": 21.99,
+  "name": "Ascended Heroes Tin (Mega Feraligatr ex)",
+  "releaseDate": "2026-08-28",
+  "set": "Ascended Heroes",
+  "setId": "me02.5",
+  "type": "tin",
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin-mega-feraligatr-ex.jpg",
+  "upcNote": "Shares barcode 196214150430 with the other Ascended Heroes Tin variants (styles vary); UPC blanked so a scan never files the wrong variant — the generic Ascended Heroes Tin entry carries the barcode."
+ }
 ]
