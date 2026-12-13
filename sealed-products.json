@@ -61,6 +61,19 @@
  },
  {
   "genre": "pokemon",
+  "id": "sv04-etb",
+  "msrpUSD": 59.99,
+  "name": "Scarlet & Violet — Paradox Rift Elite Trainer Box (styles vary)",
+  "releaseDate": "2023-11-03",
+  "set": "Paradox Rift",
+  "setId": "sv04",
+  "type": "etb",
+  "upc": "820650854163",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
+  "genre": "pokemon",
   "id": "sv04-roaringmoon-etb",
   "msrpUSD": 59.99,
   "name": "Scarlet & Violet — Paradox Rift Elite Trainer Box (Roaring Moon)",
@@ -68,8 +81,10 @@
   "set": "Paradox Rift",
   "setId": "sv04",
   "type": "etb",
-  "upc": "820650854163",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv04-roaringmoon-etb.jpg"
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv04-roaringmoon-etb.jpg",
+  "sharedUpc": "820650854163",
+  "upcNote": "Shared barcode — styles vary."
  },
  {
   "genre": "pokemon",
@@ -80,8 +95,10 @@
   "set": "Paradox Rift",
   "setId": "sv04",
   "type": "etb",
-  "upc": "820650854163",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv04-ironvaliant-etb.jpg"
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv04-ironvaliant-etb.jpg",
+  "sharedUpc": "820650854163",
+  "upcNote": "Shared barcode — styles vary."
  },
  {
   "genre": "pokemon",
@@ -97,6 +114,19 @@
  },
  {
   "genre": "pokemon",
+  "id": "sv05-etb",
+  "msrpUSD": 59.99,
+  "name": "Scarlet & Violet — Temporal Forces Elite Trainer Box (styles vary)",
+  "releaseDate": "2024-03-22",
+  "set": "Temporal Forces",
+  "setId": "sv05",
+  "type": "etb",
+  "upc": "820650856570",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
+  "genre": "pokemon",
   "id": "sv05-walkingwake-etb",
   "msrpUSD": 59.99,
   "name": "Scarlet & Violet — Temporal Forces Elite Trainer Box (Walking Wake)",
@@ -104,8 +134,10 @@
   "set": "Temporal Forces",
   "setId": "sv05",
   "type": "etb",
-  "upc": "820650856570",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv05-walkingwake-etb.jpg"
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv05-walkingwake-etb.jpg",
+  "sharedUpc": "820650856570",
+  "upcNote": "Shared barcode — styles vary."
  },
  {
   "genre": "pokemon",
@@ -116,8 +148,10 @@
   "set": "Temporal Forces",
   "setId": "sv05",
   "type": "etb",
-  "upc": "820650856570",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv05-ironleaves-etb.jpg"
+  "upc": "",
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv05-ironleaves-etb.jpg",
+  "sharedUpc": "820650856570",
+  "upcNote": "Shared barcode — styles vary."
  },
  {
   "genre": "pokemon",
@@ -228,6 +262,19 @@
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sv11-whiteflare-etb.png"
  },
  {
+  "genre": "pokemon",
+  "id": "swsh01-etb",
+  "msrpUSD": 39.99,
+  "name": "Sword & Shield — Sword & Shield Elite Trainer Box (styles vary)",
+  "releaseDate": "2020-02-07",
+  "set": "Sword & Shield",
+  "setId": "swsh01",
+  "type": "etb",
+  "upc": "820650806704",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "swsh01-zacian-etb",
   "name": "Sword & Shield — Sword & Shield Elite Trainer Box (Zacian)",
   "set": "Sword & Shield",
@@ -235,10 +282,11 @@
   "type": "etb",
   "releaseDate": "2020-02-07",
   "msrpUSD": 39.99,
-  "upc": "820650806704",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh01-zacian-etb.png"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh01-zacian-etb.png",
+  "sharedUpc": "820650806704"
  },
  {
   "id": "swsh01-zamazenta-etb",
@@ -248,10 +296,11 @@
   "type": "etb",
   "releaseDate": "2020-02-07",
   "msrpUSD": 39.99,
-  "upc": "820650806704",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh01-zamazenta-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh01-zamazenta-etb.jpg",
+  "sharedUpc": "820650806704"
  },
  {
   "id": "swsh02-etb",
@@ -314,6 +363,19 @@
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh45-shiningfates-etb.jpg"
  },
  {
+  "genre": "pokemon",
+  "id": "swsh05-etb",
+  "msrpUSD": 39.99,
+  "name": "Sword & Shield — Battle Styles Elite Trainer Box (styles vary)",
+  "releaseDate": "2021-03-19",
+  "set": "Battle Styles",
+  "setId": "swsh05",
+  "type": "etb",
+  "upc": "820650808357",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "swsh05-singlestrike-etb",
   "name": "Sword & Shield — Battle Styles Elite Trainer Box (Single Strike)",
   "set": "Battle Styles",
@@ -321,10 +383,11 @@
   "type": "etb",
   "releaseDate": "2021-03-19",
   "msrpUSD": 39.99,
-  "upc": "820650808357",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh05-singlestrike-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh05-singlestrike-etb.jpg",
+  "sharedUpc": "820650808357"
  },
  {
   "id": "swsh05-rapidstrike-etb",
@@ -334,10 +397,24 @@
   "type": "etb",
   "releaseDate": "2021-03-19",
   "msrpUSD": 39.99,
-  "upc": "820650808357",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh05-rapidstrike-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh05-rapidstrike-etb.jpg",
+  "sharedUpc": "820650808357"
+ },
+ {
+  "genre": "pokemon",
+  "id": "swsh06-etb",
+  "msrpUSD": 39.99,
+  "name": "Sword & Shield — Chilling Reign Elite Trainer Box (styles vary)",
+  "releaseDate": "2021-06-18",
+  "set": "Chilling Reign",
+  "setId": "swsh06",
+  "type": "etb",
+  "upc": "820650808630",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
  },
  {
   "id": "swsh06-icerider-etb",
@@ -347,10 +424,11 @@
   "type": "etb",
   "releaseDate": "2021-06-18",
   "msrpUSD": 39.99,
-  "upc": "820650808630",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh06-icerider-etb.png"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh06-icerider-etb.png",
+  "sharedUpc": "820650808630"
  },
  {
   "id": "swsh06-shadowrider-etb",
@@ -360,10 +438,24 @@
   "type": "etb",
   "releaseDate": "2021-06-18",
   "msrpUSD": 39.99,
-  "upc": "820650808630",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh06-shadowrider-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh06-shadowrider-etb.jpg",
+  "sharedUpc": "820650808630"
+ },
+ {
+  "genre": "pokemon",
+  "id": "swsh07-etb",
+  "msrpUSD": 39.99,
+  "name": "Sword & Shield — Evolving Skies Elite Trainer Box (styles vary)",
+  "releaseDate": "2021-08-27",
+  "set": "Evolving Skies",
+  "setId": "swsh07",
+  "type": "etb",
+  "upc": "820650808944",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
  },
  {
   "id": "swsh07-espeon-etb",
@@ -373,10 +465,11 @@
   "type": "etb",
   "releaseDate": "2021-08-27",
   "msrpUSD": 39.99,
-  "upc": "820650808944",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh07-espeon-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh07-espeon-etb.jpg",
+  "sharedUpc": "820650808944"
  },
  {
   "id": "swsh07-umbreon-etb",
@@ -386,10 +479,11 @@
   "type": "etb",
   "releaseDate": "2021-08-27",
   "msrpUSD": 39.99,
-  "upc": "820650808944",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh07-umbreon-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh07-umbreon-etb.jpg",
+  "sharedUpc": "820650808944"
  },
  {
   "id": "swsh25-celebrations-etb",
@@ -488,6 +582,19 @@
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/swsh125-crownzenith-etb.jpg"
  },
  {
+  "genre": "pokemon",
+  "id": "sm01-etb",
+  "msrpUSD": 39.99,
+  "name": "Sun & Moon — Sun & Moon Elite Trainer Box (styles vary)",
+  "releaseDate": "2017-02-03",
+  "set": "Sun & Moon",
+  "setId": "sm01",
+  "type": "etb",
+  "upc": "820650802041",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "sm01-solgaleo-etb",
   "name": "Sun & Moon — Sun & Moon Elite Trainer Box (Solgaleo)",
   "set": "Sun & Moon",
@@ -495,10 +602,11 @@
   "type": "etb",
   "releaseDate": "2017-02-03",
   "msrpUSD": 39.99,
-  "upc": "820650802041",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm01-solgaleo-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm01-solgaleo-etb.jpg",
+  "sharedUpc": "820650802041"
  },
  {
   "id": "sm01-lunala-etb",
@@ -508,10 +616,11 @@
   "type": "etb",
   "releaseDate": "2017-02-03",
   "msrpUSD": 39.99,
-  "upc": "820650802041",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm01-lunala-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm01-lunala-etb.jpg",
+  "sharedUpc": "820650802041"
  },
  {
   "id": "sm02-etb",
@@ -562,6 +671,19 @@
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm04-etb.jpg"
  },
  {
+  "genre": "pokemon",
+  "id": "sm05-etb",
+  "msrpUSD": 39.99,
+  "name": "Sun & Moon — Ultra Prism Elite Trainer Box (styles vary)",
+  "releaseDate": "2018-02-02",
+  "set": "Ultra Prism",
+  "setId": "sm05",
+  "type": "etb",
+  "upc": "820650803567",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "sm05-duskmane-etb",
   "name": "Sun & Moon — Ultra Prism Elite Trainer Box (Dusk Mane Necrozma)",
   "set": "Ultra Prism",
@@ -569,10 +691,11 @@
   "type": "etb",
   "releaseDate": "2018-02-02",
   "msrpUSD": 39.99,
-  "upc": "820650803567",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm05-duskmane-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm05-duskmane-etb.jpg",
+  "sharedUpc": "820650803567"
  },
  {
   "id": "sm05-dawnwings-etb",
@@ -582,10 +705,11 @@
   "type": "etb",
   "releaseDate": "2018-02-02",
   "msrpUSD": 39.99,
-  "upc": "820650803567",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm05-dawnwings-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm05-dawnwings-etb.jpg",
+  "sharedUpc": "820650803567"
  },
  {
   "id": "sm06-etb",
@@ -696,6 +820,19 @@
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/sm12-etb.jpg"
  },
  {
+  "genre": "pokemon",
+  "id": "xy01-etb",
+  "msrpUSD": 39.99,
+  "name": "XY — XY Elite Trainer Box (styles vary)",
+  "releaseDate": "2014-02-05",
+  "set": "XY",
+  "setId": "xy01",
+  "type": "etb",
+  "upc": "820650108952",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "xy01-xerneas-etb",
   "name": "XY — XY Elite Trainer Box (Xerneas)",
   "set": "XY",
@@ -703,10 +840,11 @@
   "type": "etb",
   "releaseDate": "2014-02-05",
   "msrpUSD": 39.99,
-  "upc": "820650108952",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy01-xerneas-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy01-xerneas-etb.jpg",
+  "sharedUpc": "820650108952"
  },
  {
   "id": "xy01-yveltal-etb",
@@ -716,10 +854,11 @@
   "type": "etb",
   "releaseDate": "2014-02-05",
   "msrpUSD": 39.99,
-  "upc": "820650108952",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy01-yveltal-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy01-yveltal-etb.jpg",
+  "sharedUpc": "820650108952"
  },
  {
   "id": "xy03-etb",
@@ -746,6 +885,19 @@
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy04-etb.jpg"
  },
  {
+  "genre": "pokemon",
+  "id": "xy05-etb",
+  "msrpUSD": 39.99,
+  "name": "XY — Primal Clash Elite Trainer Box (styles vary)",
+  "releaseDate": "2015-02-04",
+  "set": "Primal Clash",
+  "setId": "xy05",
+  "type": "etb",
+  "upc": "820650109577",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "xy05-groudon-etb",
   "name": "XY — Primal Clash Elite Trainer Box (Primal Groudon)",
   "set": "Primal Clash",
@@ -753,10 +905,11 @@
   "type": "etb",
   "releaseDate": "2015-02-04",
   "msrpUSD": 39.99,
-  "upc": "820650109577",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy05-groudon-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy05-groudon-etb.jpg",
+  "sharedUpc": "820650109577"
  },
  {
   "id": "xy05-kyogre-etb",
@@ -766,10 +919,11 @@
   "type": "etb",
   "releaseDate": "2015-02-04",
   "msrpUSD": 39.99,
-  "upc": "820650109577",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy05-kyogre-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy05-kyogre-etb.jpg",
+  "sharedUpc": "820650109577"
  },
  {
   "id": "xy06-etb",
@@ -796,6 +950,19 @@
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy07-etb.jpg"
  },
  {
+  "genre": "pokemon",
+  "id": "xy08-etb",
+  "msrpUSD": 39.99,
+  "name": "XY — BREAKthrough Elite Trainer Box (styles vary)",
+  "releaseDate": "2015-11-04",
+  "set": "BREAKthrough",
+  "setId": "xy08",
+  "type": "etb",
+  "upc": "820650800511",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "xy08-mewtwox-etb",
   "name": "XY — BREAKthrough Elite Trainer Box (Mega Mewtwo X)",
   "set": "BREAKthrough",
@@ -803,10 +970,11 @@
   "type": "etb",
   "releaseDate": "2015-11-04",
   "msrpUSD": 39.99,
-  "upc": "820650800511",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy08-mewtwox-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy08-mewtwox-etb.jpg",
+  "sharedUpc": "820650800511"
  },
  {
   "id": "xy08-mewtwoy-etb",
@@ -816,10 +984,11 @@
   "type": "etb",
   "releaseDate": "2015-11-04",
   "msrpUSD": 39.99,
-  "upc": "820650800511",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy08-mewtwoy-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy08-mewtwoy-etb.jpg",
+  "sharedUpc": "820650800511"
  },
  {
   "id": "xy09-etb",
@@ -869,6 +1038,19 @@
   "genre": "pokemon"
  },
  {
+  "genre": "pokemon",
+  "id": "xy12-etb",
+  "msrpUSD": 39.99,
+  "name": "XY — Evolutions Elite Trainer Box (styles vary)",
+  "releaseDate": "2016-11-02",
+  "set": "Evolutions",
+  "setId": "xy12",
+  "type": "etb",
+  "upc": "820650801655",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "xy12-charizard-etb",
   "name": "XY — Evolutions Elite Trainer Box (Mega Charizard Y)",
   "set": "Evolutions",
@@ -876,10 +1058,11 @@
   "type": "etb",
   "releaseDate": "2016-11-02",
   "msrpUSD": 39.99,
-  "upc": "820650801655",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy12-charizard-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy12-charizard-etb.jpg",
+  "sharedUpc": "820650801655"
  },
  {
   "id": "xy12-blastoise-etb",
@@ -889,10 +1072,11 @@
   "type": "etb",
   "releaseDate": "2016-11-02",
   "msrpUSD": 39.99,
-  "upc": "820650801655",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy12-blastoise-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/xy12-blastoise-etb.jpg",
+  "sharedUpc": "820650801655"
  },
  {
   "id": "bw08-plasmastorm-etb",
@@ -917,6 +1101,19 @@
   "genre": "pokemon"
  },
  {
+  "genre": "pokemon",
+  "id": "me01-etb",
+  "msrpUSD": 59.99,
+  "name": "Mega Evolution — Mega Evolution Elite Trainer Box (styles vary)",
+  "releaseDate": "2025-09-26",
+  "set": "Mega Evolution",
+  "setId": "me01",
+  "type": "etb",
+  "upc": "196214114845",
+  "stylesVary": true,
+  "upcNote": "Shared barcode — styles vary."
+ },
+ {
   "id": "me01-gardevoir-etb",
   "name": "Mega Evolution — Mega Evolution Elite Trainer Box (Mega Gardevoir)",
   "set": "Mega Evolution",
@@ -924,10 +1121,11 @@
   "type": "etb",
   "releaseDate": "2025-09-26",
   "msrpUSD": 59.99,
-  "upc": "196214114845",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/me01-gardevoir-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/me01-gardevoir-etb.jpg",
+  "sharedUpc": "196214114845"
  },
  {
   "id": "me01-lucario-etb",
@@ -937,10 +1135,11 @@
   "type": "etb",
   "releaseDate": "2025-09-26",
   "msrpUSD": 59.99,
-  "upc": "196214114845",
-  "upcNote": "Shared barcode — scan asks which variant.",
+  "upc": "",
+  "upcNote": "Shared barcode — styles vary.",
   "genre": "pokemon",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/me01-lucario-etb.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/me01-lucario-etb.jpg",
+  "sharedUpc": "196214114845"
  },
  {
   "id": "me02-etb",
@@ -3588,7 +3787,8 @@
   "set": "Beyond the Brave",
   "setId": "betb",
   "type": "booster-box",
-  "upc": "083717872719"
+  "upc": "",
+  "upcNote": "Duplicate catalog entry — barcode carried by ygo-beyond-the-brave-box."
  },
  {
   "genre": "yugioh",
@@ -3636,7 +3836,8 @@
   "setId": "mega-forces",
   "type": "tin",
   "upc": "196214157910",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin.jpg",
+  "stylesVary": true
  },
  {
   "genre": "pokemon",
@@ -3647,9 +3848,10 @@
   "set": "Mega Forces",
   "setId": "mega-forces",
   "type": "tin",
-  "upc": "196214157910",
+  "upc": "",
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin-mega-dragonite-ex.jpg",
-  "upcNote": "Shared barcode — scan asks which variant."
+  "upcNote": "Shared barcode — styles vary.",
+  "sharedUpc": "196214157910"
  },
  {
   "genre": "pokemon",
@@ -3660,9 +3862,10 @@
   "set": "Mega Forces",
   "setId": "mega-forces",
   "type": "tin",
-  "upc": "196214157910",
+  "upc": "",
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin-mega-darkrai-ex.jpg",
-  "upcNote": "Shared barcode — scan asks which variant."
+  "upcNote": "Shared barcode — styles vary.",
+  "sharedUpc": "196214157910"
  },
  {
   "genre": "pokemon",
@@ -3673,9 +3876,10 @@
   "set": "Mega Forces",
   "setId": "mega-forces",
   "type": "tin",
-  "upc": "196214157910",
+  "upc": "",
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin-mega-zeraora-ex.jpg",
-  "upcNote": "Shared barcode — scan asks which variant."
+  "upcNote": "Shared barcode — styles vary.",
+  "sharedUpc": "196214157910"
  },
  {
   "genre": "pokemon",
@@ -3687,7 +3891,8 @@
   "setId": "me02.5",
   "type": "tin",
   "upc": "196214150430",
-  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin.jpg"
+  "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin.jpg",
+  "stylesVary": true
  },
  {
   "genre": "pokemon",
@@ -3698,9 +3903,10 @@
   "set": "Ascended Heroes",
   "setId": "me02.5",
   "type": "tin",
-  "upc": "196214150430",
+  "upc": "",
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin-mega-meganium-ex.jpg",
-  "upcNote": "Shared barcode — scan asks which variant."
+  "upcNote": "Shared barcode — styles vary.",
+  "sharedUpc": "196214150430"
  },
  {
   "genre": "pokemon",
@@ -3711,9 +3917,10 @@
   "set": "Ascended Heroes",
   "setId": "me02.5",
   "type": "tin",
-  "upc": "196214150430",
+  "upc": "",
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin-mega-emboar-ex.jpg",
-  "upcNote": "Shared barcode — scan asks which variant."
+  "upcNote": "Shared barcode — styles vary.",
+  "sharedUpc": "196214150430"
  },
  {
   "genre": "pokemon",
@@ -3724,8 +3931,9 @@
   "set": "Ascended Heroes",
   "setId": "me02.5",
   "type": "tin",
-  "upc": "196214150430",
+  "upc": "",
   "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/ascended-heroes-tin-mega-feraligatr-ex.jpg",
-  "upcNote": "Shared barcode — scan asks which variant."
+  "upcNote": "Shared barcode — styles vary.",
+  "sharedUpc": "196214150430"
  }
 ]
