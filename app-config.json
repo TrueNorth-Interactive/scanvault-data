@@ -1,7 +1,12 @@
 {
- "_note": "ScanVault remote app config. Values here override the APK-bundled defaults so endpoints can be rotated without shipping a new build. Fetched daily (4s cap); the bundled values always apply when offline or unreachable.",
- "version": 2,
+ "_note": "ScanVault remote app config. Values here override the APK-bundled defaults so endpoints can be rotated without shipping a new build. Fetched daily (4s cap); the bundled values always apply when offline or unreachable. launch.*: sister-app Google Play launch flags — set live:true + playUrl (https://play.google.com/store/apps/details?id=com.truenorthinteractive.<app>) on launch day; ScanVault landings flip from coming-soon to the real Play link and flag remind-me users. Anything malformed fails closed to coming-soon.",
+ "version": 3,
  "psaCacheUrl": "https://scanvault-psa-cache.dan-dimarco.workers.dev",
  "brandImageUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/brand/tni-stamp-stacked.png",
- "brandAvatarUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/brand/tni-mark-avatar.png"
+ "brandAvatarUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/brand/tni-mark-avatar.png",
+ "launch": {
+  "hollowreign": { "live": false, "playUrl": "" },
+  "morningmission": { "live": false, "playUrl": "" },
+  "gtamissions": { "live": false, "playUrl": "" }
+ }
 }
