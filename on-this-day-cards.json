@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-12T13:09:48.906162+00:00",
+ "generated": "2026-12-13T13:10:02.208985+00:00",
  "cards": [
   {
    "id": "otd-ep082",
@@ -34,6 +34,23 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=q1bcX2ehwOA",
    "codeHashes": [
     "4795952f8766a95605829bf7996aa2cb6c949e10d604461b20cc43e7049c9dbc"
+   ]
+  },
+  {
+   "id": "otd-ep084",
+   "episode": 84,
+   "episodeDate": "2026-12-13",
+   "title": "Graf Spee: Sunk by a Rumour",
+   "number": "EP 084",
+   "flavor": "Three cruisers and a rumour forced a pocket battleship's captain to sink her.",
+   "earn": "Unlock today's card in ScanVault",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep084.webp",
+   "focalX": 0.42,
+   "focalY": 0.45,
+   "youtubeVideoId": "ooVJXlfU5Bg",
+   "youtubeUrl": "https://www.youtube.com/watch?v=ooVJXlfU5Bg",
+   "codeHashes": [
+    "aeb48785eb4ff274b2b4687759ccad8884b89cdd3e1fb1db4f85ada93e39475d"
    ]
   }
  ]
