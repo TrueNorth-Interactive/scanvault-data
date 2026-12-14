@@ -100,6 +100,7 @@ import datetime
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -239,10 +240,23 @@ def pick_market_tcgdex(detail):
         return None, None
     by_key = {}
     updated = ""
+    # variants_detailed first, then top-level pricing: some cards
+    # (Gardevoir ex sv01-245, Jessie & James sm115-68, the XY megas)
+    # carry pricing only at the top level while their
+    # variants_detailed entries have no pricing block -- reading
+    # variants only made those cards look priceless (Dec 14, 2026).
+    sources = []
     for v in variants:
         try:
-            tp = (v.get("pricing") or {}).get("tcgplayer") or {}
+            sources.append((v.get("pricing") or {}).get("tcgplayer") or {})
         except (AttributeError, TypeError):
+            continue
+    try:
+        sources.append((detail.get("pricing") or {}).get("tcgplayer") or {})
+    except (AttributeError, TypeError):
+        pass
+    for tp in sources:
+        if not isinstance(tp, dict):
             continue
         if tp.get("updated") and tp["updated"] > updated:
             updated = tp["updated"]
@@ -375,6 +389,77 @@ def day_offset(date_str, days):
     return d.isoformat()
 
 
+def maybe_reconstitute(as_of, prev_index, constituents_path):
+    """Monthly reconstitution, run from inside the daily job.
+
+    The repo token cannot create/update workflow files (no workflow
+    scope -- Dec 14, 2026 push rejected), so there is no separate
+    monthly workflow. Instead, on GitHub Actions only, in the first
+    10 days of a month whose list has not been rebuilt yet, the daily
+    builder first runs reconstitute-monthly.py for the just-ended
+    month and commits the new constituents itself (same self-commit
+    pattern as hot-products-watch.py). Retrying across the window
+    covers the TCGplayer post landing a few days into the month.
+    Any failure reverts the constituents files and the daily snapshot
+    publishes with the previous list -- never half-rebuilt.
+    Returns (reconstituted_on, note) or (None, None)."""
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return None, None
+    try:
+        d = datetime.date.fromisoformat(as_of)
+    except ValueError:
+        return None, None
+    if d.day > 10 or d.weekday() >= 5:
+        return None, None
+    last = (prev_index or {}).get("reconstitutedOn") or ""
+    if last[:7] >= as_of[:7]:
+        return None, None
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    recon = os.path.join(script_dir, "reconstitute-monthly.py")
+    if not os.path.exists(recon):
+        return None, None
+    prev_month = (d.replace(day=1) - datetime.timedelta(days=1)).strftime("%Y-%m")
+    print("Monthly reconstitution due (last: %s); running for %s" % (last or "never", prev_month))
+    repo = os.path.dirname(os.path.dirname(script_dir))
+    files = [os.path.join("tools", "tcg500", "tcg500-constituents.json"),
+             os.path.join("tools", "tcg500", "tcg500-tcgdex-ids.json"),
+             os.path.join("tools", "tcg500", "reconstitution-%s.md" % prev_month)]
+    def git(*a):
+        return subprocess.run(["git", "-C", repo] + list(a),
+                              capture_output=True, text=True, timeout=120)
+    try:
+        r = subprocess.run([sys.executable, recon, "--month", prev_month],
+                           capture_output=True, text=True, timeout=1800)
+        print(r.stdout[-4000:])
+        if r.returncode != 0:
+            print("WARN: reconstitution failed (%s); keeping previous list. %s"
+                  % (r.returncode, r.stderr[-1000:]), file=sys.stderr)
+            git("checkout", "--", *files[:2])
+            return None, None
+        git("add", *files)
+        if git("diff", "--cached", "--quiet").returncode == 0:
+            print("Reconstitution produced no changes.")
+            return None, None
+        c = git("commit", "-m", "Pokemon 100 reconstitution %s (monthly automation)" % prev_month)
+        p = git("push", "origin", "main") if c.returncode == 0 else c
+        if p.returncode != 0:
+            print("WARN: reconstitution commit/push failed; reverting. %s"
+                  % (p.stderr or p.stdout)[-1000:], file=sys.stderr)
+            git("reset", "--hard", "HEAD~1") if c.returncode == 0 else git("checkout", "--", *files[:2])
+            return None, None
+    except Exception as e:
+        print("WARN: reconstitution error %s; keeping previous list" % e, file=sys.stderr)
+        try:
+            git("checkout", "--", *files[:2])
+        except Exception:
+            pass
+        return None, None
+    note = ("Monthly rebuild from %s best-sellers: cards need real sales "
+            "evidence and a usable price over $5 to count."
+            % datetime.date(int(prev_month[:4]), int(prev_month[5:7]), 1).strftime("%B"))
+    return as_of, note
+
+
 def main():
     ap = argparse.ArgumentParser(description="Build TCG 500 daily snapshots")
     ap.add_argument("--constituents", required=True, help="JSON list of constituent cards")
@@ -398,15 +483,6 @@ def main():
         print("ERROR: --as-of must be YYYY-MM-DD", file=sys.stderr)
         return 2
 
-    try:
-        constituents = load_json(args.constituents)
-    except Exception as e:
-        print("ERROR: cannot read constituents: %s" % e, file=sys.stderr)
-        return 2
-    if not isinstance(constituents, list) or not constituents:
-        print("ERROR: constituents file must be a non-empty list", file=sys.stderr)
-        return 2
-
     prev_index = None
     prev_snaps = None
     if args.prev_dir:
@@ -418,6 +494,17 @@ def main():
             prev_snaps = load_json(os.path.join(args.prev_dir, "tcg500-snapshots.json"))
         except Exception:
             prev_snaps = None
+
+    recon_on, recon_note = maybe_reconstitute(as_of, prev_index, args.constituents)
+
+    try:
+        constituents = load_json(args.constituents)
+    except Exception as e:
+        print("ERROR: cannot read constituents: %s" % e, file=sys.stderr)
+        return 2
+    if not isinstance(constituents, list) or not constituents:
+        print("ERROR: constituents file must be a non-empty list", file=sys.stderr)
+        return 2
     prev_cards = {}
     if prev_snaps and isinstance(prev_snaps.get("cards"), list):
         for c in prev_snaps["cards"]:
@@ -646,6 +733,17 @@ def main():
              "staleCount": stale_count,
              "feedUpdatedAt": feed_updated, "source": args.source,
              "history": history}
+    # Reconstitution disclosure (Dec 14, 2026): when the constituents list
+    # was last rebuilt and why, carried forward from the previous index so
+    # the disclosure survives daily runs. The reconstitution pass (manual
+    # or monthly automation) stamps these fields; the daily builder never
+    # invents or drops them.
+    for _k in ("reconstitutedOn", "reconstitutionNote"):
+        if prev_index and isinstance(prev_index.get(_k), str) and prev_index[_k]:
+            index[_k] = prev_index[_k]
+    if recon_on:
+        index["reconstitutedOn"] = recon_on
+        index["reconstitutionNote"] = recon_note
     snaps = {"generated": generated, "tcg": "pokemon", "asOf": as_of, "cards": out_cards}
 
     os.makedirs(args.out_dir, exist_ok=True)

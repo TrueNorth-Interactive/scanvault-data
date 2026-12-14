@@ -40,6 +40,23 @@ Ranking rule (deterministic, layered -- mirrors the hand passes):
   Final list = A + B + C + D, truncated to exactly 100 by dropping
   from the bottom of C (never from A/B/D; if admissions alone
   overflow the list, D is trimmed from the bottom first, then B).
+
+  Eligibility gate (Dec 14, 2026 -- the 43-of-100 lesson): after the
+  ranking, every entry must be COUNTABLE by the daily builder, or it
+  is dropped and the slot backfilled. Dropped: gap-pool placeholders
+  ("GAP POOL ONLY" why) with no fresh $50+ evidence this month;
+  cards whose current TCGdex market price is under the $5 floor;
+  cards with no usable market price and no fresh $50+ evidence
+  (a fresh $50+ card with a feed price gap stays, honestly waiting
+  -- e.g. Mew ex 30th #152). A gap-pool card WITH fresh $50+
+  evidence is promoted: direct tier, fresh evidence replaces the
+  placeholder note. Backfill order: eligible carried cards cut by
+  the C truncation, then fresh $50+ rows in copies-rank order
+  (verified price >= $5), then fresh $1-$50 rows with avg >= $5
+  (verified price >= $5). Prices are fetched for every current and
+  fresh card before ranking; a transport failure keeps the card
+  (never drop on a network error), but if over a quarter of price
+  fetches fail the run aborts and writes nothing.
   Carried cards keep their existing evidence (with a fresh-signal
   sentence appended where the month's CSVs mention them); new cards
   get fresh evidence only. New $50+ cards are "direct" tier; new
@@ -156,6 +173,8 @@ SET_NAME_OVERRIDES = {
     "scarletvioletpromocards": "SVP Black Star Promos",
     "swordshieldpromocards": "SWSH Black Star Promos",
     "scarletvioletbaseset": "Scarlet & Violet",
+    "smpromos": "SM Black Star Promos",
+    "xypromos": "XY Black Star Promos",
 }
 # TCGdex localId -> pokemontcg.io id for the 30th Celebration Classic
 # Collection (TCGdex set "30th-c", pokemontcg set "me55c"). This set
@@ -599,6 +618,13 @@ def parse_product_name(product):
     """'Umbreon ex - 110 (30th Celebration)' -> ('Umbreon ex', '110').
     'Lugia' -> ('Lugia', None). 'Mew ex - 152/128' -> ('Mew ex', '152').
     'Charizard VSTAR - SWSH262' -> ('Charizard VSTAR', 'SWSH262')."""
+    # A trailing parenthetical that is a bare collector number IS the
+    # number ("Dragonite (4)", "Snorlax (11)", "Mew (9)") -- stripping
+    # it left same-name vintage rows unresolvable (Dec 14, 2026).
+    # Descriptor parentheticals ("(Full Art)", "(Secret)") strip.
+    m_num = re.match(r"^(.*?)\s+\((\d+)\)\s*$", product.strip())
+    if m_num:
+        return m_num.group(1).strip(), m_num.group(2)
     p = re.sub(r"\s+\([^)]*\)\s*$", "", product).strip()
     m = re.match(r"^(.*?)\s+-\s*([A-Za-z]*\d+[A-Za-z0-9]*)(?:/\d+)?$", p)
     if m:
@@ -926,8 +952,57 @@ def admit_cheap(row):
     return row["rank"] <= CHEAP_BAND_MAX_RANK
 
 
+# Eligibility gate (Dec 14, 2026). PRICE_FLOOR mirrors the daily
+# builder's $5 floor (build-tcg500-snapshots.py): a constituent under
+# it never counts, so keeping it on the list just inflates the
+# waiting count. Gap-pool placeholders likewise never count.
+PRICE_FLOOR = 5.0
+
+
+def is_gap_pool(entry):
+    return str((entry or {}).get("why") or "").strip().upper().startswith("GAP POOL ONLY")
+
+
+def pick_market_price(card):
+    """TCGdex tcgplayer market price, same variant pick order as the
+    daily builder (variants_detailed first, then top-level pricing)."""
+    by_key = {}
+    for v in (card or {}).get("variants_detailed") or []:
+        tp = ((v.get("pricing") or {}).get("tcgplayer") or {})
+        for key, sub in tp.items():
+            if isinstance(sub, dict) and isinstance(sub.get("marketPrice"), (int, float)):
+                by_key.setdefault(key, float(sub["marketPrice"]))
+    if not by_key:
+        tp = ((card or {}).get("pricing") or {}).get("tcgplayer") or {}
+        for key, sub in tp.items():
+            if isinstance(sub, dict) and isinstance(sub.get("marketPrice"), (int, float)):
+                by_key.setdefault(key, float(sub["marketPrice"]))
+    for key in ("normal", "holofoil", "reverse-holofoil", "reverseHolofoil",
+                "1stEditionHolofoil"):
+        if key in by_key:
+            return by_key[key]
+    return next(iter(by_key.values())) if by_key else None
+
+
+def eligibility_reason(entry, fresh50_ids, price_info):
+    """None if the entry may stay on the list, else the drop reason.
+    price_info: {id: (price_or_None, status)} with status
+    ok / no-price / fetch-failed / unknown. A fetch failure never
+    drops a card; a verified under-floor or missing price does,
+    unless fresh $50+ evidence carries a missing price honestly."""
+    cid = entry["id"]
+    if is_gap_pool(entry) and cid not in fresh50_ids:
+        return "gap-pool placeholder, no fresh $50+ evidence"
+    price, status = (price_info or {}).get(cid, (None, "unknown"))
+    if status == "ok" and price is not None and price < PRICE_FLOOR:
+        return "under $%.0f floor (market $%.2f)" % (PRICE_FLOOR, price)
+    if status == "no-price" and cid not in fresh50_ids:
+        return "no usable market price, no fresh $50+ evidence"
+    return None
+
+
 def build_new_list(current, fresh50, fresh1, month_ym, run_label,
-                   set_gmv, set_window, hoshino):
+                   set_gmv, set_window, hoshino, price_info=None):
     """fresh50/fresh1: lists of resolved rows ({..., 'rank', 'avg',
     identity fields}). Returns (new_list, stats)."""
     cur_by_id = {c["id"]: c for c in current}
@@ -951,19 +1026,7 @@ def build_new_list(current, fresh50, fresh1, month_ym, run_label,
                     month_label(month_ym), d["set"], d["median"], d["sales"])
         return ""
 
-    # Only ADMITTED fresh cards get entries (see the admission rule
-    # above). The rest are considered and rejected -- they stay out
-    # of the list, and the report says how many were considered.
-    new_entries = {}
-    fresh_considered = 0
-    for r in fresh50 + fresh1:
-        band = "50+" if r in fresh50 else "1-50"
-        if r["id"] in cur_by_id:
-            continue
-        fresh_considered += 1
-        admitted = admit_50plus(r, set_gmv) if band == "50+" else admit_cheap(r)
-        if not admitted:
-            continue
+    def make_entry(r, band):
         note = fresh_note(r, "$50+" if band == "50+" else "$1-$50")
         note += hoshino_note(r["id"], r["name"])
         if not r.get("verified_ptcg"):
@@ -974,7 +1037,7 @@ def build_new_list(current, fresh50, fresh1, month_ym, run_label,
             month_label(month_ym), add_month(month_ym))
         if hoshino:
             ev_src += "; Hoshino Pokemon Market Report, %s edition" % short_month_label(add_month(month_ym))
-        new_entries[r["id"]] = {
+        return {
             "id": r["id"], "name": r["name"], "number": r["number"],
             "set": r["set"], "setId": r["setId"], "rarity": r["rarity"],
             "image": r["image"],
@@ -983,6 +1046,23 @@ def build_new_list(current, fresh50, fresh1, month_ym, run_label,
             "_band": band, "_csv_rank": r["rank"],
             "_image_missing": bool(r.get("image_missing")),
         }
+
+    # Only ADMITTED fresh cards get entries (see the admission rule
+    # above). The rest are considered and rejected -- they stay out
+    # of the list, and the report says how many were considered.
+    # (Eligibility backfill below may still pull from the rejected
+    # fresh rows, in rank order, when ranked entries are dropped.)
+    new_entries = {}
+    fresh_considered = 0
+    for r in fresh50 + fresh1:
+        band = "50+" if r in fresh50 else "1-50"
+        if r["id"] in cur_by_id:
+            continue
+        fresh_considered += 1
+        admitted = admit_50plus(r, set_gmv) if band == "50+" else admit_cheap(r)
+        if not admitted:
+            continue
+        new_entries[r["id"]] = make_entry(r, band)
 
     # Block A: carried direct-tier cards that appear in this month's $50+ CSV.
     block_a = [c for c in current
@@ -1005,10 +1085,59 @@ def build_new_list(current, fresh50, fresh1, month_ym, run_label,
         while room_for_c < 0 and block_b:
             block_b.pop()
             room_for_c += 1
+    overflow_c = block_c[room_for_c:]
     block_c = block_c[:room_for_c]
 
     ordered = block_a + block_b + block_c + block_d
     assert len(ordered) == 100, "ranking produced %d entries, not 100" % len(ordered)
+
+    # Eligibility gate (Dec 14, 2026): drop entries the daily builder
+    # can never count (gap-pool without fresh evidence, under the $5
+    # floor, no price without fresh $50+ evidence) and backfill the
+    # slots -- eligible carried overflow first (continuity), then
+    # fresh $50+ rows in copies-rank order, then fresh $1-$50 rows
+    # with avg >= $5. Backfill fresh cards need a verified price
+    # >= $5; a price fetch failure does not qualify a NEW card.
+    f50_id_set = set(f50_by_id)
+    eligibility_dropped = []
+    kept = []
+    for c in ordered:
+        reason = eligibility_reason(c, f50_id_set, price_info)
+        if reason:
+            eligibility_dropped.append({"id": c["id"], "name": c.get("name", ""),
+                                        "reason": reason})
+        else:
+            kept.append(c)
+    backfilled_ids = []
+    if len(kept) < 100:
+        present = {c["id"] for c in kept}
+        pool = []
+        for c in overflow_c:
+            if c["id"] not in present and not eligibility_reason(c, f50_id_set, price_info):
+                pool.append(c)
+        for rows, band in ((fresh50, "50+"), (fresh1, "1-50")):
+            for r in rows:
+                if r["id"] in present or r["id"] in cur_by_id:
+                    continue
+                if band == "1-50" and r["avg"] < PRICE_FLOOR:
+                    continue
+                price, status = (price_info or {}).get(r["id"], (None, "unknown"))
+                if status != "ok" or price is None or price < PRICE_FLOOR:
+                    continue
+                pool.append(new_entries.get(r["id"]) or make_entry(r, band))
+        for c in pool:
+            if len(kept) >= 100:
+                break
+            if c["id"] in {k["id"] for k in kept}:
+                continue
+            kept.append(c)
+            backfilled_ids.append(c["id"])
+    if len(kept) != 100:
+        raise ValueError(
+            "eligibility gate left %d entries (dropped %d, backfilled %d); "
+            "refusing to publish a short list" % (
+                len(kept), len(eligibility_dropped), len(backfilled_ids)))
+    ordered = kept
 
     out = []
     for i, c in enumerate(ordered, start=1):
@@ -1020,7 +1149,20 @@ def build_new_list(current, fresh50, fresh1, month_ym, run_label,
         if old is not None:
             # Carried card: keep existing evidence, append this pass.
             r = f50_by_id.get(c["id"]) or f1_by_id.get(c["id"])
-            if r is not None:
+            if is_gap_pool(old) and c["id"] in f50_by_id:
+                # Promoted (Dec 14, 2026): fresh $50+ evidence replaces
+                # the gap-pool placeholder -- the old why prefix made
+                # the daily builder exclude the card forever, even
+                # after real evidence arrived.
+                add = fresh_note(f50_by_id[c["id"]], "$50+") + hoshino_note(c["id"], c["name"])
+                add += " Promoted from gap-pool placeholder on fresh evidence (%s)." % run_label
+                e["evidence"] = add
+                e["why"] = add
+                e["evidenceTier"] = "direct"
+                e["evidenceSource"] = ("TCGplayer Seller Blog, Top Selling Pokemon Cards %s "
+                                       "(published %s)" % (month_label(month_ym),
+                                                           add_month(month_ym)))
+            elif r is not None:
                 band = "$50+" if c["id"] in f50_by_id else "$1-$50"
                 add = fresh_note(r, band) + hoshino_note(c["id"], c["name"])
                 e["evidence"] = (old.get("evidence") or "") + " " + add
@@ -1031,7 +1173,8 @@ def build_new_list(current, fresh50, fresh1, month_ym, run_label,
                 e["why"] = (old.get("why") or "") + " " + add
             for k in ("evidenceTier", "observed90d", "cleanSoldCount90d",
                       "medianPrice", "floorOrCensus"):
-                if k in old:
+                if k in old and not (k == "evidenceTier" and is_gap_pool(old)
+                                     and c["id"] in f50_by_id):
                     e[k] = old[k]
         e["rank"] = i
         e["draftRank"] = i
@@ -1045,11 +1188,16 @@ def build_new_list(current, fresh50, fresh1, month_ym, run_label,
         "fresh_considered": fresh_considered,
         "fresh_admitted": len(block_b) + len(block_d),
         "gmv_available": bool(set_gmv),
+        "eligibility_dropped": eligibility_dropped,
+        "backfilled_ids": backfilled_ids,
+        "promoted_ids": sorted(c["id"] for c in out
+                               if is_gap_pool(cur_by_id.get(c["id"]) or {})
+                               and c["id"] in f50_by_id),
     }
     return out, stats
 
 
-def validate(entries, id_map_additions):
+def validate(entries, id_map_additions, price_info=None, fresh50_ids=None):
     errors = []
     if len(entries) != 100:
         errors.append("expected 100 entries, got %d" % len(entries))
@@ -1065,6 +1213,12 @@ def validate(entries, id_map_additions):
                 errors.append("entry %s missing field %s" % (e.get("id"), f))
         if e.get("evidenceTier") not in ("direct", "partial"):
             errors.append("entry %s bad tier %r" % (e.get("id"), e.get("evidenceTier")))
+    for e in entries:
+        if is_gap_pool(e):
+            errors.append("entry %s is still a gap-pool placeholder" % e.get("id"))
+        reason = eligibility_reason(e, set(fresh50_ids or []), price_info)
+        if reason:
+            errors.append("entry %s ineligible: %s" % (e.get("id"), reason))
     new_ids = [e["id"] for e in entries if e["id"] not in id_map_additions.get("_carried", set())]
     for nid in new_ids:
         if nid not in id_map_additions:
@@ -1113,6 +1267,12 @@ def write_report(path, month_ym, run_label, sources, stats, current, new_list,
                     MIN_AVG_50PLUS,
                     "" if stats["gmv_available"] else " (sets GMV was UNAVAILABLE -- fallback: avg >= $%.0f and (rank <= 30 or avg >= $140))" % MIN_AVG_50PLUS,
                     CHEAP_BAND_MAX_RANK))
+    lines.append("- Eligibility gate: %d ranked entries dropped as uncountable, %d slots backfilled, %d gap-pool cards promoted on fresh evidence."
+                 % (len(stats.get("eligibility_dropped") or []),
+                    len(stats.get("backfilled_ids") or []),
+                    len(stats.get("promoted_ids") or [])))
+    for d in stats.get("eligibility_dropped") or []:
+        lines.append("  - dropped %s (%s): %s" % (d["name"], d["id"], d["reason"]))
     lines.append("")
     lines.append("## Cards in (%d)" % len(ins))
     for rank, cid, name, s in sorted(ins):
@@ -1271,6 +1431,41 @@ def main(argv=None):
                       file=sys.stderr)
         return 3
 
+    # --- 3b. Current market prices for the eligibility gate ---
+    # Every current + fresh card, via its TCGdex id. A transport
+    # failure marks the card fetch-failed (kept if carried, never
+    # qualifies as a new backfill); mass failure aborts the run.
+    price_info = {}
+    tdx_by_card = {}
+    for c in current:
+        if id_map.get(c["id"]):
+            tdx_by_card[c["id"]] = id_map[c["id"]]
+    for r in fresh50 + fresh1:
+        tdx_by_card[r["id"]] = r["tdx_id"]
+    fetch_failed = 0
+    for cid, tdx_id in sorted(tdx_by_card.items()):
+        card = None
+        for _attempt in range(2):
+            try:
+                card = tdx.card(tdx_id)
+                break
+            except Exception:
+                time.sleep(3)
+        if card is None:
+            price_info[cid] = (None, "fetch-failed")
+            fetch_failed += 1
+            continue
+        price = pick_market_price(card)
+        price_info[cid] = (price, "ok") if price is not None else (None, "no-price")
+    log("Prices: %d checked, %d no-price, %d fetch-failed" % (
+        len(price_info),
+        sum(1 for v in price_info.values() if v[1] == "no-price"),
+        fetch_failed))
+    if tdx_by_card and fetch_failed > len(tdx_by_card) // 4:
+        print("ERROR: %d/%d price fetches failed; refusing to gate on a broken price rail"
+              % (fetch_failed, len(tdx_by_card)), file=sys.stderr)
+        return 3
+
     # --- 4. Rank ---
     sources = [
         "TCGplayer Seller Blog, Top Selling Pokemon Cards on TCGplayer: %s: %s"
@@ -1279,8 +1474,13 @@ def main(argv=None):
         % (month_label(month),
            "window stated on the post"),
     ]
-    new_list, stats = build_new_list(current, fresh50, fresh1, month, run_label,
-                                     set_gmv, set_window, hoshino)
+    try:
+        new_list, stats = build_new_list(current, fresh50, fresh1, month, run_label,
+                                         set_gmv, set_window, hoshino,
+                                         price_info=price_info)
+    except ValueError as e:
+        print("ERROR: %s" % e, file=sys.stderr)
+        return 3
 
     # --- 5. Id-map additions ---
     carried_ids = {c["id"] for c in current}
@@ -1309,7 +1509,8 @@ def main(argv=None):
     # --- 6. Validate BEFORE writing anything ---
     check_map = dict(new_map)
     check_map["_carried"] = carried_ids
-    errors = validate(new_list, check_map)
+    errors = validate(new_list, check_map, price_info=price_info,
+                      fresh50_ids={r["id"] for r in fresh50})
     if errors:
         print("ERROR: validation failed:", file=sys.stderr)
         for e in errors:
