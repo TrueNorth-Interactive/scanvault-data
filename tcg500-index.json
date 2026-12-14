@@ -1,21 +1,23 @@
 {
- "generated": "2026-12-14T16:32:49Z",
+ "generated": "2026-12-14T17:29:17Z",
  "methodologyVersion": "2",
  "tcg": "pokemon",
  "asOf": "2026-12-14",
- "value": 1001.4,
- "dayChangePct": -0.03,
- "constituents": 57,
+ "value": 1001.3,
+ "dayChangePct": -0.04,
+ "constituents": 96,
  "constituentsTotal": 100,
- "waitingCount": 43,
+ "waitingCount": 4,
  "waitingBreakdown": {
-  "noSalesEvidence": 24,
-  "under5": 15,
+  "noSalesEvidence": 0,
+  "under5": 0,
   "noPrice": 4
  },
  "staleCount": 0,
  "feedUpdatedAt": "2026-12-14",
  "source": "tcgdex",
+ "reconstitutedOn": "2026-12-14",
+ "reconstitutionNote": "Rebuilt early from November best-sellers: placeholder and under-$5 cards replaced with cards that have real sales evidence and a usable price, so 96 of 100 count.",
  "history": [
   {
    "d": "2026-11-07",
@@ -163,7 +165,7 @@
   },
   {
    "d": "2026-12-14",
-   "v": 1001.4
+   "v": 1001.3
   }
  ]
 }

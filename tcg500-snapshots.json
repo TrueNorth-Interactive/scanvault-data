@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:32:49Z",
+ "generated": "2026-12-14T17:29:17Z",
  "tcg": "pokemon",
  "asOf": "2026-12-14",
  "cards": [
@@ -3502,6 +3502,27 @@
    }
   },
   {
+   "id": "xy12-101",
+   "name": "M Charizard-EX",
+   "number": "101",
+   "set": "Evolutions",
+   "setId": "xy12",
+   "rarity": "Rare Holo EX",
+   "image": "https://assets.tcgdex.net/en/xy/xy12/101",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 103.01,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Unknown",
+    "reason": ""
+   }
+  },
+  {
    "id": "sv10-233",
    "name": "Team Rocket's Nidoking ex",
    "number": "233",
@@ -4095,6 +4116,27 @@
     {
      "d": "2026-12-14",
      "p": 71.78,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Unknown",
+    "reason": ""
+   }
+  },
+  {
+   "id": "xy6-76",
+   "name": "M Rayquaza-EX",
+   "number": "76",
+   "set": "Roaring Skies",
+   "setId": "xy6",
+   "rarity": "Classic Collection",
+   "image": "https://assets.tcgdex.net/en/xy/xy6/76",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 104.26,
      "s": null,
      "src": "tcgplayer"
     }
@@ -5791,12 +5833,6 @@
    "image": "https://assets.tcgdex.net/en/swsh/swshp/SWSH262",
    "closes": [
     {
-     "d": "2026-11-12",
-     "p": 67.56,
-     "s": null,
-     "src": "tcgplayer"
-    },
-    {
      "d": "2026-11-13",
      "p": 66.84,
      "s": null,
@@ -5973,6 +6009,12 @@
     {
      "d": "2026-12-12",
      "p": 66.83,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-14",
+     "p": 66.34,
      "s": null,
      "src": "tcgplayer"
     }
@@ -7684,6 +7726,174 @@
    }
   },
   {
+   "id": "sv6-214",
+   "name": "Greninja ex",
+   "number": "214",
+   "set": "Twilight Masquerade",
+   "setId": "sv6",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv06/214",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 243.51,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "me2-130",
+   "name": "Mega Charizard X ex",
+   "number": "130",
+   "set": "Phantasmal Flames",
+   "setId": "me2",
+   "rarity": "Mega Hyper Rare",
+   "image": "https://assets.tcgdex.net/en/me/me02/130",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 183.81,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv3pt5-200",
+   "name": "Blastoise ex",
+   "number": "200",
+   "set": "Scarlet & Violet\u2014151",
+   "setId": "sv3pt5",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv03.5/200",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 104.22,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "me5-120",
+   "name": "Mega Darkrai ex",
+   "number": "120",
+   "set": "Pitch Black",
+   "setId": "me5",
+   "rarity": "Mega Hyper Rare",
+   "image": "https://assets.tcgdex.net/en/me/me05/120",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 122.39,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv3pt5-198",
+   "name": "Venusaur ex",
+   "number": "198",
+   "set": "Scarlet & Violet\u2014151",
+   "setId": "sv3pt5",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv03.5/198",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 83.41,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv3pt5-202",
+   "name": "Zapdos ex",
+   "number": "202",
+   "set": "Scarlet & Violet\u2014151",
+   "setId": "sv3pt5",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv03.5/202",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 71.88,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv1-245",
+   "name": "Gardevoir ex",
+   "number": "245",
+   "set": "Scarlet & Violet",
+   "setId": "sv1",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv01/245",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 56.89,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "me5-117",
+   "name": "Morpeko ex",
+   "number": "117",
+   "set": "Pitch Black",
+   "setId": "me5",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/me/me05/117",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 59.21,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
    "id": "sv5-193",
    "name": "Gengar ex",
    "number": "193",
@@ -8157,6 +8367,615 @@
    ],
    "why": {
     "label": "Unknown",
+    "reason": ""
+   }
+  },
+  {
+   "id": "xy12-11",
+   "name": "Charizard",
+   "number": "11",
+   "set": "Evolutions",
+   "setId": "xy12",
+   "rarity": "Rare",
+   "image": "https://assets.tcgdex.net/en/xy/xy12/11",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 101.86,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "me3-121",
+   "name": "Meowth ex",
+   "number": "121",
+   "set": "Perfect Order",
+   "setId": "me3",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/me/me03/121",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 80.76,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv3pt5-173",
+   "name": "Pikachu",
+   "number": "173",
+   "set": "151",
+   "setId": "sv3pt5",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv03.5/173",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 53.07,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv3pt5-166",
+   "name": "Bulbasaur",
+   "number": "166",
+   "set": "151",
+   "setId": "sv3pt5",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv03.5/166",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 56.49,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv3pt5-169",
+   "name": "Charmeleon",
+   "number": "169",
+   "set": "151",
+   "setId": "sv3pt5",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv03.5/169",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 50.06,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv3pt5-170",
+   "name": "Squirtle",
+   "number": "170",
+   "set": "151",
+   "setId": "sv3pt5",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv03.5/170",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 77.64,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "me2pt5-289",
+   "name": "Steven's Metagross ex",
+   "number": "289",
+   "set": "Ascended Heroes",
+   "setId": "me2pt5",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/me/me02.5/289",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 59.71,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv3pt5-168",
+   "name": "Charmander",
+   "number": "168",
+   "set": "151",
+   "setId": "sv3pt5",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv03.5/168",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 84.66,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv9-184",
+   "name": "Lillie's Clefairy ex",
+   "number": "184",
+   "set": "Journey Together",
+   "setId": "sv9",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv09/184",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 80.51,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv10-229",
+   "name": "Team Rocket's Moltres ex",
+   "number": "229",
+   "set": "Destined Rivals",
+   "setId": "sv10",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv10/229",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 60.57,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "me1-182",
+   "name": "Mega Kangaskhan ex",
+   "number": "182",
+   "set": "Mega Evolution",
+   "setId": "me1",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/me/me01/182",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 65.37,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "base1-15",
+   "name": "Venusaur",
+   "number": "15",
+   "set": "Base Set",
+   "setId": "base1",
+   "rarity": "Rare",
+   "image": "https://assets.tcgdex.net/en/base/base1/15",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 136.33,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "base1-2",
+   "name": "Blastoise",
+   "number": "2",
+   "set": "Base Set",
+   "setId": "base1",
+   "rarity": "Rare",
+   "image": "https://assets.tcgdex.net/en/base/base1/2",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 234.04,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv7-143",
+   "name": "Bulbasaur",
+   "number": "143",
+   "set": "Stellar Crown",
+   "setId": "sv7",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv07/143",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 76.65,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv7-148",
+   "name": "Squirtle",
+   "number": "148",
+   "set": "Stellar Crown",
+   "setId": "sv7",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv07/148",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 91.62,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "me1-181",
+   "name": "Mega Latias ex",
+   "number": "181",
+   "set": "Mega Evolution",
+   "setId": "me1",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/me/me01/181",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 56.37,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv6-188",
+   "name": "Eevee",
+   "number": "188",
+   "set": "Twilight Masquerade",
+   "setId": "sv6",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv06/188",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 79.9,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "base1-4",
+   "name": "Charizard",
+   "number": "4",
+   "set": "Base Set",
+   "setId": "base1",
+   "rarity": "Rare",
+   "image": "https://assets.tcgdex.net/en/base/base1/4",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 991.32,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv5-177",
+   "name": "Gastly",
+   "number": "177",
+   "set": "Temporal Forces",
+   "setId": "sv5",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv05/177",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 75.76,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv8-237",
+   "name": "Milotic ex",
+   "number": "237",
+   "set": "Surging Sparks",
+   "setId": "sv8",
+   "rarity": "Special Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv08/237",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 97.47,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "me2pt5-295",
+   "name": "Mega Dragonite ex",
+   "number": "295",
+   "set": "Ascended Heroes",
+   "setId": "me2pt5",
+   "rarity": "Mega Hyper Rare",
+   "image": "https://assets.tcgdex.net/en/me/me02.5/295",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 116.22,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sm115-68",
+   "name": "Jessie & James",
+   "number": "68",
+   "set": "Hidden Fates",
+   "setId": "sm115",
+   "rarity": "Ultra Rare",
+   "image": "https://assets.tcgdex.net/en/sm/sm115/68",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 57.08,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv2-226",
+   "name": "Maushold",
+   "number": "226",
+   "set": "Paldea Evolved",
+   "setId": "sv2",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv02/226",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 82.3,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "swsh8-245",
+   "name": "Celebi V",
+   "number": "245",
+   "set": "Fusion Strike",
+   "setId": "swsh8",
+   "rarity": "Ultra Rare",
+   "image": "https://assets.tcgdex.net/en/swsh/swsh8/245",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 73.92,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv4-199",
+   "name": "Groudon",
+   "number": "199",
+   "set": "Paradox Rift",
+   "setId": "sv4",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv04/199",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 86.53,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv10.5w-105",
+   "name": "Oshawott",
+   "number": "105",
+   "set": "White Flare",
+   "setId": "sv10.5w",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv10.5w/105",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 66.81,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv2-222",
+   "name": "Tyranitar",
+   "number": "222",
+   "set": "Paldea Evolved",
+   "setId": "sv2",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv02/222",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 65.17,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv2-211",
+   "name": "Raichu",
+   "number": "211",
+   "set": "Paldea Evolved",
+   "setId": "sv2",
+   "rarity": "Illustration Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv02/211",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 79.82,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
+    "reason": ""
+   }
+  },
+  {
+   "id": "sv8-247",
+   "name": "Pikachu ex",
+   "number": "247",
+   "set": "Surging Sparks",
+   "setId": "sv8",
+   "rarity": "Hyper Rare",
+   "image": "https://assets.tcgdex.net/en/sv/sv08/247",
+   "closes": [
+    {
+     "d": "2026-12-14",
+     "p": 60.16,
+     "s": null,
+     "src": "tcgplayer"
+    }
+   ],
+   "why": {
+    "label": "Confirmed",
     "reason": ""
    }
   }
