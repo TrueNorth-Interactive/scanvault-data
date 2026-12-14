@@ -71,8 +71,12 @@ new rail's values is a rail change, not a market move, and must never
 publish as one. --rebase is a ONE-SHOT flag for the switch run only;
 later runs step normally from the rebased base.
 
-Snapshot date: --as-of, defaulting to YESTERDAY in America/Toronto (the
-early-morning job pulls the last complete day, not a partial today).
+Snapshot date: --as-of, defaulting to TODAY in America/Toronto. The
+prices pulled are the feed's current market prices (TCGdex stamps them
+intraday), so the snapshot is dated the day it was pulled. The old
+yesterday default, combined with the job actually running in the
+evening ET, labelled fresh prices two days old (Dec 14, 2026: prices
+pulled Dec 13 evening, feed dated Dec 13, snapshot stamped Dec 12).
 
 This script NEVER writes sample:true — sample fixtures live only under
 mm-shot/tcg500/ for the UI rig and are never published to scanvault-data.
@@ -117,14 +121,14 @@ TCGDEX_TPKEYS = ["normal", "holofoil", "reverse-holofoil", "1stEditionHolofoil"]
 TDX_SET_SPECIALS = {"me55": "30th", "me55c": "30th-c", "zsv10pt5": "sv10.5b"}
 
 
-def et_yesterday():
+def et_today():
     try:
         from zoneinfo import ZoneInfo
         now = datetime.datetime.now(ZoneInfo("America/Toronto"))
     except Exception as e:
         print("WARN: zoneinfo America/Toronto unavailable (%s); using UTC" % e, file=sys.stderr)
         now = datetime.datetime.now(datetime.timezone.utc)
-    return (now.date() - datetime.timedelta(days=1)).isoformat()
+    return now.date().isoformat()
 
 
 def load_json(path):
@@ -377,7 +381,7 @@ def main():
     ap.add_argument("--prev-dir", default=None, help="Dir with previous tcg500-*.json (optional, first run)")
     ap.add_argument("--out-dir", required=True, help="Dir to write the two outputs")
     ap.add_argument("--api-key", default=os.environ.get("POKEMONTCG_API_KEY", ""))
-    ap.add_argument("--as-of", default=None, help="Snapshot date YYYY-MM-DD (default: yesterday ET)")
+    ap.add_argument("--as-of", default=None, help="Snapshot date YYYY-MM-DD (default: today ET)")
     ap.add_argument("--delay", type=float, default=None, help="Seconds between API calls (default: 1.0 on tcgdex, 2.0 on pokemontcg)")
     ap.add_argument("--source", choices=["tcgdex", "pokemontcg"], default="tcgdex",
                     help="Price rail (default: tcgdex; pokemontcg = rollback rail)")
@@ -387,7 +391,7 @@ def main():
                     help="JSON {pokemontcg.io id: TCGdex id} (default: tcg500-tcgdex-ids.json next to this script, if present)")
     args = ap.parse_args()
 
-    as_of = args.as_of or et_yesterday()
+    as_of = args.as_of or et_today()
     try:
         datetime.date.fromisoformat(as_of)
     except ValueError:
@@ -421,6 +425,7 @@ def main():
                 prev_cards[c["id"]] = c
 
     out_cards = []
+    gap_pool_ids = set()
     refreshed = 0
     failed = 0
     updated_seen = set()
@@ -451,6 +456,7 @@ def main():
         # evidence replaces the placeholder note; pricing them anyway let
         # thin/no-sales cards skew the index and movers (Dec 6, 2026).
         if str(con.get("why") or "").strip().upper().startswith("GAP POOL ONLY"):
+            gap_pool_ids.add(cid)
             out_cards.append({"id": cid, "name": con.get("name", ""), "closes": []})
             continue
         card = {
@@ -545,6 +551,13 @@ def main():
     published_cards = [c for c in out_cards if c.get("closes") and latest_price(c) >= 5]
     waiting_cards = [c for c in out_cards if not c.get("closes") or latest_price(c) < 5]
     waiting_count = len(waiting_cards)
+    # Plain-language breakdown for the app explainer (Dec 14, 2026):
+    # why each waiting card is out today. Counts must sum to waiting_count.
+    waiting_breakdown = {
+        "noSalesEvidence": sum(1 for c in waiting_cards if c["id"] in gap_pool_ids),
+        "under5": sum(1 for c in waiting_cards if c["id"] not in gap_pool_ids and c.get("closes") and latest_price(c) < 5),
+        "noPrice": sum(1 for c in waiting_cards if c["id"] not in gap_pool_ids and not c.get("closes")),
+    }
     if waiting_cards:
         # "waiting" means no market price was available for this card on
         # this run — either never priced anywhere yet, or the price fetch
@@ -559,10 +572,11 @@ def main():
         print("ERROR: no eligible published cards — refusing to publish", file=sys.stderr)
         return 3
 
-    # Index step: mean daily % move across cards with closes on both as_of
-    # and the prior day, excluding 7-day-stale cards (latest close older
-    # than as_of - 7d). First run: base 1000 at launch.
-    prev_day = day_offset(as_of, -1)
+    # Index step: mean % move across cards with a close on as_of and a
+    # prior close within 7 days (not necessarily yesterday — a missed
+    # run or the Dec 14, 2026 date-stamp correction leaves a gap day;
+    # the move is then over that gap, never fabricated per-day).
+    # Excluding 7-day-stale cards. First run: base 1000 at launch.
     moves = []
     stale_count = 0
     for card in out_cards:
@@ -574,7 +588,8 @@ def main():
             stale_count += 1
             continue
         today = next((cl for cl in closes if cl["d"] == as_of), None)
-        prior = next((cl for cl in closes if cl["d"] == prev_day), None)
+        priors = [cl for cl in closes if cl["d"] < as_of and day_offset(cl["d"], 7) >= as_of]
+        prior = priors[-1] if priors else None
         if today and prior and today["p"] >= 5 and prior["p"] >= 5:
             pct = (today["p"] - prior["p"]) / prior["p"]
             if -0.8 <= pct <= 2:
@@ -587,8 +602,16 @@ def main():
         day_pct = 0.0
         history = [{"d": as_of, "v": 1000.0}]
     elif prev_index and isinstance(prev_index.get("value"), (int, float)) and moves:
-        value = round(prev_index["value"] * (1 + sum(moves) / len(moves)), 1)
-        day_pct = round((value - prev_index["value"]) / prev_index["value"] * 100, 2)
+        # Same-day re-run guard: if the previous snapshot already stepped
+        # for as_of, step from the value BEFORE as_of (history[-2]), never
+        # from the already-stepped value — a re-run must not double-step.
+        base = prev_index["value"]
+        if prev_index.get("asOf") == as_of:
+            prior_pts = [pt for pt in (prev_index.get("history") or []) if pt.get("d") != as_of]
+            if prior_pts and isinstance(prior_pts[-1].get("v"), (int, float)):
+                base = prior_pts[-1]["v"]
+        value = round(base * (1 + sum(moves) / len(moves)), 1)
+        day_pct = round((value - base) / base * 100, 2)
         history = list(prev_index.get("history") or [])
         history = [p for p in history if p.get("d") != as_of]
         history.append({"d": as_of, "v": value})
@@ -619,7 +642,8 @@ def main():
     index = {"generated": generated, "methodologyVersion": method_version, "tcg": "pokemon",
              "asOf": as_of, "value": value, "dayChangePct": day_pct,
              "constituents": len(out_cards), "constituentsTotal": len(constituents),
-             "waitingCount": waiting_count, "staleCount": stale_count,
+             "waitingCount": waiting_count, "waitingBreakdown": waiting_breakdown,
+             "staleCount": stale_count,
              "feedUpdatedAt": feed_updated, "source": args.source,
              "history": history}
     snaps = {"generated": generated, "tcg": "pokemon", "asOf": as_of, "cards": out_cards}
