@@ -3408,7 +3408,8 @@
   "type": "box",
   "msrpUSD": 119.76,
   "releaseDate": "2026-05-22",
-  "upc": "810158839687"
+  "upc": "810158839687",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt25-box.jpg"
  },
  {
   "genre": "digimon",
