@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-13T13:10:02.208985+00:00",
+ "generated": "2026-12-14T13:02:34.462279Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -51,6 +51,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=ooVJXlfU5Bg",
    "codeHashes": [
     "aeb48785eb4ff274b2b4687759ccad8884b89cdd3e1fb1db4f85ada93e39475d"
+   ]
+  },
+  {
+   "id": "otd-ep085",
+   "episode": 85,
+   "episodeDate": "2026-12-14",
+   "title": "Palawan Massacre: 11 Escaped",
+   "number": "EP 085",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep085.webp",
+   "youtubeVideoId": "1fe6ucsz9NM",
+   "youtubeUrl": "https://www.youtube.com/watch?v=1fe6ucsz9NM",
+   "codeHashes": [
+    "acd04ec10aef092667b7c66eb47c28fdd5a0b1cab77504f2ae01389d98034b3b"
    ]
   }
  ]
