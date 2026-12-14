@@ -19,9 +19,9 @@
       "tag": "Hot"
     },
     {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/me06-etb.jpg",
-      "name": "Mega Evolution — Pitch Black Elite Trainer Box",
-      "q": "pokemon mega evolution pitch black elite trainer box",
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/mega-forces-tin.jpg",
+      "name": "Mega Forces Tin (styles vary)",
+      "q": "pokemon mega forces tin styles vary",
       "tag": "Hot"
     }
   ],
@@ -137,6 +137,12 @@
       "tag": "Hot"
     },
     {
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt25-box.jpg",
+      "name": "BT-25: Booster Dual Revolution — Booster Box",
+      "q": "digimon card game bt 25 booster dual revolution booster box",
+      "tag": "Hot"
+    },
+    {
       "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt24-box.jpg",
       "name": "BT-24: Booster Time Stranger — Booster Box",
       "q": "digimon card game bt 24 booster time stranger booster box",
@@ -147,14 +153,8 @@
       "name": "BT-15: Booster Exceed Apocalypse — Booster Box",
       "q": "digimon card game bt 15 booster exceed apocalypse booster box",
       "tag": "Hot"
-    },
-    {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt14-box.jpg",
-      "name": "BT-14: Booster Blast Ace — Booster Box",
-      "q": "digimon card game bt 14 booster blast ace booster box",
-      "tag": "Hot"
     }
   ],
   "note": "Home Hot Products, per genre. Refreshed daily by the hot-products watcher: newest released sealed products with verified art, per genre. Not a sales ranking -- no free source publishes one this machine can read.",
-  "updated": "2026-12-10"
+  "updated": "2026-12-13"
 }
