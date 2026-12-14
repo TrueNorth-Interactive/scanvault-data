@@ -3446,6 +3446,17 @@
   "upc": "810199500898"
  },
  {
+  "genre": "digimon",
+  "id": "digi-bt27-box",
+  "name": "BT-27: Booster Ignition Of X — Booster Box",
+  "set": "BT-27: Booster Ignition Of X",
+  "setId": "BT-27",
+  "type": "box",
+  "msrpUSD": 119.76,
+  "releaseDate": "2026-12-11",
+  "upc": "810199501765"
+ },
+ {
   "genre": "onepiece",
   "id": "op-ts03-mini-case",
   "msrpUSD": 11.99,
