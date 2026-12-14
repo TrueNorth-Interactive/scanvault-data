@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T12:19:24Z",
-  "count": 5293,
-  "bytes": 1311842,
+  "generatedAt": "2026-12-14T11:21:13Z",
+  "count": 5332,
+  "bytes": 1319059,
   "source": "DigimonCard.io getAllCards + search (card= batched, 100/batch); p carried from previous published DB (no live price source in builder)"
 }
