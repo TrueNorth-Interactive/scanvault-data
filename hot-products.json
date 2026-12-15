@@ -131,6 +131,12 @@
   ],
   "digimon": [
     {
+      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt27-box.jpg",
+      "name": "BT-27: Booster Ignition Of X — Booster Box",
+      "q": "digimon card game bt 27 booster ignition of x booster box",
+      "tag": "Hot"
+    },
+    {
       "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt26-box.jpg",
       "name": "BT-26: Booster Timeless Bonds — Booster Box",
       "q": "digimon card game bt 26 booster timeless bonds booster box",
@@ -147,14 +153,8 @@
       "name": "BT-24: Booster Time Stranger — Booster Box",
       "q": "digimon card game bt 24 booster time stranger booster box",
       "tag": "Hot"
-    },
-    {
-      "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt15-box.jpg",
-      "name": "BT-15: Booster Exceed Apocalypse — Booster Box",
-      "q": "digimon card game bt 15 booster exceed apocalypse booster box",
-      "tag": "Hot"
     }
   ],
   "note": "Home Hot Products, per genre. Refreshed daily by the hot-products watcher: newest released sealed products with verified art, per genre. Not a sales ranking -- no free source publishes one this machine can read.",
-  "updated": "2026-12-13"
+  "updated": "2026-12-15"
 }
