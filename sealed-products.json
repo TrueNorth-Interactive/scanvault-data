@@ -3454,7 +3454,8 @@
   "type": "box",
   "msrpUSD": 119.76,
   "releaseDate": "2026-12-11",
-  "upc": "810199501765"
+  "upc": "810199501765",
+    "image": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/sealed-images/digi-bt27-box.jpg"
  },
  {
   "genre": "onepiece",
