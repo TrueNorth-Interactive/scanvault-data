@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T07:41:22Z",
+ "generated": "2026-12-16T04:48:05Z",
  "methodologyVersion": "2",
  "tcg": "pokemon",
  "asOf": "2026-12-15",
- "value": 1001.3,
- "dayChangePct": 0.0,
+ "value": 1000.4,
+ "dayChangePct": -0.09,
  "constituents": 96,
  "constituentsTotal": 100,
  "waitingCount": 4,
@@ -14,7 +14,7 @@
   "noPrice": 4
  },
  "staleCount": 0,
- "feedUpdatedAt": "2026-12-14",
+ "feedUpdatedAt": "2026-12-15",
  "source": "tcgdex",
  "history": [
   {
@@ -167,7 +167,7 @@
   },
   {
    "d": "2026-12-15",
-   "v": 1001.3
+   "v": 1000.4
   }
  ],
  "reconstitutedOn": "2026-12-14",
