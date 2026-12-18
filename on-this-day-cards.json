@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-17T12:58:09.406372+00:00",
+ "generated": "2026-12-18T14:36:14.776741+00:00",
  "cards": [
   {
    "id": "otd-ep082",
@@ -107,6 +107,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=KnKIaQje_rc",
    "codeHashes": [
     "ae94ce445ab4afe718c0b83dc057dda2b21d76ba85238f439d854e2b2bde1ad5"
+   ]
+  },
+  {
+   "id": "otd-ep089",
+   "episode": 89,
+   "episodeDate": "2026-12-18",
+   "title": "Verdun: Ten Months, Almost No Ground",
+   "number": "EP 089",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep089.webp",
+   "youtubeVideoId": "N5iUH2MycqQ",
+   "youtubeUrl": "https://www.youtube.com/watch?v=N5iUH2MycqQ",
+   "codeHashes": [
+    "827734fbf89000451f9b691ebac7ba16710483275de2af9d3b6f1abb63d3d384"
    ]
   }
  ]
