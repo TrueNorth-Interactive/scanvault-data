@@ -47,11 +47,12 @@ def candidates(root, genre):
     _, dbfile = GENRES[genre]
     out, seen = [], set()
     if genre == 'pokemon':
+        import subprocess as _sp
         rows = None
         for a in range(4):
             try:
-                req = urllib.request.Request('https://api.tcgdex.net/v2/en/cards', headers={'User-Agent': UA})
-                rows = json.loads(urllib.request.urlopen(req, timeout=60).read()); break
+                out = _sp.run(['curl','-sL','--max-time','60','-A',UA,'https://api.tcgdex.net/v2/en/cards'],capture_output=True,timeout=70).stdout
+                rows = json.loads(out); break
             except Exception:
                 time.sleep(2 + a * 3)
         if rows is None: raise RuntimeError('TCGdex card list fetch failed')
