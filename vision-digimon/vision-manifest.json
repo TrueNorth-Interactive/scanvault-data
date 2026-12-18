@@ -1,18 +1,18 @@
 {
- "version": 1,
- "genre": "digimon",
- "model": "dinov2-small-int8",
- "dim": 384,
- "count": 5231,
- "bytes": 8113945,
- "indexFile": "vision-digimon-index.json",
- "wholeFile": "vision-digimon-whole.f16",
- "artFile": "vision-digimon-art.f16",
- "modelFile": "dinov2-small-quantized.onnx",
- "hashes": {
-  "index": "3750f5b34f87ff7a7fa7bf1d0006256742be28d6c8e678d32be2dcb672feb344",
-  "whole": "21062df46381b39e0cd93b687b5dd8f47d9f63009d2149a26e1b6412ca1eaea5",
-  "art": "7a8ac1ca1b718b373854dda12840ced80fb487a7cc8de46cbe382da0cc1111e1",
-  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
- }
+  "version": 2,
+  "genre": "digimon",
+  "model": "dinov2-small-int8",
+  "dim": 384,
+  "count": 5313,
+  "bytes": 8241121,
+  "indexFile": "vision-digimon-index.json",
+  "wholeFile": "vision-digimon-whole.f16",
+  "artFile": "vision-digimon-art.f16",
+  "modelFile": "dinov2-small-quantized.onnx",
+  "hashes": {
+    "index": "74ba82f3ed09d016b47f9742abbb8cf37c2843a9a83cc3d266f63f664968b659",
+    "whole": "2b8606116ea11c8ee58437e04b973cc23ba915087e4872148494be83c2ee4c50",
+    "art": "38cae1f4c843ff31d2ee6d6b96855301dd4789505528acce3bd0b843eccee2c0",
+    "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+  }
 }
