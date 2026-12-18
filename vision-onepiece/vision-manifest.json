@@ -1,18 +1,18 @@
 {
- "version": 1,
- "genre": "onepiece",
- "model": "dinov2-small-int8",
- "dim": 384,
- "count": 5381,
- "bytes": 8360366,
- "indexFile": "vision-onepiece-index.json",
- "wholeFile": "vision-onepiece-whole.f16",
- "artFile": "vision-onepiece-art.f16",
- "modelFile": "dinov2-small-quantized.onnx",
- "hashes": {
-  "index": "8146cb1031b7c442d7e0dc330f8e1e1ab0ebb2d6e7f6bd54ef9c4cd6f6a10ffe",
-  "whole": "a7ff32d3210e7617cb444813aa67b728f2060ceb3a0ac3e9716274bd798bb682",
-  "art": "c33585d4911b7394ec8057d8af210f4d004671ff0b97cbc50b9c4d9e96a74db2",
-  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
- }
+  "version": 2,
+  "genre": "onepiece",
+  "model": "dinov2-small-int8",
+  "dim": 384,
+  "count": 5702,
+  "bytes": 8858963,
+  "indexFile": "vision-onepiece-index.json",
+  "wholeFile": "vision-onepiece-whole.f16",
+  "artFile": "vision-onepiece-art.f16",
+  "modelFile": "dinov2-small-quantized.onnx",
+  "hashes": {
+    "index": "9e056b6a741005d70d2985ec135643ebaa2506e5f76b74134f1a6558a9072ffd",
+    "whole": "80134c5f28860ef8c64785245d3e197273748de1a888dcd4d7982240d323c48e",
+    "art": "69279734843a0832fb2402e3cec0ea883146d8bfa8e9c557f6ff179dbddfceb9",
+    "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+  }
 }
