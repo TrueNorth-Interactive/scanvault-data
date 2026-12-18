@@ -51,8 +51,8 @@ def candidates(root, genre):
         rows = None
         for a in range(4):
             try:
-                out = _sp.run(['curl','-sL','--max-time','60','-A',UA,'https://api.tcgdex.net/v2/en/cards'],capture_output=True,timeout=70).stdout
-                rows = json.loads(out); break
+                raw = _sp.run(['curl','-sL','--max-time','60','-A',UA,'https://api.tcgdex.net/v2/en/cards'],capture_output=True,timeout=70).stdout
+                rows = json.loads(raw); break
             except Exception:
                 time.sleep(2 + a * 3)
         if rows is None: raise RuntimeError('TCGdex card list fetch failed')
