@@ -24,7 +24,8 @@ def main():
             get(f'{d}/{f}', f'{WORK}/{d}/{f}')
         if genre != 'pokemon':
             get(f'db/cards-{genre}.json', f'{WORK}/db/cards-{genre}.json')
-    r = subprocess.run([sys.executable, WORK + '/tools/vision-packs/topup.py', '--root', WORK])
+    env = dict(os.environ, PYTHONPATH=os.path.expanduser('~/.local/lib/python3.12/site-packages'))
+    r = subprocess.run([sys.executable, WORK + '/tools/vision-packs/topup.py', '--root', WORK], env=env)
     changed = []
     for genre, d in PACKS.items():
         man = json.load(open(f'{WORK}/{d}/vision-manifest.json'))
