@@ -1,0 +1,54 @@
+# Weekly vision-pack top-up — runs on GitHub, zero Muse tokens, $0.
+# Diffs each genre card DB against its vision pack, embeds missing cards
+# with the pack's own DINOv2 model, bumps version, commits ONLY changed
+# pack files. No new cards = no commit. Failure opens an issue (loud).
+name: Weekly vision pack top-up
+on:
+  schedule:
+    - cron: '30 11 * * 1'  # Mondays 06:30 EST / 07:30 EDT, after weekly DB sync
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: weekly-vision-packs
+  cancel-in-progress: false
+jobs:
+  topup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install embed deps
+        run: pip install --quiet numpy pillow pillow-avif-plugin onnxruntime
+      - name: Top up packs
+        id: topup
+        run: python3 tools/vision-packs/topup.py --root .
+      - name: Publish changed packs only
+        if: ${{ always() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vision vision-yugioh vision-mtg vision-onepiece vision-lorcana vision-digimon
+          if git diff --cached --quiet; then
+            echo "No new cards — nothing to publish."
+          else
+            git commit -m "Vision pack top-up $(date -u +%F)"
+            git push origin main
+          fi
+      - name: Open an issue if top-up failed
+        if: ${{ failure() && steps.topup.outcome == 'failure' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create data-refresh-failure --color B60205 --description "Data refresh failure" 2>/dev/null || true
+          if [ -z "$(gh issue list --label data-refresh-failure --state open --limit 1 --json number --jq '.[0].number')" ]; then
+            gh issue create --label data-refresh-failure \
+              --title "Weekly vision pack top-up failed $(date -u +%F)" \
+              --body "Run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
+
+          Packs that topped up cleanly were still published; the failing genre needs a look (art host block or DB shape change)."
+          fi
