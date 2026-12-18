@@ -47,8 +47,14 @@ def candidates(root, genre):
     _, dbfile = GENRES[genre]
     out, seen = [], set()
     if genre == 'pokemon':
-        req = urllib.request.Request('https://api.tcgdex.net/v2/en/cards', headers={'User-Agent': UA})
-        rows = json.load(urllib.request.urlopen(req, timeout=60))
+        rows = None
+        for a in range(4):
+            try:
+                req = urllib.request.Request('https://api.tcgdex.net/v2/en/cards', headers={'User-Agent': UA})
+                rows = json.loads(urllib.request.urlopen(req, timeout=60).read()); break
+            except Exception:
+                time.sleep(2 + a * 3)
+        if rows is None: raise RuntimeError('TCGdex card list fetch failed')
         for r in rows:
             if r.get('image') and r['id'] not in seen:
                 seen.add(r['id']); out.append((r['id'], r['image'] + '/high.png'))
