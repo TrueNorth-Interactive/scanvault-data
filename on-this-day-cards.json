@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-18T14:36:14.776741+00:00",
+ "generated": "2026-12-19T08:10:00-05:00",
  "cards": [
   {
    "id": "otd-ep082",
@@ -120,6 +120,20 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=N5iUH2MycqQ",
    "codeHashes": [
     "827734fbf89000451f9b691ebac7ba16710483275de2af9d3b6f1abb63d3d384"
+   ]
+  },
+  {
+   "id": "otd-ep090",
+   "episode": 90,
+   "episodeDate": "2026-12-19",
+   "title": "Valley Forge: Starve, Dissolve, or Disperse",
+   "number": "EP 090",
+   "flavor": "Starve, dissolve, or disperse - the army that refused all three.",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep090.webp",
+   "youtubeVideoId": "2keYwPpZ4-c",
+   "youtubeUrl": "https://www.youtube.com/watch?v=2keYwPpZ4-c",
+   "codeHashes": [
+    "40f421be3bad73dd9db431365f565be4bd0cfac4fd93a34c76d79b0e0e02a77c"
    ]
   }
  ]
