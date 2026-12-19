@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T16:17:01Z",
+ "generated": "2026-12-19T15:30:31Z",
  "tcg": "pokemon",
- "asOf": "2026-12-18",
+ "asOf": "2026-12-19",
  "cards": [
   {
    "id": "me5-116",
@@ -12,12 +12,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me05/116",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 131.01,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 129.39,
@@ -197,6 +191,12 @@
      "p": 138.17,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 135.5,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -213,12 +213,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me04/116",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 105.48,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 104.66,
@@ -398,6 +392,12 @@
      "p": 119.21,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 118.68,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -414,12 +414,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me02.5/276",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 516.93,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 514.33,
@@ -599,6 +593,12 @@
      "p": 536.78,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 534.89,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -615,12 +615,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me02/125",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 528.72,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 526.42,
@@ -800,6 +794,12 @@
      "p": 541.42,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 536.52,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -816,12 +816,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv03.5/199",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 285.96,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 283.39,
@@ -1001,6 +995,12 @@
      "p": 300.82,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 298.98,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -1017,12 +1017,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me02.5/284",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 555.33,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 549.44,
@@ -1202,6 +1196,12 @@
      "p": 616.42,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 622.26,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -1287,6 +1287,12 @@
     {
      "d": "2026-12-18",
      "p": 45.24,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 44.56,
      "s": null,
      "src": "tcgplayer"
     }
@@ -1376,6 +1382,12 @@
      "p": 112.86,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 110.58,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -1461,6 +1473,12 @@
     {
      "d": "2026-12-18",
      "p": 114.19,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 114.16,
      "s": null,
      "src": "tcgplayer"
     }
@@ -1550,6 +1568,12 @@
      "p": 250.95,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 250.79,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -1635,6 +1659,12 @@
     {
      "d": "2026-12-18",
      "p": 97.3,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 95.75,
      "s": null,
      "src": "tcgplayer"
     }
@@ -1724,6 +1754,12 @@
      "p": 58.68,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 57.5,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -1811,6 +1847,12 @@
      "p": 187.66,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 187.87,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -1827,12 +1869,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv08.5/161",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 1175.85,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 1175.85,
@@ -2012,6 +2048,12 @@
      "p": 1011.54,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 1011.54,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -2028,12 +2070,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv04.5/232",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 809.98,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 805.7,
@@ -2213,6 +2249,12 @@
      "p": 745.73,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 743.12,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -2229,12 +2271,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv10.5b/172",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 554.78,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 554.78,
@@ -2414,6 +2450,12 @@
      "p": 485.8,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 483.6,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -2430,12 +2472,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv10.5b/166",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 217.38,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 216.85,
@@ -2615,6 +2651,12 @@
      "p": 186.74,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 187.41,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -2631,12 +2673,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me01/177",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 99.97,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 100.38,
@@ -2816,6 +2852,12 @@
      "p": 103.6,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 105.06,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -2832,12 +2874,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv08/239",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 159.6,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 158.43,
@@ -3017,6 +3053,12 @@
      "p": 151.18,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 150.81,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -3033,12 +3075,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv10/230",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 117.65,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 116.92,
@@ -3218,6 +3254,12 @@
      "p": 109.28,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 108.79,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -3234,12 +3276,6 @@
    "rarity": "Unknown",
    "image": "https://assets.tcgdex.net/en/me/me04/122",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 109.17,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 109.4,
@@ -3419,6 +3455,12 @@
      "p": 105.94,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 106.1,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -3435,12 +3477,6 @@
    "rarity": "Unknown",
    "image": "https://assets.tcgdex.net/en/sv/svp/131",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 75.25,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 75.04,
@@ -3620,6 +3656,12 @@
      "p": 75.66,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 75.56,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -3659,6 +3701,12 @@
      "p": 103.74,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 104.2,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -3675,12 +3723,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv10/233",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 64.07,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 64.14,
@@ -3860,6 +3902,12 @@
      "p": 66.14,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 66.19,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -3876,12 +3924,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/30th/150",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 39.2,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 38.85,
@@ -4061,6 +4103,12 @@
      "p": 32.83,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 32.93,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -4077,12 +4125,6 @@
    "rarity": "Unknown",
    "image": "https://assets.tcgdex.net/en/sv/svp/132",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 74.68,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 75.66,
@@ -4262,6 +4304,12 @@
      "p": 71.57,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 71.71,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -4301,6 +4349,12 @@
      "p": 104.72,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 104.72,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -4317,12 +4371,6 @@
    "rarity": "Unknown",
    "image": "https://assets.tcgdex.net/en/sv/svp/174",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 14.83,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 13.98,
@@ -4502,6 +4550,12 @@
      "p": 14.36,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 14.05,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -4589,6 +4643,12 @@
      "p": 6.66,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 6.52,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -4605,12 +4665,6 @@
    "rarity": "Unknown",
    "image": "https://assets.tcgdex.net/en/me/me02/127",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 16.35,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 16.33,
@@ -4790,6 +4844,12 @@
      "p": 16.1,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 15.79,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -4806,12 +4866,6 @@
    "rarity": "Unknown",
    "image": "https://assets.tcgdex.net/en/me/me02/126",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 11.0,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 10.25,
@@ -4991,6 +5045,12 @@
      "p": 10.65,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 10.55,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -5007,12 +5067,6 @@
    "rarity": "Unknown",
    "image": "https://assets.tcgdex.net/en/sv/svp/173",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 66.51,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 65.99,
@@ -5192,6 +5246,12 @@
      "p": 51.13,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 50.53,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -5208,12 +5268,6 @@
    "rarity": "Unknown",
    "image": "https://assets.tcgdex.net/en/sv/svp/031",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 10.52,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 10.55,
@@ -5393,6 +5447,12 @@
      "p": 10.16,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 10.16,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -5409,12 +5469,6 @@
    "rarity": "Mega Attack Rare",
    "image": "https://assets.tcgdex.net/en/me/me02.5/269",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 26.2,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 26.22,
@@ -5594,6 +5648,12 @@
      "p": 27.41,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 26.14,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -5610,12 +5670,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me05/114",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 32.44,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 32.46,
@@ -5795,6 +5849,12 @@
      "p": 33.36,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 32.92,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -5811,12 +5871,6 @@
    "rarity": "Promo",
    "image": "https://assets.tcgdex.net/en/sv/svp/044",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 47.65,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 47.26,
@@ -5996,6 +6050,12 @@
      "p": 51.15,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 51.14,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -6012,12 +6072,6 @@
    "rarity": "Promo",
    "image": "https://assets.tcgdex.net/en/swsh/swshp/SWSH262",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 65.7,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 64.35,
@@ -6197,6 +6251,12 @@
      "p": 64.81,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 63.76,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -6213,12 +6273,6 @@
    "rarity": "Mega Attack Rare",
    "image": "https://assets.tcgdex.net/en/me/me02.5/271",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 20.67,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 19.81,
@@ -6398,6 +6452,12 @@
      "p": 20.8,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 21.24,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -6414,12 +6474,6 @@
    "rarity": "Special Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me04/119",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 37.03,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 36.48,
@@ -6599,6 +6653,12 @@
      "p": 34.14,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 33.53,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -6615,12 +6675,6 @@
    "rarity": "Illustration Rare",
    "image": "https://assets.tcgdex.net/en/me/me02.5/226",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 42.88,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 42.31,
@@ -6800,6 +6854,12 @@
      "p": 42.66,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 42.43,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -6816,12 +6876,6 @@
    "rarity": "Promo",
    "image": "https://assets.tcgdex.net/en/sv/svp/053",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 59.77,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 60.21,
@@ -7001,6 +7055,12 @@
      "p": 60.7,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 61.36,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -7086,6 +7146,12 @@
     {
      "d": "2026-12-18",
      "p": 95.01,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 94.47,
      "s": null,
      "src": "tcgplayer"
     }
@@ -7175,6 +7241,12 @@
      "p": 91.65,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 91.76,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -7260,6 +7332,12 @@
     {
      "d": "2026-12-18",
      "p": 83.81,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 82.77,
      "s": null,
      "src": "tcgplayer"
     }
@@ -7349,6 +7427,12 @@
      "p": 64.14,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 64.37,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -7434,6 +7518,12 @@
     {
      "d": "2026-12-18",
      "p": 183.62,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 190.44,
      "s": null,
      "src": "tcgplayer"
     }
@@ -7523,6 +7613,12 @@
      "p": 314.3,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 314.32,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -7610,6 +7706,12 @@
      "p": 153.57,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 151.83,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -7694,6 +7796,12 @@
     },
     {
      "d": "2026-12-18",
+     "p": 194.52,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
      "p": 194.52,
      "s": null,
      "src": "tcgplayer"
@@ -7784,6 +7892,12 @@
      "p": 93.83,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 93.84,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -7869,6 +7983,12 @@
     {
      "d": "2026-12-18",
      "p": 354.8,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 355.26,
      "s": null,
      "src": "tcgplayer"
     }
@@ -7958,6 +8078,12 @@
      "p": 139.52,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 138.19,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -8043,6 +8169,12 @@
     {
      "d": "2026-12-18",
      "p": 191.36,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 191.04,
      "s": null,
      "src": "tcgplayer"
     }
@@ -8132,6 +8264,12 @@
      "p": 150.4,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 150.56,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -8169,6 +8307,12 @@
     {
      "d": "2026-12-18",
      "p": 245.03,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 245.31,
      "s": null,
      "src": "tcgplayer"
     }
@@ -8210,6 +8354,12 @@
      "p": 183.27,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 180.81,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -8247,6 +8397,12 @@
     {
      "d": "2026-12-18",
      "p": 106.01,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 106.24,
      "s": null,
      "src": "tcgplayer"
     }
@@ -8288,6 +8444,12 @@
      "p": 122.24,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 121.74,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -8325,6 +8487,12 @@
     {
      "d": "2026-12-18",
      "p": 84.32,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 83.72,
      "s": null,
      "src": "tcgplayer"
     }
@@ -8366,6 +8534,12 @@
      "p": 71.53,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 70.67,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -8403,6 +8577,12 @@
     {
      "d": "2026-12-18",
      "p": 58.96,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 58.94,
      "s": null,
      "src": "tcgplayer"
     }
@@ -8444,6 +8624,12 @@
      "p": 58.22,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 58.66,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -8460,12 +8646,6 @@
    "rarity": "Ultra Rare",
    "image": "https://assets.tcgdex.net/en/sv/sv05/193",
    "closes": [
-    {
-     "d": "2026-11-16",
-     "p": 49.62,
-     "s": null,
-     "src": "tcgplayer"
-    },
     {
      "d": "2026-11-17",
      "p": 50.14,
@@ -8645,6 +8825,12 @@
      "p": 50.73,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 50.13,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -8730,6 +8916,12 @@
     {
      "d": "2026-12-18",
      "p": 16.0,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 15.44,
      "s": null,
      "src": "tcgplayer"
     }
@@ -8819,6 +9011,12 @@
      "p": 26.06,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 22.07,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -8904,6 +9102,12 @@
     {
      "d": "2026-12-18",
      "p": 27.47,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 26.24,
      "s": null,
      "src": "tcgplayer"
     }
@@ -8993,6 +9197,12 @@
      "p": 28.81,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 28.84,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9030,6 +9240,12 @@
     {
      "d": "2026-12-18",
      "p": 104.64,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 104.71,
      "s": null,
      "src": "tcgplayer"
     }
@@ -9071,6 +9287,12 @@
      "p": 79.68,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 78.45,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9108,6 +9330,12 @@
     {
      "d": "2026-12-18",
      "p": 51.54,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 49.47,
      "s": null,
      "src": "tcgplayer"
     }
@@ -9149,6 +9377,12 @@
      "p": 55.3,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 55.13,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9186,6 +9420,12 @@
     {
      "d": "2026-12-18",
      "p": 53.15,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 53.33,
      "s": null,
      "src": "tcgplayer"
     }
@@ -9227,6 +9467,12 @@
      "p": 76.22,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 76.61,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9264,6 +9510,12 @@
     {
      "d": "2026-12-18",
      "p": 59.05,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 59.09,
      "s": null,
      "src": "tcgplayer"
     }
@@ -9305,6 +9557,12 @@
      "p": 84.16,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 83.12,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9342,6 +9600,12 @@
     {
      "d": "2026-12-18",
      "p": 80.05,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 80.46,
      "s": null,
      "src": "tcgplayer"
     }
@@ -9383,6 +9647,12 @@
      "p": 61.62,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 61.81,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9419,6 +9689,12 @@
     },
     {
      "d": "2026-12-18",
+     "p": 64.98,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
      "p": 64.98,
      "s": null,
      "src": "tcgplayer"
@@ -9461,6 +9737,12 @@
      "p": 137.89,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 137.49,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9497,6 +9779,12 @@
     },
     {
      "d": "2026-12-18",
+     "p": 233.7,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
      "p": 233.7,
      "s": null,
      "src": "tcgplayer"
@@ -9539,6 +9827,12 @@
      "p": 75.29,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 77.27,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9578,6 +9872,12 @@
      "p": 95.36,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 94.57,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9614,6 +9914,12 @@
     },
     {
      "d": "2026-12-18",
+     "p": 57.65,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
      "p": 57.65,
      "s": null,
      "src": "tcgplayer"
@@ -9656,6 +9962,12 @@
      "p": 80.66,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 79.93,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9693,6 +10005,12 @@
     {
      "d": "2026-12-18",
      "p": 996.09,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 1000.69,
      "s": null,
      "src": "tcgplayer"
     }
@@ -9734,6 +10052,12 @@
      "p": 73.51,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 73.82,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9771,6 +10095,12 @@
     {
      "d": "2026-12-18",
      "p": 97.32,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 97.43,
      "s": null,
      "src": "tcgplayer"
     }
@@ -9812,6 +10142,12 @@
      "p": 114.17,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 113.92,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9851,6 +10187,12 @@
      "p": 57.44,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 57.5,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9887,6 +10229,12 @@
     },
     {
      "d": "2026-12-18",
+     "p": 83.31,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
      "p": 83.31,
      "s": null,
      "src": "tcgplayer"
@@ -9929,6 +10277,12 @@
      "p": 74.68,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 73.98,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -9966,6 +10320,12 @@
     {
      "d": "2026-12-18",
      "p": 85.1,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 83.74,
      "s": null,
      "src": "tcgplayer"
     }
@@ -10007,6 +10367,12 @@
      "p": 67.4,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 67.34,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -10044,6 +10410,12 @@
     {
      "d": "2026-12-18",
      "p": 66.97,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 66.44,
      "s": null,
      "src": "tcgplayer"
     }
@@ -10085,6 +10457,12 @@
      "p": 80.37,
      "s": null,
      "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 80.66,
+     "s": null,
+     "src": "tcgplayer"
     }
    ],
    "why": {
@@ -10122,6 +10500,12 @@
     {
      "d": "2026-12-18",
      "p": 61.05,
+     "s": null,
+     "src": "tcgplayer"
+    },
+    {
+     "d": "2026-12-19",
+     "p": 61.03,
      "s": null,
      "src": "tcgplayer"
     }
