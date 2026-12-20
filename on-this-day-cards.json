@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-19T08:10:00-05:00",
+ "generated": "2026-12-20T14:17:52Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -134,6 +134,20 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=2keYwPpZ4-c",
    "codeHashes": [
     "40f421be3bad73dd9db431365f565be4bd0cfac4fd93a34c76d79b0e0e02a77c"
+   ]
+  },
+  {
+   "id": "otd-ep091",
+   "episode": 91,
+   "episodeDate": "2026-12-20",
+   "title": "Bastogne Surrounded: No Way Out",
+   "number": "EP 091",
+   "flavor": "Every road out was closing - and they held them all.",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep091.webp",
+   "youtubeVideoId": "FewvUMe0Zrs",
+   "youtubeUrl": "https://www.youtube.com/watch?v=FewvUMe0Zrs",
+   "codeHashes": [
+    "ae61c14c8020260b9733ac4db00ed91853ee9bddecac46791121e40142c9430e"
    ]
   }
  ]
