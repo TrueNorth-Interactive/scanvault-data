@@ -1,18 +1,18 @@
 {
-  "version": 6,
+  "version": 7,
   "genre": "pokemon",
   "model": "dinov2-small-int8",
   "dim": 384,
-  "count": 22620,
+  "count": 22621,
   "indexFile": "vision-pokemon-index.json",
   "wholeFile": "vision-pokemon-whole.f16",
   "artFile": "vision-pokemon-art.f16",
   "modelFile": "dinov2-small-quantized.onnx",
-  "bytes": 35007890,
+  "bytes": 35009435,
   "hashes": {
-    "index": "048c2a2b1dd802b0334741b90b6af7f706e8bad168875b047cafe8257dacfd09",
-    "whole": "20b6a4f981ee1db65c09e07c484061a63aa296d31f612be52dd29de1cc9da76e",
-    "art": "ac8aa5ff8904598f7b03da0112e7397acda2c13221bf678b73a04f13028c570c",
+    "index": "532d06ec715cca4e2facb0f46dbe914350fb50fec1b4b2c86057ff1e4b05db82",
+    "whole": "595c5e603abd83239af215a418520aac8b72c2649a8f7285def0b2dda3516ead",
+    "art": "cfa698276f36d35418b2cf80321cde917be0a822c4bc0caf38b7b71b3df9556b",
     "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
   }
 }

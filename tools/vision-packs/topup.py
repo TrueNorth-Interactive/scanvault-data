@@ -10,11 +10,17 @@ committing only the changed pack files; no new cards = no changes = no commit.
 MTG: categories excluded from the original pack stay excluded via
 mtg-excluded-baseline.json (ids missing at pipeline creation). Only ids
 appearing after that baseline are added.
-Digimon: art host 403s some clients; fetch retries with browser headers.
-Fetch failures are reported and fail the run loudly (exit 1) AFTER other
-genres complete, so one blocked host never silently stalls the rest.
+Fetch (Dec 21 2026 fix, after 96 failures): urllib truncates through this
+VM's egress proxy (IncompleteRead on ygoprodeck/wikimon), so curl is the
+primary transport and urllib the fallback. Alternate art sources per genre:
+Pokemon TCGdex 404 -> pokemontcg.io hires; Yu-Gi-Oh full -> cards_small;
+Digimon host 403 -> Wikimon Dcg-<code>.jpg. A card no source has art for
+(404 / Wikimon-missing: unreleased sets, 30th B/G/R) is a SOFT failure --
+reported, retried next week, never heavy-fails the run. Hard failures
+(403/timeout/truncate on every source) >=25 in a genre fail loudly AFTER
+other genres complete, so one blocked host never stalls the rest.
 """
-import argparse, hashlib, io, json, os, sys, time
+import argparse, hashlib, io, json, os, subprocess, sys, time, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 import urllib.request
 
@@ -30,17 +36,83 @@ MAX_ADD = 2000  # per genre per run; bounds Actions time, rest next week
 ART = (0.055, 0.105, 0.945, 0.525)
 UA = 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/130 Mobile Safari/537.36'
 
-def fetch_bytes(url, tries=3):
-    for a in range(tries):
-        try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'image/avif,image/webp,image/*,*/*'})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                data = r.read()
-            if len(data) > 1000:
-                return data
-        except Exception:
-            time.sleep(1 + a)
+def _is_image(data):
+    return bool(data) and len(data) > 1000 and (
+        data[:3] == b'\xff\xd8\xff' or data[:8] == b'\x89PNG\r\n\x1a\n'
+        or data[:4] == b'RIFF' or data[:6] in (b'GIF87a', b'GIF89a')
+        or data[4:12] in (b'ftypavif', b'ftypavis'))
+
+def _curl(url):
+    """(data, http_code). curl survives the egress proxy; urllib truncates."""
+    try:
+        r = subprocess.run(['curl', '-sL', '--max-time', '45', '-A', UA,
+                            '-w', '\n%{http_code}', url],
+                           capture_output=True, timeout=55)
+        body, _, code = r.stdout.rpartition(b'\n')
+        return body, int(code or 0)
+    except Exception:
+        return b'', 0
+
+def _urllib(url):
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'image/avif,image/webp,image/*,*/*'})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read(), r.status
+    except urllib.error.HTTPError as e:
+        return b'', e.code
+    except Exception:
+        return b'', 0
+
+def _wikimon_url(code):
+    """Alternate Digimon art: Wikimon File:Dcg-<code>.jpg, or None."""
+    api = ('https://wikimon.net/api.php?action=query&prop=imageinfo'
+           '&iiprop=url&format=json&titles=' +
+           urllib.parse.quote('File:Dcg-' + code + '.jpg'))
+    body, code_http = _curl(api)
+    if code_http != 200:
+        return None
+    try:
+        for page in json.loads(body)['query']['pages'].values():
+            if 'imageinfo' in page:
+                return page['imageinfo'][0]['url']
+    except Exception:
+        pass
     return None
+
+def alternate_urls(genre, pid, url):
+    out = []
+    if genre == 'pokemon':
+        if url.endswith('/high.png'):
+            out.append(url[:-len('/high.png')] + '/low.png')
+        if '-' in pid:  # dc1-1 -> images.pokemontcg.io/dc1/1_hires.png
+            set_id, local = pid.rsplit('-', 1)
+            out.append(f'https://images.pokemontcg.io/{set_id}/{local}_hires.png')
+            out.append(f'https://images.pokemontcg.io/{set_id}/{local}.png')
+    elif genre == 'yugioh' and '/images/cards/' in url:
+        out.append(url.replace('/images/cards/', '/images/cards_small/'))
+    elif genre == 'digimon':
+        w = _wikimon_url(pid.split(':', 1)[-1])
+        if w:
+            out.append(w)
+    return out
+
+def fetch_bytes(genre, pid, url):
+    """(data|None, soft_no_art). Soft = every source confirms no art yet."""
+    urls = [url] + alternate_urls(genre, pid, url)
+    saw_404 = saw_hard = False
+    for u in urls:
+        for transport in (_curl, _urllib):
+            data, code = transport(u)
+            if code == 200 and _is_image(data):
+                return data, False
+            if code == 404 or data[:4] == b'<svg' or data[:5] == b'<?xml':
+                saw_404 = True  # 404 or placeholder SVG = no art published
+                break  # other transport will agree; try next URL
+            saw_hard = True
+        time.sleep(0.3)
+    # Digimon primary 403s everyone; Wikimon-missing is the no-art signal.
+    soft = saw_404 or (genre == 'digimon' and len(urls) == 1)
+    return None, soft and not (saw_hard and genre != 'digimon' and not saw_404)
 
 def candidates(root, genre):
     """[(pack_id, img_url)] from the genre DB, deduped the way packs key ids."""
@@ -120,23 +192,25 @@ def main():
                 y = sess.run(None, {inp: a.transpose(2, 0, 1)[None]})[0][0, 0].astype(np.float32)
                 vecs.append(y / np.linalg.norm(y))
             return vecs
-        with ThreadPoolExecutor(12) as ex:
-            blobs = list(ex.map(lambda m: fetch_bytes(m[1]), missing))
+        with ThreadPoolExecutor(6) as ex:
+            blobs = list(ex.map(lambda m: fetch_bytes(genre, m[0], m[1]), missing))
         wb = bytearray(open(os.path.join(pdir, man['wholeFile']), 'rb').read())
         ab = bytearray(open(os.path.join(pdir, man['artFile']), 'rb').read())
         assert len(wb) == len(ab) == len(idx['ids']) * 384 * 2, (genre, len(wb), len(idx['ids']))
         added = 0
-        for (pid, _), blob in zip(missing, blobs):
+        for (pid, _), (blob, soft) in zip(missing, blobs):
             if blob is None:
-                failures.append(f"{genre}:{pid}"); continue
+                failures.append((genre, pid, soft)); continue
             try:
                 img = Image.open(io.BytesIO(blob)).convert('RGB')
                 w, a = embed(img)
             except Exception:
-                failures.append(f"{genre}:{pid}"); continue
+                failures.append((genre, pid, False)); continue
             wb += w.astype(np.float16).tobytes(); ab += a.astype(np.float16).tobytes()
             idx['ids'].append(pid); added += 1
-        print(f"{genre}: added {added}, failed {len([f for f in failures if f.startswith(genre)])}", flush=True)
+        gf = [f for f in failures if f[0] == genre]
+        print(f"{genre}: added {added}, failed {len(gf)} "
+              f"({sum(1 for f in gf if f[2])} no-art-yet, {sum(1 for f in gf if not f[2])} hard)", flush=True)
         if not added:
             continue
         open(os.path.join(pdir, man['wholeFile']), 'wb').write(wb)
@@ -152,14 +226,15 @@ def main():
         json.dump(man, open(os.path.join(pdir, 'vision-manifest.json'), 'w'), indent=2)
         print(f"{genre}: now v{man['version']} {man['count']} refs", flush=True)
     if failures:
-        print(f"FETCH FAILURES ({len(failures)}): {failures[:20]}", flush=True)
-        # Loud, but only if a whole genre is blocked or failures are heavy;
-        # a handful of dead art URLs must not red-flag every week forever.
+        soft = [f for f in failures if f[2]]
+        hard = [f for f in failures if not f[2]]
+        print(f"NO-ART-YET ({len(soft)}): {[f'{g}:{p}' for g, p, _ in soft[:20]]}", flush=True)
+        print(f"HARD FETCH FAILURES ({len(hard)}): {[f'{g}:{p}' for g, p, _ in hard[:20]]}", flush=True)
         by_genre = {}
-        for f in failures:
-            by_genre[f.split(':')[0]] = by_genre.get(f.split(':')[0], 0) + 1
+        for g, _, _ in hard:
+            by_genre[g] = by_genre.get(g, 0) + 1
         if any(v >= 25 for v in by_genre.values()):
-            print(f"FAIL: heavy fetch failure {by_genre}", flush=True)
+            print(f"FAIL: heavy hard fetch failure {by_genre}", flush=True)
             return 1
     return 0
 

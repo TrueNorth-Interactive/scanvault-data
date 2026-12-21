@@ -1,18 +1,18 @@
 {
-  "version": 2,
+  "version": 3,
   "genre": "yugioh",
   "model": "dinov2-small-int8",
   "dim": 384,
-  "count": 14760,
-  "bytes": 22906103,
+  "count": 14789,
+  "bytes": 22951109,
   "indexFile": "vision-yugioh-index.json",
   "wholeFile": "vision-yugioh-whole.f16",
   "artFile": "vision-yugioh-art.f16",
   "modelFile": "dinov2-small-quantized.onnx",
   "hashes": {
-    "index": "b169940c734a9bffb50f716d40192146325a913dade66a467b7cb0e2f764c0fb",
-    "whole": "26615ab4b919276a39d2ab079b17cf1e4b83ea9d7ac768f9a7cb9cf46454047f",
-    "art": "53764d4a08822c7ded39f6cfde592dd95768d03e835c84a99cd8a33470c4dae4",
+    "index": "0cdc5869046dd8a84ab53e50b74a6ed428d0f364ed240e154baf04c9413b7efa",
+    "whole": "7e945144e7c9291eb774d744d8215c8a24349bc6e90b9d6d85bbb6fe3504fb57",
+    "art": "137a79d9aff2a59688cafeb33f128863dcc69e315e2989891dc9b8dbc2323367",
     "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
   }
 }

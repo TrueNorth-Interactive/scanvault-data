@@ -1,18 +1,18 @@
 {
- "version": 2,
- "genre": "mtg",
- "model": "dinov2-small-int8",
- "dim": 384,
- "count": 120145,
- "indexFile": "vision-mtg-index.json",
- "wholeFile": "vision-mtg-whole.f16",
- "artFile": "vision-mtg-art.f16",
- "modelFile": "dinov2-small-quantized.onnx",
- "bytes": 189949254,
- "hashes": {
-  "index": "95f0e7a079415c88f67b1aa604263bd2ab2f0c3fd6c18bceef0603bc05e1e3ee",
-  "whole": "cacaee66723b024cba386d05d914992db2ffba0195a85b2be54bdfdfe398c2d8",
-  "art": "259af60fa26ecd9e6f3b8a74408ab5f6a7f73e53304f4212f16009b10e69d29a",
-  "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
- }
+  "version": 3,
+  "genre": "mtg",
+  "model": "dinov2-small-int8",
+  "dim": 384,
+  "count": 120152,
+  "indexFile": "vision-mtg-index.json",
+  "wholeFile": "vision-mtg-whole.f16",
+  "artFile": "vision-mtg-art.f16",
+  "modelFile": "dinov2-small-quantized.onnx",
+  "bytes": 189960321,
+  "hashes": {
+    "index": "ab6c6e15d7769d7dc4e5366608f0625ed877ddf03a918270ca27750edfb1ca90",
+    "whole": "b1ae23f08b636d22cf9b0401ae79d9cd84f0af7d166c798fe1f1836912e82b5b",
+    "art": "01d4edf1d35a644a5188f4da08567e31e18639c68d078b70e81e9f6b36572066",
+    "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
+  }
 }

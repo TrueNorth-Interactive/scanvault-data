@@ -1,18 +1,18 @@
 {
-  "version": 2,
+  "version": 3,
   "genre": "onepiece",
   "model": "dinov2-small-int8",
   "dim": 384,
-  "count": 5702,
-  "bytes": 8858963,
+  "count": 5709,
+  "bytes": 8869839,
   "indexFile": "vision-onepiece-index.json",
   "wholeFile": "vision-onepiece-whole.f16",
   "artFile": "vision-onepiece-art.f16",
   "modelFile": "dinov2-small-quantized.onnx",
   "hashes": {
-    "index": "9e056b6a741005d70d2985ec135643ebaa2506e5f76b74134f1a6558a9072ffd",
-    "whole": "80134c5f28860ef8c64785245d3e197273748de1a888dcd4d7982240d323c48e",
-    "art": "69279734843a0832fb2402e3cec0ea883146d8bfa8e9c557f6ff179dbddfceb9",
+    "index": "7fce04b2b770abb1cf3c2b250d9e9b81ce5b6ffdfab1e4bfafb9a97dbe22b893",
+    "whole": "78d6e68d8799804d88119f3acd087badec2ed2d6fe5c246efc4d818b3d6d6df7",
+    "art": "a6a79cf754506d29a7f090d54200e944cc4c7d6f69ec028e9ef7de22e0ef6084",
     "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
   }
 }
