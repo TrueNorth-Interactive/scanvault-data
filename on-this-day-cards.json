@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-21T13:48:24Z",
+ "generated": "2026-12-22T13:53:51Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -165,6 +165,23 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=VQrCW5MTDEw",
    "codeHashes": [
     "1d2bbe3fe7321f1932310dd27bda5e72c9051646774f21fa7fb9318ffffc0725"
+   ]
+  },
+  {
+   "id": "otd-ep093",
+   "episode": 93,
+   "episodeDate": "2026-12-22",
+   "title": "Homma Could Not Reach His Army",
+   "number": "EP 093",
+   "flavor": "76 transports, 43,110 men - and Homma could not reach his own army.",
+   "earn": "Unlock today's card in ScanVault",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep093.webp",
+   "focalX": 0.5,
+   "focalY": 0.45,
+   "youtubeVideoId": "cil0cfN9GHA",
+   "youtubeUrl": "https://www.youtube.com/watch?v=cil0cfN9GHA",
+   "codeHashes": [
+    "8485aed102d065af5f6d9842c9ee5c08928212cb7f03f3d1de62f59f26192e6b"
    ]
   }
  ]
