@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-24T13:16:55.230622+00:00",
+ "generated": "2026-12-25T13:24:57Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -216,6 +216,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=NxKVgS3hVYQ",
    "codeHashes": [
     "67bf5bdfb4885286252e1f5d0256c9798f9648ac5aef919f1a70db51ab3709da"
+   ]
+  },
+  {
+   "id": "otd-ep096",
+   "episode": 96,
+   "episodeDate": "2026-12-25",
+   "title": "Washington Crossed the Delaware at Night",
+   "number": "EP 096",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep096.webp",
+   "youtubeVideoId": "Wfd5cR6vTtA",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Wfd5cR6vTtA",
+   "codeHashes": [
+    "144c918672d750c74807f685b11105b16598a53955e248ed27e16b8b9cb4e6f4"
    ]
   }
  ]
