@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-25T13:24:57Z",
+ "generated": "2026-12-26T14:02:39Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -229,6 +229,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=Wfd5cR6vTtA",
    "codeHashes": [
     "144c918672d750c74807f685b11105b16598a53955e248ed27e16b8b9cb4e6f4"
+   ]
+  },
+  {
+   "id": "otd-ep097",
+   "episode": 97,
+   "episodeDate": "2026-12-26",
+   "title": "Washington Attacked Trenton in Daylight",
+   "number": "EP 097",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep097.webp",
+   "youtubeVideoId": "NRZ6tkuFrCU",
+   "youtubeUrl": "https://www.youtube.com/watch?v=NRZ6tkuFrCU",
+   "codeHashes": [
+    "7ce4c0b00991f23250d2fb7293cea0878dbe93ae1d66a680f726301ecab9134c"
    ]
   }
  ]
