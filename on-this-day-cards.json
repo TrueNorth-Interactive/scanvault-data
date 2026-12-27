@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-26T14:02:39Z",
+ "generated": "2026-12-27T13:32:17Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -242,6 +242,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=NRZ6tkuFrCU",
    "codeHashes": [
     "7ce4c0b00991f23250d2fb7293cea0878dbe93ae1d66a680f726301ecab9134c"
+   ]
+  },
+  {
+   "id": "otd-ep098",
+   "episode": 98,
+   "episodeDate": "2026-12-27",
+   "title": "Soviet Troops Stormed Amin's Palace",
+   "number": "EP 098",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep098.webp",
+   "youtubeVideoId": "QNfZvXdFNo8",
+   "youtubeUrl": "https://www.youtube.com/watch?v=QNfZvXdFNo8",
+   "codeHashes": [
+    "18733ce1f7e8a3e11ecd4c874937376cb4acefe0141a46df510999c9160d4de9"
    ]
   }
  ]
