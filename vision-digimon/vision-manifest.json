@@ -1,18 +1,18 @@
 {
-  "version": 3,
+  "version": 4,
   "genre": "digimon",
   "model": "dinov2-small-int8",
   "dim": 384,
-  "count": 5342,
-  "bytes": 8286129,
+  "count": 5347,
+  "bytes": 8293889,
   "indexFile": "vision-digimon-index.json",
   "wholeFile": "vision-digimon-whole.f16",
   "artFile": "vision-digimon-art.f16",
   "modelFile": "dinov2-small-quantized.onnx",
   "hashes": {
-    "index": "10b4dcea7e13ab527994f81515faa9b66769b938abba73dff81cb1568ec60333",
-    "whole": "9b5b8cef2d6256a5a330ee4edcf9ad011e3d2abe1e9c24b11f9af68ba968b68b",
-    "art": "ecbf9d34f990958e016970661d34d79a201fcf18060142650c798864df2e2622",
+    "index": "dcab8b5b0dc15899948f175f36bf1ad837e1598aed3d71d0a67941039ed20772",
+    "whole": "ec9ef82feb40d5fb332d35b7b348c4633d62f0ae5cb02fe44ce46560f6f80b75",
+    "art": "e6b0b7d42b852c7914b16ec63634400f43121fa25aad274f89f3453845c97d8e",
     "model": "3afdc8bc63b50558d6e5770f5b799bb82455c2311183a2de43803f343a29d917"
   }
 }
