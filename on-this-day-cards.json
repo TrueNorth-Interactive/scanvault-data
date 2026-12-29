@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "cards": [
   {
    "id": "otd-ep082",
@@ -268,6 +268,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=FkwdSWgTpkY",
    "codeHashes": [
     "c8b2ea83f6891aaf9492af4d5ae37c0e1f4c7bcbde0f82b10fe8b119a8702435"
+   ]
+  },
+  {
+   "id": "otd-ep100",
+   "episode": 100,
+   "episodeDate": "2026-12-29",
+   "title": "Churchill: Save St Paul's At All Costs",
+   "number": "EP 100",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep100.webp",
+   "youtubeVideoId": "Jeilvgdhvho",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Jeilvgdhvho",
+   "codeHashes": [
+    "1a107b4e5163360d983d3607de6c6eed6a8f96064a08c1cd2bf48bdd6b7383cf"
    ]
   }
  ]
