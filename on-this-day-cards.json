@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-29",
+ "generated": "2026-12-30T08:15:00-05:00",
  "cards": [
   {
    "id": "otd-ep082",
@@ -281,6 +281,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=Jeilvgdhvho",
    "codeHashes": [
     "1a107b4e5163360d983d3607de6c6eed6a8f96064a08c1cd2bf48bdd6b7383cf"
+   ]
+  },
+  {
+   "id": "otd-ep101",
+   "episode": 101,
+   "episodeDate": "2026-12-30",
+   "title": "King Michael Forced to Sign Away Romania",
+   "number": "EP 101",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep101.webp",
+   "youtubeVideoId": "2eoUj3lD-aU",
+   "youtubeUrl": "https://www.youtube.com/watch?v=2eoUj3lD-aU",
+   "codeHashes": [
+    "04e8e0f048d81050ddf594318940f9afd94a74e08b0e97c258d5c8fb953e7f28"
    ]
   }
  ]
