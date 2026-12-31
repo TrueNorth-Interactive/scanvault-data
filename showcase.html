@@ -105,45 +105,44 @@ body{
 <div class="wrap">
   <div id="showcase" class="hidden">
     <div class="hero">
-      <span class="kicker">ScanVault collection showcase</span>
+      <span class="kicker" data-i18n="kicker">ScanVault collection showcase</span>
       <h1 id="scTitle"><span class="gold">Collection</span></h1>
       <div class="total" id="scTotal">$0</div>
       <p class="sub" id="scSub"></p>
     </div>
     <div class="sec" id="scTopSec">
-      <h2>Top cards</h2>
+      <h2 data-i18n="topCards">Top cards</h2>
       <div class="grid" id="scTop"></div>
     </div>
     <div class="cta-mid" id="scMidCta">
-      <div><b>Your cards could look like this.</b><span>Scan your first card in seconds — free to start.</span></div>
-      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault">Get ScanVault free</a>
+      <div><b data-i18n="ctaHead">Your cards could look like this.</b><span data-i18n="ctaSub">Scan your first card in seconds — free to start.</span></div>
+      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault" data-i18n="getFree">Get ScanVault free</a>
     </div>
     <div class="sec" id="scMoversSec">
-      <h2>Biggest movers</h2>
+      <h2 data-i18n="movers">Biggest movers</h2>
       <div class="movers" id="scMovers"></div>
     </div>
     <div class="cta-wrap">
-      <p>This is a snapshot shared by its owner — no account needed to view it.</p>
-      <p style="color:var(--txt);font-size:17px;font-weight:700">Your cards could look like this.</p>
+      <p data-i18n="snapNote">This is a snapshot shared by its owner — no account needed to view it.</p>
+      <p style="color:var(--txt);font-size:17px;font-weight:700" data-i18n="ctaHead">Your cards could look like this.</p>
       <ul class="cta-bullets">
-        <li>Scan a card and see what it's worth</li>
-        <li>Track your whole collection in one place</li>
-        <li>Get price alerts when a card moves</li>
+        <li data-i18n="b1">Scan a card and see what it's worth</li>
+        <li data-i18n="b2">Track your whole collection in one place</li>
+        <li data-i18n="b3">Get price alerts when a card moves</li>
       </ul>
-      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault">Get ScanVault free — scan your first card in seconds</a>
-      <p style="margin:12px 0 0;font-size:12px">Free to start — 7-day free trial, then $24.99 one-time.</p>
-      <p style="margin:14px 0 0;font-size:13px"><a href="https://truenorth-interactive.ca/" style="color:var(--mut)">Visit the True North Interactive website</a></p>
-      <p style="margin:16px 0 0">Flexing yours? Post it with <b>#ScanVault</b>.</p>
+      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault" data-i18n="getFreeLong">Get ScanVault free — scan your first card in seconds</a>
+      <p style="margin:12px 0 0;font-size:12px" data-i18n="price">Free to start — 7-day free trial, then one payment.</p>
+      <p style="margin:14px 0 0;font-size:13px"><a href="https://truenorth-interactive.ca/" style="color:var(--mut)" data-i18n="visit">Visit the True North Interactive website</a></p>
+      <p style="margin:16px 0 0" data-i18n-html="flex">Flexing yours? Post it with <b>#ScanVault</b>.</p>
     </div>
-    <p class="fine">Made with <b>ScanVault</b> by <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.<br>
-    This page is fully static: your visit is not tracked, and nothing is stored or sent anywhere.</p>
+    <p class="fine" data-i18n-html="fine">Made with <b>ScanVault</b> by <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.<br>This page is fully static: your visit is not tracked, and nothing is stored or sent anywhere.</p>
   </div>
   <div id="broken" class="hidden">
     <div class="empty">
-      <h1>This showcase link looks broken or empty.</h1>
-      <p>The link may have been copied incompletely, or it was made by an older version of ScanVault. Ask the owner to generate a fresh share link.</p>
-      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault">Get ScanVault free — scan your first card in seconds</a>
-      <p class="fine">Made with <b>ScanVault</b> by <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.</p>
+      <h1 data-i18n="brokenH">This showcase link looks broken or empty.</h1>
+      <p data-i18n="brokenP">The link may have been copied incompletely, or it was made by an older version of ScanVault. Ask the owner to generate a fresh share link.</p>
+      <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.truenorthinteractive.scanvault" data-i18n="getFreeLong">Get ScanVault free — scan your first card in seconds</a>
+      <p class="fine" data-i18n-html="made">Made with <b>ScanVault</b> by <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.</p>
     </div>
   </div>
 </div>
@@ -151,6 +150,23 @@ body{
 'use strict';
 // Pure logic first (no DOM at import time) so this script can be validated
 // with a real module import in node: the extraction appends an export list.
+
+// Share language rides the payload (app Dec 30, 2026); old links = en.
+var STRINGS = {
+ en:{htmlLang:'en',kicker:'ScanVault collection showcase',collection:'collection',titleSuffix:'collection — ScanVault showcase',brokenTitle:'Collection Showcase — ScanVault',card:'{n} card',cards:'{n} cards',sealed:'{n} sealed product',sealeds:'{n} sealed products',snapshot:'snapshot',topCards:'Top cards',movers:'Biggest movers',ctaHead:'Your cards could look like this.',ctaSub:'Scan your first card in seconds — free to start.',getFree:'Get ScanVault free',getFreeLong:'Get ScanVault free — scan your first card in seconds',snapNote:'This is a snapshot shared by its owner — no account needed to view it.',b1:"Scan a card and see what it's worth",b2:'Track your whole collection in one place',b3:'Get price alerts when a card moves',price:'Free to start — 7-day free trial, then one payment.',visit:'Visit the True North Interactive website',flex:'Flexing yours? Post it with <b>#ScanVault</b>.',made:'Made with <b>ScanVault</b> by <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.',fine:'Made with <b>ScanVault</b> by <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.<br>This page is fully static: your visit is not tracked, and nothing is stored or sent anywhere.',brokenH:'This showcase link looks broken or empty.',brokenP:'The link may have been copied incompletely, or it was made by an older version of ScanVault. Ask the owner to generate a fresh share link.',unknown:'Unknown card'},
+ fr:{htmlLang:'fr-CA',kicker:'Vitrine de collection ScanVault',collection:'collection',titleSuffix:'collection — vitrine ScanVault',brokenTitle:'Vitrine de collection — ScanVault',card:'{n} carte',cards:'{n} cartes',sealed:'{n} produit scellé',sealeds:'{n} produits scellés',snapshot:'instantané',topCards:'Meilleures cartes',movers:'Plus fortes hausses',ctaHead:'Tes cartes pourraient ressembler à ça.',ctaSub:'Scanne ta première carte en quelques secondes — gratuit pour commencer.',getFree:'Obtenir ScanVault gratuitement',getFreeLong:'Obtenir ScanVault gratuitement — scanne ta première carte en quelques secondes',snapNote:'Ceci est un instantané partagé par son propriétaire — aucun compte requis pour le voir.',b1:'Scanne une carte et vois sa valeur',b2:'Suis toute ta collection au même endroit',b3:'Reçois des alertes quand un prix bouge',price:'Gratuit pour commencer — essai gratuit de 7 jours, puis un seul paiement.',visit:'Visiter le site de True North Interactive',flex:'Tu montres la tienne ? Publie-la avec <b>#ScanVault</b>.',made:'Fait avec <b>ScanVault</b> par <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.',fine:'Fait avec <b>ScanVault</b> par <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.<br>Cette page est entièrement statique : ta visite n’est pas suivie, et rien n’est stocké ni envoyé.',brokenH:'Ce lien de vitrine semble brisé ou vide.',brokenP:'Le lien a peut-être été copié incomplètement, ou créé par une ancienne version de ScanVault. Demande au propriétaire de générer un nouveau lien.',unknown:'Carte inconnue'},
+ es:{htmlLang:'es',kicker:'Vitrina de colección de ScanVault',collection:'colección',titleSuffix:'colección — vitrina de ScanVault',brokenTitle:'Vitrina de colección — ScanVault',card:'{n} carta',cards:'{n} cartas',sealed:'{n} producto sellado',sealeds:'{n} productos sellados',snapshot:'instantánea',topCards:'Mejores cartas',movers:'Mayores subidas',ctaHead:'Tus cartas podrían verse así.',ctaSub:'Escanea tu primera carta en segundos — gratis para empezar.',getFree:'Consigue ScanVault gratis',getFreeLong:'Consigue ScanVault gratis — escanea tu primera carta en segundos',snapNote:'Esta es una instantánea compartida por su dueño — no necesitas cuenta para verla.',b1:'Escanea una carta y mira cuánto vale',b2:'Sigue toda tu colección en un solo lugar',b3:'Recibe alertas cuando un precio se mueve',price:'Gratis para empezar — prueba gratis de 7 días, luego un solo pago.',visit:'Visita el sitio de True North Interactive',flex:'¿Presumes la tuya? Publícala con <b>#ScanVault</b>.',made:'Hecho con <b>ScanVault</b> por <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.',fine:'Hecho con <b>ScanVault</b> por <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.<br>Esta página es totalmente estática: tu visita no se rastrea y nada se guarda ni se envía.',brokenH:'Este enlace de vitrina parece roto o vacío.',brokenP:'El enlace pudo copiarse incompleto, o fue creado por una versión antigua de ScanVault. Pide al dueño que genere un enlace nuevo.',unknown:'Carta desconocida'},
+ de:{htmlLang:'de',kicker:'ScanVault Sammlungsschaufenster',collection:'Sammlung',titleSuffix:'Sammlung — ScanVault Schaufenster',brokenTitle:'Sammlungsschaufenster — ScanVault',card:'{n} Karte',cards:'{n} Karten',sealed:'{n} versiegeltes Produkt',sealeds:'{n} versiegelte Produkte',snapshot:'Momentaufnahme',topCards:'Top-Karten',movers:'Größte Gewinner',ctaHead:'Deine Karten könnten so aussehen.',ctaSub:'Scanne deine erste Karte in Sekunden — kostenlos starten.',getFree:'ScanVault kostenlos holen',getFreeLong:'ScanVault kostenlos holen — scanne deine erste Karte in Sekunden',snapNote:'Dies ist eine Momentaufnahme des Besitzers — kein Konto zum Ansehen nötig.',b1:'Scanne eine Karte und sieh ihren Wert',b2:'Verfolge deine ganze Sammlung an einem Ort',b3:'Preisalarme, wenn sich ein Preis bewegt',price:'Kostenlos starten — 7 Tage gratis testen, dann eine Zahlung.',visit:'Website von True North Interactive besuchen',flex:'Zeigst du deine? Poste sie mit <b>#ScanVault</b>.',made:'Erstellt mit <b>ScanVault</b> von <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.',fine:'Erstellt mit <b>ScanVault</b> von <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b>.<br>Diese Seite ist vollständig statisch: Dein Besuch wird nicht verfolgt, nichts wird gespeichert oder gesendet.',brokenH:'Dieser Schaufenster-Link wirkt kaputt oder leer.',brokenP:'Der Link wurde vielleicht unvollständig kopiert oder von einer älteren ScanVault-Version erstellt. Bitte den Besitzer um einen neuen Link.',unknown:'Unbekannte Karte'},
+ ja:{htmlLang:'ja',kicker:'ScanVault コレクション展示',collection:'コレクション',titleSuffix:'コレクション — ScanVault 展示',brokenTitle:'コレクション展示 — ScanVault',card:'{n} 枚',cards:'{n} 枚',sealed:'封入品 {n} 点',sealeds:'封入品 {n} 点',snapshot:'スナップショット',topCards:'トップカード',movers:'値上がりトップ',ctaHead:'あなたのカードもこう見えます。',ctaSub:'最初のカードを数秒でスキャン — 無料で開始。',getFree:'ScanVault を無料で入手',getFreeLong:'ScanVault を無料で入手 — 最初のカードを数秒でスキャン',snapNote:'これは所有者が共有したスナップショットです — 見るのにアカウントは不要です。',b1:'カードをスキャンして価値をチェック',b2:'コレクション全体を一か所で管理',b3:'価格が動いたらアラート',price:'無料で開始 — 7日間無料トライアル、その後は一回払い。',visit:'True North Interactive のサイトへ',flex:'あなたのも見せますか？ <b>#ScanVault</b> で投稿。',made:'<b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b> の <b>ScanVault</b> で作成。',fine:'<b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b> の <b>ScanVault</b> で作成。<br>このページは完全に静的です。訪問は追跡されず、何も保存・送信されません。',brokenH:'この展示リンクは壊れているか空のようです。',brokenP:'リンクが不完全にコピーされたか、古いバージョンの ScanVault で作られた可能性があります。所有者に新しいリンクを作ってもらってください。',unknown:'不明なカード'},
+ 'zh-tw':{htmlLang:'zh-TW',kicker:'ScanVault 收藏展示',collection:'收藏',titleSuffix:'收藏 — ScanVault 展示',brokenTitle:'收藏展示 — ScanVault',card:'{n} 張卡',cards:'{n} 張卡',sealed:'{n} 件密封產品',sealeds:'{n} 件密封產品',snapshot:'快照',topCards:'精選卡牌',movers:'漲幅最大',ctaHead:'你的卡牌也可以這樣呈現。',ctaSub:'幾秒掃描你的第一張卡 — 免費開始。',getFree:'免費取得 ScanVault',getFreeLong:'免費取得 ScanVault — 幾秒掃描你的第一張卡',snapNote:'這是擁有者分享的快照 — 查看不需帳號。',b1:'掃描卡牌，查看它的價值',b2:'在同一處追蹤整個收藏',b3:'價格變動時收到提醒',price:'免費開始 — 7 天免費試用，之後一次付款。',visit:'前往 True North Interactive 網站',flex:'想秀你的收藏？用 <b>#ScanVault</b> 發布。',made:'由 <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b> 以 <b>ScanVault</b> 製作。',fine:'由 <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b> 以 <b>ScanVault</b> 製作。<br>此頁面完全靜態：你的造訪不會被追蹤，也不會儲存或傳送任何資料。',brokenH:'這個展示連結似乎已損壞或為空。',brokenP:'連結可能複製不完整，或由舊版 ScanVault 建立。請擁有者產生新的分享連結。',unknown:'未知卡牌'},
+ 'zh-cn':{htmlLang:'zh-CN',kicker:'ScanVault 收藏展示',collection:'收藏',titleSuffix:'收藏 — ScanVault 展示',brokenTitle:'收藏展示 — ScanVault',card:'{n} 张卡',cards:'{n} 张卡',sealed:'{n} 件密封产品',sealeds:'{n} 件密封产品',snapshot:'快照',topCards:'精选卡牌',movers:'涨幅最大',ctaHead:'你的卡牌也可以这样呈现。',ctaSub:'几秒扫描你的第一张卡 — 免费开始。',getFree:'免费获取 ScanVault',getFreeLong:'免费获取 ScanVault — 几秒扫描你的第一张卡',snapNote:'这是拥有者分享的快照 — 查看无需账号。',b1:'扫描卡牌，查看它的价值',b2:'在同一处追踪整个收藏',b3:'价格变动时收到提醒',price:'免费开始 — 7 天免费试用，之后一次付款。',visit:'前往 True North Interactive 网站',flex:'想秀你的收藏？用 <b>#ScanVault</b> 发布。',made:'由 <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b> 以 <b>ScanVault</b> 制作。',fine:'由 <b><a href="https://truenorth-interactive.ca/" style="color:var(--txt)">True North Interactive</a></b> 以 <b>ScanVault</b> 制作。<br>此页面完全静态：你的访问不会被追踪，也不会存储或发送任何数据。',brokenH:'这个展示链接似乎已损坏或为空。',brokenP:'链接可能复制不完整，或由旧版 ScanVault 创建。请拥有者生成新的分享链接。',unknown:'未知卡牌'}
+};
+function langOf(p) { return (p && STRINGS[p.lang]) ? p.lang : 'en'; }
+function applyStrings(L) {
+  document.documentElement.lang = L.htmlLang;
+  document.querySelectorAll('[data-i18n]').forEach(function (el) { var v = L[el.getAttribute('data-i18n')]; if (v) el.textContent = v; });
+  document.querySelectorAll('[data-i18n-html]').forEach(function (el) { var v = L[el.getAttribute('data-i18n-html')]; if (v) el.innerHTML = v; });
+}
 function decodePayload(hash) {
   try {
     if (!hash) return null;
@@ -227,7 +243,7 @@ function showcaseModel(p) {
     /* (2026-10-28 loop-r9) A null entry used to throw on c.name and abort the render mid-way, leaving the hero at its $0 default with no cards and no broken state. Coerce it to an empty card instead. */
     c = c || {};
     return {
-      name: String(c.name || 'Unknown card'),
+      name: String(c.name || STRINGS[langOf(p)].unknown),
       set: String(c.set || ''),
       value: Number.isFinite(c.value) ? c.value : 0,
       // (lane7) Public https only, mirroring the Worker's safeTopImg:
@@ -245,13 +261,14 @@ function showcaseModel(p) {
     /* (2026-10-28 loop-r9) Same null-entry guard as the top cards above: a null mover aborted the whole render. */
     m = m || {};
     return {
-      name: String(m.name || 'Unknown card'),
+      name: String(m.name || STRINGS[langOf(p)].unknown),
       delta: Number.isFinite(m.delta) ? m.delta : 0,
       grade: (typeof m.grade === 'string' && m.grade.trim()) ? m.grade.trim().slice(0, 12) : ''
     };
   }) : [];
   return {
     genre: String(p.genre || 'Collection'),
+    lang: langOf(p),
     totalValue: p.totalValue,
     display: hasDisplayFields(p) ? { currency: p.currency, fxRate: p.fxRate, totalValueDisplay: p.totalValueDisplay } : null,
     cardCount: p.cardCount,
@@ -286,17 +303,20 @@ function renderShowcase() {
   var ok = isValidPayload(payload);
   document.getElementById('showcase').classList.toggle('hidden', !ok);
   document.getElementById('broken').classList.toggle('hidden', ok);
-  document.title = 'Collection Showcase — ScanVault'; // (2026-10-28 loop-r6) a valid->broken hashchange otherwise leaves the previous collection's title in place
+  var L = STRINGS[ok ? langOf(payload) : 'en'];
+  applyStrings(L);
+  document.title = L.brokenTitle;
   if (!ok) return;
   var m = showcaseModel(payload);
-  document.title = m.genre + ' collection — ScanVault showcase'; // (2026-10-28 rerun) staged for the next push: document.title is plain text, not markup — escHtml would show a literal &amp; for a genre containing &
-  document.getElementById('scTitle').innerHTML = escHtml(m.genre) + ' <span class="gold">collection</span>';
+  document.title = m.genre + ' ' + L.titleSuffix;
+  document.getElementById('scTitle').innerHTML = escHtml(m.genre) + ' <span class="gold">' + escHtml(L.collection) + '</span>';
   document.getElementById('scTotal').textContent = heroTotal(m); /* (2026-10-28 loop-r7) hero total carries the same explicit USD label as dialog/caption — (2026-11-24 share-currency) or the sharer's display currency when the payload carries it */
   // (2026-10-28 loop-r5) Sealed-only sublines used to read "0 cards + N sealed products" — drop the cards clause when cardCount is 0. LOCAL-ONLY (staged, unpushed).
   // (2026-10-28 loop-r6) Singular card count: a 1-card share read '1 cards' here while dialog, caption, and Worker OG all already singularize.
+  var cnt = function (n, one, many) { return L[n === 1 ? one : many].replace('{n}', '<b>' + n.toLocaleString('en-US') + '</b>'); };
   document.getElementById('scSub').innerHTML =
-    (m.cardCount > 0 ? '<b>' + m.cardCount.toLocaleString('en-US') + '</b> card' + (m.cardCount === 1 ? '' : 's') + (m.sealedProducts > 0 ? ' + <b>' + m.sealedProducts + '</b> sealed product' + (m.sealedProducts === 1 ? '' : 's') : '') : (m.sealedProducts > 0 ? '<b>' + m.sealedProducts + '</b> sealed product' + (m.sealedProducts === 1 ? '' : 's') : '<b>0</b> cards')) +
-    (m.asOf ? ' · snapshot ' + escHtml(m.asOf) : '');
+    (m.cardCount > 0 ? cnt(m.cardCount, 'card', 'cards') + (m.sealedProducts > 0 ? ' + ' + cnt(m.sealedProducts, 'sealed', 'sealeds') : '') : (m.sealedProducts > 0 ? cnt(m.sealedProducts, 'sealed', 'sealeds') : cnt(0, 'card', 'cards'))) +
+    (m.asOf ? ' · ' + escHtml(L.snapshot) + ' ' + escHtml(m.asOf) : '');
   document.getElementById('scTop').innerHTML = m.top.map(function (c) {
     return '<div class="card">' + cardArtHTML(c) +
       '<div class="ci"><div class="nm">' + escHtml(c.name) + '</div>' +
