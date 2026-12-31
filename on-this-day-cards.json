@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-30T08:15:00-05:00",
+ "generated": "2026-12-31T13:21:10Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -294,6 +294,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=2eoUj3lD-aU",
    "codeHashes": [
     "04e8e0f048d81050ddf594318940f9afd94a74e08b0e97c258d5c8fb953e7f28"
+   ]
+  },
+  {
+   "id": "otd-ep102",
+   "episode": 102,
+   "episodeDate": "2026-12-31",
+   "title": "Truman Ended WWII Without Ending the War",
+   "number": "EP 102",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep102.webp",
+   "youtubeVideoId": "Y5kGw4W58Iw",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Y5kGw4W58Iw",
+   "codeHashes": [
+    "4f5c4ca9105046a599e42a60542ba7b0b9d7d31150ed9ce2b841bf34df50f057"
    ]
   }
  ]
