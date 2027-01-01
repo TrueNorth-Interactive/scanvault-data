@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2026-12-31T13:21:10Z",
+ "generated": "2027-01-01T13:45:00Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -307,6 +307,19 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=Y5kGw4W58Iw",
    "codeHashes": [
     "4f5c4ca9105046a599e42a60542ba7b0b9d7d31150ed9ce2b841bf34df50f057"
+   ]
+  },
+  {
+   "id": "otd-ep103",
+   "episode": 103,
+   "episodeDate": "2027-01-01",
+   "title": "Alone Against 36 German Fighters",
+   "number": "EP 103",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep103.webp",
+   "youtubeVideoId": "0Xaaw8tGuVc",
+   "youtubeUrl": "https://www.youtube.com/watch?v=0Xaaw8tGuVc",
+   "codeHashes": [
+    "e77ae2c9a1e35b6b6be781b34fe7e4f6e463ceb0aed895192e2b97de5c922ff4"
    ]
   }
  ]
