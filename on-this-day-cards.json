@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated": "2027-01-01T13:45:00Z",
+ "generated": "2027-01-02T13:12:31Z",
  "cards": [
   {
    "id": "otd-ep082",
@@ -320,6 +320,23 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=0Xaaw8tGuVc",
    "codeHashes": [
     "e77ae2c9a1e35b6b6be781b34fe7e4f6e463ceb0aed895192e2b97de5c922ff4"
+   ]
+  },
+  {
+   "id": "otd-ep104",
+   "episode": 104,
+   "episodeDate": "2027-01-02",
+   "title": "Washington Was Trapped. Then He Vanished",
+   "number": "EP 104",
+   "flavor": "Cornwallis thought he had the old fox bagged at Trenton. By dawn, Washington was gone.",
+   "earn": "Unlock today's card in ScanVault",
+   "artUrl": "https://raw.githubusercontent.com/TrueNorth-Interactive/scanvault-data/main/on-this-day/art/ep104.webp",
+   "focalX": 0.5,
+   "focalY": 0.4,
+   "youtubeVideoId": "gVRVENQfcAk",
+   "youtubeUrl": "https://www.youtube.com/watch?v=gVRVENQfcAk",
+   "codeHashes": [
+    "8caddfd986f23989482f29fba4117308dc7d760eb595e39cecab8be545d36b9e"
    ]
   }
  ]
